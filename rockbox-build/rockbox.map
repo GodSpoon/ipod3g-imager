@@ -998,7 +998,7 @@ LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libarm_support.a
 LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a
 LOAD /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a
 
-.text           0x00000000    0x782f0
+.text           0x00000000    0x782e0
                 0x00000000                        loadaddress = .
                 0x00000000                        _loadaddress = .
                 0x00000000                        . = ALIGN (0x200)
@@ -2182,7 +2182,7 @@ LOAD /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/
                 0x00059ed0                ide_power_enable
                 0x00059eec                ide_powered
                 0x00059f04                power_off
- .text          0x00059f14      0x604 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(piezo.o)
+ .text          0x00059f14      0x5f8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(piezo.o)
                 0x0005a23c                piezo_play
                 0x0005a25c                piezo_play_for_tick
                 0x0005a284                piezo_play_for_usec
@@ -2191,1372 +2191,1371 @@ LOAD /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/
                 0x0005a2e8                piezo_busy
                 0x0005a308                piezo_hz
                 0x0005a32c                piezo_init
-                0x0005a4b8                piezo_button_beep
- .text          0x0005a518       0xfc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(pcf50605.o)
-                0x0005a518                pcf50605_read
-                0x0005a530                pcf50605_read_multiple
-                0x0005a554                pcf50605_write
-                0x0005a574                pcf50605_write_multiple
-                0x0005a5cc                pcf50605_standby_mode
-                0x0005a5f0                pcf50605_init
- .text          0x0005a614       0x48 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(powermgmt-ipod-pcf.o)
-                0x0005a614                _battery_voltage
-                0x0005a63c                accessory_supply_set
- .text          0x0005a65c      0x42c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(i2c-pp.o)
-                0x0005a840                i2c_lock
-                0x0005a858                i2c_unlock
-                0x0005a870                i2c_readbytes
-                0x0005a914                i2c_readbyte
-                0x0005a970                i2c_sendbytes
-                0x0005a9e8                pp_i2c_send
-                0x0005aa38                i2c_init
- .text          0x0005aa88      0x154 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(timer-pp.o)
-                0x0005aa88                TIMER2
-                0x0005ab00                timer_set
-                0x0005ab9c                timer_start
-                0x0005abbc                timer_stop
- .text          0x0005abdc       0xe8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(wmcodec-pp.o)
-                0x0005abdc                audiohw_init
-                0x0005aca0                wmcodec_write
- .text          0x0005acc4      0x370 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(system-pp5002.o)
-                0x0005acc4                irq_handler
-                0x0005ad54                set_cpu_frequency__lock
-                0x0005ad6c                set_cpu_frequency__unlock
-                0x0005ad84                set_cpu_frequency
-                0x0005aed4                system_init
-                0x0005afc8                system_reboot
-                0x0005afe0                system_exception_wait
-                0x0005b02c                system_memory_guard
- .text          0x0005b034       0x70 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(usb-fw-pp5002.o)
-                0x0005b034                usb_init_device
-                0x0005b034                usb_pin_init
-                0x0005b054                usb_enable
-                0x0005b090                usb_plugged
-                0x0005b090                usb_detect
- .text          0x0005b0a4       0x48 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(ata-pp5002.o)
-                0x0005b0a4                ata_reset
-                0x0005b0a8                ata_enable
-                0x0005b0ac                ata_is_coldstart
-                0x0005b0b4                ata_device_init
- .text          0x0005b0ec      0x264 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(pcm-pp.o)
-                0x0005b1d4                pcm_dma_apply_settings
-                0x0005b1f0                pcm_play_lock
-                0x0005b230                pcm_play_unlock
-                0x0005b278                pcm_play_dma_stop
-                0x0005b2a0                pcm_play_dma_start
-                0x0005b2d8                pcm_play_dma_pause
-                0x0005b2f8                pcm_get_bytes_waiting
-                0x0005b30c                pcm_play_dma_postinit
-                0x0005b31c                pcm_play_dma_get_peak_buffer
- .text          0x0005b350      0x2b0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(debug-pp.o)
-                0x0005b350                dbg_ports
-                0x0005b4bc                dbg_hw_info
- .text          0x0005b600      0x358 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(lcd-gray.o)
-                0x0005b6ac                lcd_default_contrast
-                0x0005b6b4                lcd_set_contrast
-                0x0005b6dc                lcd_set_invert_display
-                0x0005b6fc                lcd_set_flip
-                0x0005b760                lcd_blit_mono
-                0x0005b7dc                lcd_blit_grey_phase
-                0x0005b854                lcd_update_rect
-                0x0005b90c                lcd_update
-                0x0005b92c                lcd_shutdown
- .text          0x0005b958       0xfc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(adc-ipod-pcf.o)
-                0x0005ba04                adc_scan
-                0x0005ba34                adc_read
- .text          0x0005ba54       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(backlight-3g.o)
-                0x0005ba54                backlight_hw_on
-                0x0005ba6c                backlight_hw_off
- .text          0x0005ba84      0x3f0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(button-1g-3g.o)
-                0x0005ba84                ipod_3g_button_int
-                0x0005bdd8                button_init_device
-                0x0005be14                button_hold
-                0x0005be2c                button_read_device
-                0x0005be64                headphones_inserted
- .text          0x0005be74       0x94 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(corelock.o)
-                0x0005be74                corelock_init
-                0x0005be8c                corelock_lock
-                0x0005bebc                corelock_try_lock
-                0x0005bef4                corelock_unlock
- .text          0x0005bf08      0x508 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(mrsw_lock.o)
-                0x0005bf08                mrsw_init
-                0x0005bf54                mrsw_read_acquire
-                0x0005c08c                mrsw_read_release
-                0x0005c264                mrsw_write_acquire
-                0x0005c340                mrsw_write_release
- .text          0x0005c410      0x180 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(mutex.o)
-                0x0005c410                mutex_init
-                0x0005c440                mutex_lock
-                0x0005c508                mutex_unlock
- .text          0x0005c590      0xb50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(queue.o)
-                0x0005c618                queue_enable_queue_send
-                0x0005c6c0                queue_init
-                0x0005c788                queue_delete
-                0x0005c840                queue_wait
-                0x0005c978                queue_wait_w_tmo
-                0x0005cb44                queue_post
-                0x0005cbdc                queue_send
-                0x0005cd04                queue_reply
-                0x0005cd88                queue_peek_ex
-                0x0005cf84                queue_peek
-                0x0005cf9c                queue_remove_from_head
-                0x0005cfe4                queue_empty
-                0x0005cffc                queue_clear
-                0x0005d040                queue_count
-                0x0005d050                queue_broadcast
-                0x0005d0c8                init_queues
- .text          0x0005d0e0      0x1e0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(semaphore.o)
-                0x0005d0e0                semaphore_init
-                0x0005d10c                semaphore_wait
-                0x0005d230                semaphore_release
- .text          0x0005d2c0     0x19d0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(thread.o)
-                0x0005d990                core_wake
-                0x0005de2c                priority_disinherit
-                0x0005de6c                wakeup_thread_
-                0x0005df68                switch_thread
-                0x0005e14c                sleep_thread
-                0x0005e238                block_thread_
-                0x0005e390                core_idle
-                0x0005e414                create_thread
-                0x0005e5a8                thread_wait
-                0x0005e6a8                thread_set_priority
-                0x0005e920                thread_get_priority
-                0x0005e958                thread_thaw
-                0x0005e9e4                switch_core
-                0x0005eac4                trigger_cpu_boost
-                0x0005eb04                cancel_cpu_boost
-                0x0005eb44                thread_exit
- .text          0x0005ec90      0x3dc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(thread-common.o)
-                0x0005ec90                thread_alloc
-                0x0005ed04                thread_free
-                0x0005ed50                new_thread_id
-                0x0005ed68                wait_queue_wake
-                0x0005edb4                thread_self
-                0x0005edd8                sleep
-                0x0005edfc                yield
-                0x0005ee0c                format_thread_name
-                0x0005ee68                core_get_debug_info
-                0x0005eee8                thread_get_debug_info
- .text          0x0005f06c       0x98 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(tick.o)
-                0x0005f06c                tick_add_task
-                0x0005f0c4                tick_remove_task
-                0x0005f0f0                init_tick
- .text          0x0005f104      0x174 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(timeout.o)
-                0x0005f104                timeout_cancel
-                0x0005f1d4                timeout_register
- .text          0x0005f278      0x184 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(rb-loader.o)
-                0x0005f278                load_firmware
- .text          0x0005f3fc      0x538 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(disk_cache.o)
-                0x0005f3fc                dc_cache_probe
-                0x0005f5cc                dc_dirty_buf
-                0x0005f60c                dc_discard_buf
-                0x0005f69c                dc_commit_all
-                0x0005f740                dc_discard_all
-                0x0005f7d8                dc_get_buffer
-                0x0005f8c0                dc_release_buffer
- .text          0x0005f934      0x344 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(font_cache.o)
-                0x0005f9e0                font_cache_create
-                0x0005fa84                font_cache_get
- .text          0x0005fc78       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(i2s-pp.o)
-                0x0005fc78                i2s_reset
- .text          0x0005fcbc       0x60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(kernel-pp.o)
-                0x0005fcbc                TIMER1
- .text          0x0005fd1c      0x184 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(bits.o)
-                0x0005fd1c                speex_bits_set_bit_buffer
-                0x0005fd44                speex_bits_unpack_unsigned
-                0x0005fddc                speex_bits_peek
-                0x0005fe28                speex_bits_advance
-                0x0005fe7c                speex_bits_remaining
- .text          0x0005fea0       0x8c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(modes_wb.o)
-                0x0005fea0                wb_mode_query
-                0x0005ff14                speex_lib_get_mode
- .text          0x0005ff2c      0x314 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(quant_lsp.o)
-                0x0005ff2c                lsp_unquant_nb
-                0x00060088                lsp_unquant_lbr
-                0x00060174                lsp_unquant_high
- .text          0x00060240      0xe6c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(sb_celp.o)
-                0x00060240                sb_decoder_init
-                0x00060320                sb_decoder_destroy
-                0x00060334                sb_decode
-                0x00060dac                sb_decoder_ctl
- .text          0x000610ac      0x168 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(speex.o)
-                0x000610ac                speex_decoder_init
-                0x000610c4                speex_decoder_destroy
-                0x000610e0                speex_decode_native
-                0x000610fc                speex_decode_int
-                0x00061118                speex_decoder_ctl
-                0x00061134                nb_mode_query
-                0x000611a4                speex_lib_ctl
- .text          0x00061214      0x1c4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(cb_search.o)
-                0x00061214                split_cb_shape_sign_unquant
-                0x0006137c                noise_codebook_unquant
- .text          0x000613d8      0xfac /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(filters.o)
-                0x000615fc                normalize16
-                0x000616b4                bw_lpc
-                0x00061708                sanitize_values32
-                0x00061764                highpass
-                0x00061868                compute_rms16
-                0x00061bb8                multicomb
- .text          0x00062384      0x668 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(lsp.o)
-                0x00062384                lsp_to_lpc
-                0x00062804                lsp_enforce_margin
-                0x0006289c                lsp_interpolate
- .text          0x000629ec      0x5b4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(ltp.o)
-                0x000629ec                inner_prod
-                0x00062a8c                pitch_xcorr
-                0x00062be4                pitch_unquant_3tap
-                0x00062f24                forced_pitch_unquant
- .text          0x00062fa0     0x1510 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(nb_celp.o)
-                0x00062fa0                nb_decoder_init
-                0x000630e8                nb_decoder_destroy
-                0x000630ec                nb_decode
-                0x00064244                nb_decoder_ctl
- .text          0x000644b0       0xc0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(speex_callbacks.o)
-                0x000644b0                speex_inband_handler
-                0x00064544                speex_default_user_handler
- .text          0x00064570      0x584 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(metadata.o)
-                0x000645e8                get_audio_base_codec_type
-                0x00064628                rbcodec_format_is_atomic
-                0x00064680                format_buffers_with_offset
-                0x000646a8                probe_file_format
-                0x0006471c                strip_tags
-                0x000647dc                adjust_mp3entry
-                0x000648b4                copy_mp3entry
-                0x000648e4                wipe_mp3entry
-                0x00064900                get_metadata
-                0x00064a14                mp3info
-                0x00064a6c                fill_metadata_from_path
- .text          0x00064af4     0x163c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(id3tags.o)
-                0x000650e8                id3_get_num_genre
-                0x000651a8                setid3v1title
-                0x00065350                setid3v2title
-                0x00066058                getid3v2len
- .text          0x00066130      0x224 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mp3.o)
-                0x00066130                get_mp3_metadata
- .text          0x00066354      0xe3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mp3data.o)
-                0x0006685c                bytes2int
-                0x0006687c                find_next_frame
-                0x000668a8                mem_find_next_frame
-                0x000668fc                get_mp3file_info
-                0x00066cb0                count_mp3_frames
-                0x00066e08                create_xing_header
- .text          0x00067190      0x190 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(channel_mode.o)
-                0x00067190                channel_mode_proc_mono_left
-                0x000671b4                channel_mode_proc_mono_right
-                0x00067250                channel_mode_set_config
-                0x0006729c                channel_mode_custom_set_width
- .text          0x00067320      0x970 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(compressor.o)
-                0x00067bfc                get_lpf_coeff
-                0x00067c24                get_att_rls_coeff
-                0x00067c4c                dsp_set_compressor
- .text          0x00067c90      0x35c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(crossfeed.o)
-                0x00067f30                dsp_set_crossfeed_type
-                0x00067f74                dsp_set_crossfeed_direct_gain
-                0x00067fa4                dsp_set_crossfeed_cross_params
- .text          0x00067fec      0x6e0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_core.o)
-                0x000680b8                dsp_proc_enabled
-                0x000680d0                dsp_proc_activate
-                0x00068148                dsp_proc_enable
-                0x00068398                dsp_proc_active
-                0x000683b0                dsp_proc_want_format_update
-                0x000683cc                dsp_proc_set_in_place
-                0x00068408                dsp_process
-                0x000685e4                dsp_configure
-                0x00068680                dsp_get_config
-                0x000686a0                dsp_get_id
- .text          0x000686cc      0x6c4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(pbe.o)
-                0x00068cbc                dsp_pbe_precut
-                0x00068d0c                dsp_pbe_enable
- .text          0x00068d90      0x2d0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(afr.o)
-                0x00068ff8                dsp_afr_enable
- .text          0x00069060      0x7dc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(surround.o)
-                0x000696c0                dsp_surround_set_balance
-                0x000696d0                dsp_surround_side_only
-                0x000696f0                dsp_surround_mix
-                0x00069700                dsp_surround_set_cutoff
-                0x0006972c                dsp_surround_enable
- .text          0x0006983c      0x61c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_filter.o)
-                0x0006983c                filter_shelf_coefs
-                0x00069940                filter_bishelf_coefs
-                0x00069a38                filter_pk_coefs
-                0x00069b38                filter_ls_coefs
-                0x00069c88                filter_hs_coefs
-                0x00069ddc                filter_copy
-                0x00069e00                filter_flush
-                0x00069e1c                dequeue
-                0x00069e38                enqueue
- .text          0x00069e58      0x324 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_misc.o)
-                0x0006a0bc                dsp_replaygain_set_settings
-                0x0006a0d4                dsp_set_pitch
-                0x0006a118                dsp_get_pitch
-                0x0006a128                dsp_set_all_output_frequency
-                0x0006a164                dsp_get_output_frequency
- .text          0x0006a17c      0x4d4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_sample_input.o)
-                0x0006a458                dsp_sample_input_format_change
-                0x0006a4a4                dsp_sample_io_configure
- .text          0x0006a650      0x238 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_sample_output.o)
-                0x0006a650                sample_output_dithered
-                0x0006a7b8                dsp_sample_output_format_change
-                0x0006a808                dsp_sample_output_flush
-                0x0006a838                dsp_dither_enable
- .text          0x0006a888      0x3b4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(eq.o)
-                0x0006aa84                dsp_set_eq_precut
-                0x0006aaac                dsp_set_eq_coefs
-                0x0006abd0                dsp_eq_enable
- .text          0x0006ac3c      0x2a4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(resample.o)
- .text          0x0006aee0      0x158 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(pga.o)
-                0x0006afb4                pga_set_gain
-                0x0006aff4                pga_enable_gain
- .text          0x0006b038      0xb0c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(tdspeed.o)
-                0x0006b9e8                dsp_timestretch_enable
-                0x0006ba28                dsp_set_timestretch
-                0x0006ba80                dsp_get_timestretch
-                0x0006ba90                dsp_timestretch_available
-                0x0006baa8                tdspeed_move
- .text          0x0006bb44      0x204 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(tone_controls.o)
-                0x0006bc78                tone_set_prescale
-                0x0006bd28                tone_set_bass
-                0x0006bd38                tone_set_treble
- .text          0x0006bd48      0x524 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_arm.o)
-                0x0006bd48                channel_mode_proc_mono
-                0x0006bda4                channel_mode_proc_custom
-                0x0006be50                channel_mode_proc_karaoke
-                0x0006beb8                crossfeed_process
-                0x0006bf50                crossfeed_meier_process
-                0x0006bfbc                resample_hermite
-                0x0006c1fc                pga_process
- .text          0x0006c26c      0x410 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(replaygain.o)
-                0x0006c44c                replaygain_itoa
-                0x0006c4b4                get_replaygain_int
-                0x0006c4dc                parse_replaygain
-                0x0006c630                parse_replaygain_int
- .text          0x0006c67c      0x744 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(metadata_common.o)
-                0x0006c67c                read_string
-                0x0006c728                read_uint8
-                0x0006c73c                read_uint16be
-                0x0006c764                read_uint32be
-                0x0006c794                read_uint64be
-                0x0006c7ec                get_uint64_le
-                0x0006c830                get_long_le
-                0x0006c854                get_short_le
-                0x0006c864                get_long_be
-                0x0006c888                get_short_be
-                0x0006c898                get_slong
-                0x0006c8bc                get_itunes_int32
-                0x0006c9b4                skip_id3v2
-                0x0006ca4c                parse_tag
- .text          0x0006cdc0      0x12c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(a52.o)
-                0x0006cdc0                get_a52_metadata
- .text          0x0006ceec      0x23c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(adx.o)
-                0x0006ceec                get_adx_metadata
- .text          0x0006d128      0x2ac /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(aiff.o)
-                0x0006d128                get_aiff_metadata
- .text          0x0006d3d4      0x5c0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(asap.o)
-                0x0006d924                get_asap_metadata
- .text          0x0006d994      0xf08 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(asf.o)
-                0x0006dc94                get_asf_metadata
- .text          0x0006e89c      0x144 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(au.o)
-                0x0006e89c                get_au_metadata
- .text          0x0006e9e0      0x2a0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(ay.o)
-                0x0006ea44                get_ay_metadata
- .text          0x0006ec80      0x338 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(flac.o)
-                0x0006ec80                get_flac_metadata
- .text          0x0006efb8      0x16c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(gbs.o)
-                0x0006efb8                get_gbs_metadata
- .text          0x0006f124       0xac /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(hes.o)
-                0x0006f124                get_hes_metadata
- .text          0x0006f1d0      0x120 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(kss.o)
-                0x0006f1d0                get_kss_metadata
- .text          0x0006f2f0      0x280 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mod.o)
-                0x0006f2f0                get_mod_metadata
- .text          0x0006f570      0x194 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(monkeys.o)
-                0x0006f570                get_monkeys_metadata
- .text          0x0006f704     0x1154 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mp4.o)
-                0x00070758                get_mp4_metadata
- .text          0x00070858      0x4c8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mpc.o)
-                0x000708d8                get_musepack_metadata
- .text          0x00070d20      0x450 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(nsf.o)
-                0x00070d20                get_nsf_metadata
- .text          0x00071170      0x364 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(ogg.o)
-                0x00071170                get_ogg_metadata
- .text          0x000714d4      0x230 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(oma.o)
-                0x000714d4                get_oma_metadata
- .text          0x00071704      0x6d8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(rm.o)
-                0x0007174c                get_rm_metadata
- .text          0x00071ddc      0x170 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(sgc.o)
-                0x00071ddc                get_sgc_metadata
- .text          0x00071f4c      0x154 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(sid.o)
-                0x00071f4c                get_sid_metadata
- .text          0x000720a0      0x938 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(smaf.o)
-                0x00072498                get_smaf_metadata
- .text          0x000729d8      0x264 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(spc.o)
-                0x000729d8                get_spc_metadata
- .text          0x00072c3c      0x190 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(tta.o)
-                0x00072c3c                get_tta_metadata
- .text          0x00072dcc      0x32c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(vgm.o)
-                0x00072e78                get_vgm_metadata
- .text          0x000730f8      0x5d0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(vorbis.o)
-                0x00073304                read_vorbis_tags
- .text          0x000736c8       0x3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(vox.o)
-                0x000736c8                get_vox_metadata
- .text          0x00073704      0x7f0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(wave.o)
-                0x00073ebc                get_wave_metadata
-                0x00073ed8                get_wave64_metadata
- .text          0x00073ef4      0x344 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(wavpack.o)
-                0x00073ef4                get_wavpack_metadata
- .text          0x00074238      0x348 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(ape.o)
-                0x00074238                read_ape_tags
- .text          0x00074580      0x114 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(backtrace.o)
-                0x00074600                CliInvalidateW
-                0x00074614                backtrace
- .text          0x00074694       0x34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(get_sp.o)
-                0x00074694                __get_sp
- .text          0x000746c8       0x50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(unwarminder.o)
-                0x000746c8                UnwindStart
- .text          0x00074718      0x7cc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(unwarm_thumb.o)
-                0x00074718                UnwStartThumb
+                0x0005a4ac                piezo_button_beep
+ .text          0x0005a50c       0xfc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(pcf50605.o)
+                0x0005a50c                pcf50605_read
+                0x0005a524                pcf50605_read_multiple
+                0x0005a548                pcf50605_write
+                0x0005a568                pcf50605_write_multiple
+                0x0005a5c0                pcf50605_standby_mode
+                0x0005a5e4                pcf50605_init
+ .text          0x0005a608       0x48 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(powermgmt-ipod-pcf.o)
+                0x0005a608                _battery_voltage
+                0x0005a630                accessory_supply_set
+ .text          0x0005a650      0x42c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(i2c-pp.o)
+                0x0005a834                i2c_lock
+                0x0005a84c                i2c_unlock
+                0x0005a864                i2c_readbytes
+                0x0005a908                i2c_readbyte
+                0x0005a964                i2c_sendbytes
+                0x0005a9dc                pp_i2c_send
+                0x0005aa2c                i2c_init
+ .text          0x0005aa7c      0x154 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(timer-pp.o)
+                0x0005aa7c                TIMER2
+                0x0005aaf4                timer_set
+                0x0005ab90                timer_start
+                0x0005abb0                timer_stop
+ .text          0x0005abd0       0xe8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(wmcodec-pp.o)
+                0x0005abd0                audiohw_init
+                0x0005ac94                wmcodec_write
+ .text          0x0005acb8      0x370 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(system-pp5002.o)
+                0x0005acb8                irq_handler
+                0x0005ad48                set_cpu_frequency__lock
+                0x0005ad60                set_cpu_frequency__unlock
+                0x0005ad78                set_cpu_frequency
+                0x0005aec8                system_init
+                0x0005afbc                system_reboot
+                0x0005afd4                system_exception_wait
+                0x0005b020                system_memory_guard
+ .text          0x0005b028       0x70 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(usb-fw-pp5002.o)
+                0x0005b028                usb_init_device
+                0x0005b028                usb_pin_init
+                0x0005b048                usb_enable
+                0x0005b084                usb_plugged
+                0x0005b084                usb_detect
+ .text          0x0005b098       0x48 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(ata-pp5002.o)
+                0x0005b098                ata_reset
+                0x0005b09c                ata_enable
+                0x0005b0a0                ata_is_coldstart
+                0x0005b0a8                ata_device_init
+ .text          0x0005b0e0      0x264 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(pcm-pp.o)
+                0x0005b1c8                pcm_dma_apply_settings
+                0x0005b1e4                pcm_play_lock
+                0x0005b224                pcm_play_unlock
+                0x0005b26c                pcm_play_dma_stop
+                0x0005b294                pcm_play_dma_start
+                0x0005b2cc                pcm_play_dma_pause
+                0x0005b2ec                pcm_get_bytes_waiting
+                0x0005b300                pcm_play_dma_postinit
+                0x0005b310                pcm_play_dma_get_peak_buffer
+ .text          0x0005b344      0x2b0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(debug-pp.o)
+                0x0005b344                dbg_ports
+                0x0005b4b0                dbg_hw_info
+ .text          0x0005b5f4      0x358 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(lcd-gray.o)
+                0x0005b6a0                lcd_default_contrast
+                0x0005b6a8                lcd_set_contrast
+                0x0005b6d0                lcd_set_invert_display
+                0x0005b6f0                lcd_set_flip
+                0x0005b754                lcd_blit_mono
+                0x0005b7d0                lcd_blit_grey_phase
+                0x0005b848                lcd_update_rect
+                0x0005b900                lcd_update
+                0x0005b920                lcd_shutdown
+ .text          0x0005b94c       0xfc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(adc-ipod-pcf.o)
+                0x0005b9f8                adc_scan
+                0x0005ba28                adc_read
+ .text          0x0005ba48       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(backlight-3g.o)
+                0x0005ba48                backlight_hw_on
+                0x0005ba60                backlight_hw_off
+ .text          0x0005ba78      0x3f0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(button-1g-3g.o)
+                0x0005ba78                ipod_3g_button_int
+                0x0005bdcc                button_init_device
+                0x0005be08                button_hold
+                0x0005be20                button_read_device
+                0x0005be58                headphones_inserted
+ .text          0x0005be68       0x94 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(corelock.o)
+                0x0005be68                corelock_init
+                0x0005be80                corelock_lock
+                0x0005beb0                corelock_try_lock
+                0x0005bee8                corelock_unlock
+ .text          0x0005befc      0x508 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(mrsw_lock.o)
+                0x0005befc                mrsw_init
+                0x0005bf48                mrsw_read_acquire
+                0x0005c080                mrsw_read_release
+                0x0005c258                mrsw_write_acquire
+                0x0005c334                mrsw_write_release
+ .text          0x0005c404      0x180 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(mutex.o)
+                0x0005c404                mutex_init
+                0x0005c434                mutex_lock
+                0x0005c4fc                mutex_unlock
+ .text          0x0005c584      0xb50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(queue.o)
+                0x0005c60c                queue_enable_queue_send
+                0x0005c6b4                queue_init
+                0x0005c77c                queue_delete
+                0x0005c834                queue_wait
+                0x0005c96c                queue_wait_w_tmo
+                0x0005cb38                queue_post
+                0x0005cbd0                queue_send
+                0x0005ccf8                queue_reply
+                0x0005cd7c                queue_peek_ex
+                0x0005cf78                queue_peek
+                0x0005cf90                queue_remove_from_head
+                0x0005cfd8                queue_empty
+                0x0005cff0                queue_clear
+                0x0005d034                queue_count
+                0x0005d044                queue_broadcast
+                0x0005d0bc                init_queues
+ .text          0x0005d0d4      0x1e0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(semaphore.o)
+                0x0005d0d4                semaphore_init
+                0x0005d100                semaphore_wait
+                0x0005d224                semaphore_release
+ .text          0x0005d2b4     0x19d0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(thread.o)
+                0x0005d984                core_wake
+                0x0005de20                priority_disinherit
+                0x0005de60                wakeup_thread_
+                0x0005df5c                switch_thread
+                0x0005e140                sleep_thread
+                0x0005e22c                block_thread_
+                0x0005e384                core_idle
+                0x0005e408                create_thread
+                0x0005e59c                thread_wait
+                0x0005e69c                thread_set_priority
+                0x0005e914                thread_get_priority
+                0x0005e94c                thread_thaw
+                0x0005e9d8                switch_core
+                0x0005eab8                trigger_cpu_boost
+                0x0005eaf8                cancel_cpu_boost
+                0x0005eb38                thread_exit
+ .text          0x0005ec84      0x3dc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(thread-common.o)
+                0x0005ec84                thread_alloc
+                0x0005ecf8                thread_free
+                0x0005ed44                new_thread_id
+                0x0005ed5c                wait_queue_wake
+                0x0005eda8                thread_self
+                0x0005edcc                sleep
+                0x0005edf0                yield
+                0x0005ee00                format_thread_name
+                0x0005ee5c                core_get_debug_info
+                0x0005eedc                thread_get_debug_info
+ .text          0x0005f060       0x98 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(tick.o)
+                0x0005f060                tick_add_task
+                0x0005f0b8                tick_remove_task
+                0x0005f0e4                init_tick
+ .text          0x0005f0f8      0x174 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(timeout.o)
+                0x0005f0f8                timeout_cancel
+                0x0005f1c8                timeout_register
+ .text          0x0005f26c      0x184 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(rb-loader.o)
+                0x0005f26c                load_firmware
+ .text          0x0005f3f0      0x538 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(disk_cache.o)
+                0x0005f3f0                dc_cache_probe
+                0x0005f5c0                dc_dirty_buf
+                0x0005f600                dc_discard_buf
+                0x0005f690                dc_commit_all
+                0x0005f734                dc_discard_all
+                0x0005f7cc                dc_get_buffer
+                0x0005f8b4                dc_release_buffer
+ .text          0x0005f928      0x344 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(font_cache.o)
+                0x0005f9d4                font_cache_create
+                0x0005fa78                font_cache_get
+ .text          0x0005fc6c       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(i2s-pp.o)
+                0x0005fc6c                i2s_reset
+ .text          0x0005fcb0       0x60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(kernel-pp.o)
+                0x0005fcb0                TIMER1
+ .text          0x0005fd10      0x184 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(bits.o)
+                0x0005fd10                speex_bits_set_bit_buffer
+                0x0005fd38                speex_bits_unpack_unsigned
+                0x0005fdd0                speex_bits_peek
+                0x0005fe1c                speex_bits_advance
+                0x0005fe70                speex_bits_remaining
+ .text          0x0005fe94       0x8c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(modes_wb.o)
+                0x0005fe94                wb_mode_query
+                0x0005ff08                speex_lib_get_mode
+ .text          0x0005ff20      0x314 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(quant_lsp.o)
+                0x0005ff20                lsp_unquant_nb
+                0x0006007c                lsp_unquant_lbr
+                0x00060168                lsp_unquant_high
+ .text          0x00060234      0xe6c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(sb_celp.o)
+                0x00060234                sb_decoder_init
+                0x00060314                sb_decoder_destroy
+                0x00060328                sb_decode
+                0x00060da0                sb_decoder_ctl
+ .text          0x000610a0      0x168 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(speex.o)
+                0x000610a0                speex_decoder_init
+                0x000610b8                speex_decoder_destroy
+                0x000610d4                speex_decode_native
+                0x000610f0                speex_decode_int
+                0x0006110c                speex_decoder_ctl
+                0x00061128                nb_mode_query
+                0x00061198                speex_lib_ctl
+ .text          0x00061208      0x1c4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(cb_search.o)
+                0x00061208                split_cb_shape_sign_unquant
+                0x00061370                noise_codebook_unquant
+ .text          0x000613cc      0xfac /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(filters.o)
+                0x000615f0                normalize16
+                0x000616a8                bw_lpc
+                0x000616fc                sanitize_values32
+                0x00061758                highpass
+                0x0006185c                compute_rms16
+                0x00061bac                multicomb
+ .text          0x00062378      0x668 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(lsp.o)
+                0x00062378                lsp_to_lpc
+                0x000627f8                lsp_enforce_margin
+                0x00062890                lsp_interpolate
+ .text          0x000629e0      0x5b4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(ltp.o)
+                0x000629e0                inner_prod
+                0x00062a80                pitch_xcorr
+                0x00062bd8                pitch_unquant_3tap
+                0x00062f18                forced_pitch_unquant
+ .text          0x00062f94     0x1510 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(nb_celp.o)
+                0x00062f94                nb_decoder_init
+                0x000630dc                nb_decoder_destroy
+                0x000630e0                nb_decode
+                0x00064238                nb_decoder_ctl
+ .text          0x000644a4       0xc0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(speex_callbacks.o)
+                0x000644a4                speex_inband_handler
+                0x00064538                speex_default_user_handler
+ .text          0x00064564      0x584 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(metadata.o)
+                0x000645dc                get_audio_base_codec_type
+                0x0006461c                rbcodec_format_is_atomic
+                0x00064674                format_buffers_with_offset
+                0x0006469c                probe_file_format
+                0x00064710                strip_tags
+                0x000647d0                adjust_mp3entry
+                0x000648a8                copy_mp3entry
+                0x000648d8                wipe_mp3entry
+                0x000648f4                get_metadata
+                0x00064a08                mp3info
+                0x00064a60                fill_metadata_from_path
+ .text          0x00064ae8     0x163c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(id3tags.o)
+                0x000650dc                id3_get_num_genre
+                0x0006519c                setid3v1title
+                0x00065344                setid3v2title
+                0x0006604c                getid3v2len
+ .text          0x00066124      0x224 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mp3.o)
+                0x00066124                get_mp3_metadata
+ .text          0x00066348      0xe3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mp3data.o)
+                0x00066850                bytes2int
+                0x00066870                find_next_frame
+                0x0006689c                mem_find_next_frame
+                0x000668f0                get_mp3file_info
+                0x00066ca4                count_mp3_frames
+                0x00066dfc                create_xing_header
+ .text          0x00067184      0x190 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(channel_mode.o)
+                0x00067184                channel_mode_proc_mono_left
+                0x000671a8                channel_mode_proc_mono_right
+                0x00067244                channel_mode_set_config
+                0x00067290                channel_mode_custom_set_width
+ .text          0x00067314      0x970 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(compressor.o)
+                0x00067bf0                get_lpf_coeff
+                0x00067c18                get_att_rls_coeff
+                0x00067c40                dsp_set_compressor
+ .text          0x00067c84      0x35c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(crossfeed.o)
+                0x00067f24                dsp_set_crossfeed_type
+                0x00067f68                dsp_set_crossfeed_direct_gain
+                0x00067f98                dsp_set_crossfeed_cross_params
+ .text          0x00067fe0      0x6e0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_core.o)
+                0x000680ac                dsp_proc_enabled
+                0x000680c4                dsp_proc_activate
+                0x0006813c                dsp_proc_enable
+                0x0006838c                dsp_proc_active
+                0x000683a4                dsp_proc_want_format_update
+                0x000683c0                dsp_proc_set_in_place
+                0x000683fc                dsp_process
+                0x000685d8                dsp_configure
+                0x00068674                dsp_get_config
+                0x00068694                dsp_get_id
+ .text          0x000686c0      0x6c4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(pbe.o)
+                0x00068cb0                dsp_pbe_precut
+                0x00068d00                dsp_pbe_enable
+ .text          0x00068d84      0x2d0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(afr.o)
+                0x00068fec                dsp_afr_enable
+ .text          0x00069054      0x7dc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(surround.o)
+                0x000696b4                dsp_surround_set_balance
+                0x000696c4                dsp_surround_side_only
+                0x000696e4                dsp_surround_mix
+                0x000696f4                dsp_surround_set_cutoff
+                0x00069720                dsp_surround_enable
+ .text          0x00069830      0x61c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_filter.o)
+                0x00069830                filter_shelf_coefs
+                0x00069934                filter_bishelf_coefs
+                0x00069a2c                filter_pk_coefs
+                0x00069b2c                filter_ls_coefs
+                0x00069c7c                filter_hs_coefs
+                0x00069dd0                filter_copy
+                0x00069df4                filter_flush
+                0x00069e10                dequeue
+                0x00069e2c                enqueue
+ .text          0x00069e4c      0x324 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_misc.o)
+                0x0006a0b0                dsp_replaygain_set_settings
+                0x0006a0c8                dsp_set_pitch
+                0x0006a10c                dsp_get_pitch
+                0x0006a11c                dsp_set_all_output_frequency
+                0x0006a158                dsp_get_output_frequency
+ .text          0x0006a170      0x4d4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_sample_input.o)
+                0x0006a44c                dsp_sample_input_format_change
+                0x0006a498                dsp_sample_io_configure
+ .text          0x0006a644      0x238 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_sample_output.o)
+                0x0006a644                sample_output_dithered
+                0x0006a7ac                dsp_sample_output_format_change
+                0x0006a7fc                dsp_sample_output_flush
+                0x0006a82c                dsp_dither_enable
+ .text          0x0006a87c      0x3b4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(eq.o)
+                0x0006aa78                dsp_set_eq_precut
+                0x0006aaa0                dsp_set_eq_coefs
+                0x0006abc4                dsp_eq_enable
+ .text          0x0006ac30      0x2a4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(resample.o)
+ .text          0x0006aed4      0x158 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(pga.o)
+                0x0006afa8                pga_set_gain
+                0x0006afe8                pga_enable_gain
+ .text          0x0006b02c      0xb0c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(tdspeed.o)
+                0x0006b9dc                dsp_timestretch_enable
+                0x0006ba1c                dsp_set_timestretch
+                0x0006ba74                dsp_get_timestretch
+                0x0006ba84                dsp_timestretch_available
+                0x0006ba9c                tdspeed_move
+ .text          0x0006bb38      0x204 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(tone_controls.o)
+                0x0006bc6c                tone_set_prescale
+                0x0006bd1c                tone_set_bass
+                0x0006bd2c                tone_set_treble
+ .text          0x0006bd3c      0x524 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_arm.o)
+                0x0006bd3c                channel_mode_proc_mono
+                0x0006bd98                channel_mode_proc_custom
+                0x0006be44                channel_mode_proc_karaoke
+                0x0006beac                crossfeed_process
+                0x0006bf44                crossfeed_meier_process
+                0x0006bfb0                resample_hermite
+                0x0006c1f0                pga_process
+ .text          0x0006c260      0x410 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(replaygain.o)
+                0x0006c440                replaygain_itoa
+                0x0006c4a8                get_replaygain_int
+                0x0006c4d0                parse_replaygain
+                0x0006c624                parse_replaygain_int
+ .text          0x0006c670      0x744 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(metadata_common.o)
+                0x0006c670                read_string
+                0x0006c71c                read_uint8
+                0x0006c730                read_uint16be
+                0x0006c758                read_uint32be
+                0x0006c788                read_uint64be
+                0x0006c7e0                get_uint64_le
+                0x0006c824                get_long_le
+                0x0006c848                get_short_le
+                0x0006c858                get_long_be
+                0x0006c87c                get_short_be
+                0x0006c88c                get_slong
+                0x0006c8b0                get_itunes_int32
+                0x0006c9a8                skip_id3v2
+                0x0006ca40                parse_tag
+ .text          0x0006cdb4      0x12c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(a52.o)
+                0x0006cdb4                get_a52_metadata
+ .text          0x0006cee0      0x23c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(adx.o)
+                0x0006cee0                get_adx_metadata
+ .text          0x0006d11c      0x2ac /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(aiff.o)
+                0x0006d11c                get_aiff_metadata
+ .text          0x0006d3c8      0x5c0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(asap.o)
+                0x0006d918                get_asap_metadata
+ .text          0x0006d988      0xf08 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(asf.o)
+                0x0006dc88                get_asf_metadata
+ .text          0x0006e890      0x144 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(au.o)
+                0x0006e890                get_au_metadata
+ .text          0x0006e9d4      0x2a0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(ay.o)
+                0x0006ea38                get_ay_metadata
+ .text          0x0006ec74      0x338 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(flac.o)
+                0x0006ec74                get_flac_metadata
+ .text          0x0006efac      0x16c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(gbs.o)
+                0x0006efac                get_gbs_metadata
+ .text          0x0006f118       0xac /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(hes.o)
+                0x0006f118                get_hes_metadata
+ .text          0x0006f1c4      0x120 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(kss.o)
+                0x0006f1c4                get_kss_metadata
+ .text          0x0006f2e4      0x280 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mod.o)
+                0x0006f2e4                get_mod_metadata
+ .text          0x0006f564      0x194 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(monkeys.o)
+                0x0006f564                get_monkeys_metadata
+ .text          0x0006f6f8     0x1154 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mp4.o)
+                0x0007074c                get_mp4_metadata
+ .text          0x0007084c      0x4c8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mpc.o)
+                0x000708cc                get_musepack_metadata
+ .text          0x00070d14      0x450 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(nsf.o)
+                0x00070d14                get_nsf_metadata
+ .text          0x00071164      0x364 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(ogg.o)
+                0x00071164                get_ogg_metadata
+ .text          0x000714c8      0x230 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(oma.o)
+                0x000714c8                get_oma_metadata
+ .text          0x000716f8      0x6d8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(rm.o)
+                0x00071740                get_rm_metadata
+ .text          0x00071dd0      0x170 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(sgc.o)
+                0x00071dd0                get_sgc_metadata
+ .text          0x00071f40      0x154 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(sid.o)
+                0x00071f40                get_sid_metadata
+ .text          0x00072094      0x938 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(smaf.o)
+                0x0007248c                get_smaf_metadata
+ .text          0x000729cc      0x264 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(spc.o)
+                0x000729cc                get_spc_metadata
+ .text          0x00072c30      0x190 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(tta.o)
+                0x00072c30                get_tta_metadata
+ .text          0x00072dc0      0x32c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(vgm.o)
+                0x00072e6c                get_vgm_metadata
+ .text          0x000730ec      0x5d0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(vorbis.o)
+                0x000732f8                read_vorbis_tags
+ .text          0x000736bc       0x3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(vox.o)
+                0x000736bc                get_vox_metadata
+ .text          0x000736f8      0x7f0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(wave.o)
+                0x00073eb0                get_wave_metadata
+                0x00073ecc                get_wave64_metadata
+ .text          0x00073ee8      0x344 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(wavpack.o)
+                0x00073ee8                get_wavpack_metadata
+ .text          0x0007422c      0x348 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(ape.o)
+                0x0007422c                read_ape_tags
+ .text          0x00074574      0x114 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(backtrace.o)
+                0x000745f4                CliInvalidateW
+                0x00074608                backtrace
+ .text          0x00074688       0x34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(get_sp.o)
+                0x00074688                __get_sp
+ .text          0x000746bc       0x50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(unwarminder.o)
+                0x000746bc                UnwindStart
+ .text          0x0007470c      0x7cc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(unwarm_thumb.o)
+                0x0007470c                UnwStartThumb
  .text.safe_read8
-                0x00074ee4       0x34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(safe_read.o)
-                0x00074ee4                safe_read8
+                0x00074ed8       0x34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(safe_read.o)
+                0x00074ed8                safe_read8
  .text.safe_read16
-                0x00074f18       0x34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(safe_read.o)
-                0x00074f18                safe_read16
+                0x00074f0c       0x34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(safe_read.o)
+                0x00074f0c                safe_read16
  .text.safe_read32
-                0x00074f4c       0x34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(safe_read.o)
-                0x00074f4c                safe_read32
+                0x00074f40       0x34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(safe_read.o)
+                0x00074f40                safe_read32
  .text.data_abort_handler
-                0x00074f80       0x58 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(safe_read.o)
-                0x00074f80                data_abort_handler
- .text          0x00074fd8      0x720 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(unwarm_arm.o)
-                0x00074fd8                UnwStartArm
- .text          0x000756f8      0x128 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(unwarm.o)
-                0x000756f8                UnwInvalidateRegisterFile
-                0x00075714                UnwInitState
-                0x00075764                UnwReportRetAddr
-                0x00075784                UnwMemWriteRegister
-                0x000757a8                UnwMemReadRegister
- .text          0x00075820      0x210 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(unwarmmem.o)
-                0x000758b8                UnwMemHashRead
-                0x0007593c                UnwMemHashWrite
-                0x000759c8                UnwMemHashGC
- .text          0x00075a30       0xb8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libskin_parser.a(skin_buffer.o)
-                0x00075a30                skin_buffer_to_offset
-                0x00075a4c                skin_buffer_from_offset
-                0x00075a68                skin_buffer_init
-                0x00075a80                skin_buffer_usage
-                0x00075a94                skin_buffer_freespace
-                0x00075ab4                skin_buffer_alloc
- .text          0x00075ae8     0x17e0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libskin_parser.a(skin_parser.o)
-                0x00075b70                skin_alloc_string
-                0x00076f00                skin_parse
-                0x000772c4                skin_free_tree
- .text          0x000772c8      0x500 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libskin_parser.a(skin_scan.o)
-                0x000772c8                skip_comment
-                0x00077304                skip_tag
-                0x000774f4                scan_string
-                0x00077634                scan_int
-                0x00077768                check_viewport
- .text          0x000777c8       0x9c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libskin_parser.a(tag_table.o)
-                0x000777c8                find_tag
-                0x00077820                find_escape_character
- .text          0x00077864      0x3b4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libarm_support.a(support-arm.o)
-                0x00077874                __clzsi2
-                0x000778dc                __aeabi_uidiv
-                0x000778dc                __aeabi_uidivmod
-                0x00077a80                __aeabi_idiv
-                0x00077a80                __aeabi_idivmod
+                0x00074f74       0x58 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(safe_read.o)
+                0x00074f74                data_abort_handler
+ .text          0x00074fcc      0x720 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(unwarm_arm.o)
+                0x00074fcc                UnwStartArm
+ .text          0x000756ec      0x128 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(unwarm.o)
+                0x000756ec                UnwInvalidateRegisterFile
+                0x00075708                UnwInitState
+                0x00075758                UnwReportRetAddr
+                0x00075778                UnwMemWriteRegister
+                0x0007579c                UnwMemReadRegister
+ .text          0x00075814      0x210 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(unwarmmem.o)
+                0x000758ac                UnwMemHashRead
+                0x00075930                UnwMemHashWrite
+                0x000759bc                UnwMemHashGC
+ .text          0x00075a24       0xb8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libskin_parser.a(skin_buffer.o)
+                0x00075a24                skin_buffer_to_offset
+                0x00075a40                skin_buffer_from_offset
+                0x00075a5c                skin_buffer_init
+                0x00075a74                skin_buffer_usage
+                0x00075a88                skin_buffer_freespace
+                0x00075aa8                skin_buffer_alloc
+ .text          0x00075adc     0x17e0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libskin_parser.a(skin_parser.o)
+                0x00075b64                skin_alloc_string
+                0x00076ef4                skin_parse
+                0x000772b8                skin_free_tree
+ .text          0x000772bc      0x500 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libskin_parser.a(skin_scan.o)
+                0x000772bc                skip_comment
+                0x000772f8                skip_tag
+                0x000774e8                scan_string
+                0x00077628                scan_int
+                0x0007775c                check_viewport
+ .text          0x000777bc       0x9c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libskin_parser.a(tag_table.o)
+                0x000777bc                find_tag
+                0x00077814                find_escape_character
+ .text          0x00077858      0x3b4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libarm_support.a(support-arm.o)
+                0x00077868                __clzsi2
+                0x000778d0                __aeabi_uidiv
+                0x000778d0                __aeabi_uidivmod
+                0x00077a74                __aeabi_idiv
+                0x00077a74                __aeabi_idivmod
  .text.fp_sincos
-                0x00077c18       0x8c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
-                0x00077c18                fp_sincos
+                0x00077c0c       0x8c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+                0x00077c0c                fp_sincos
  .text.fp_exp10
-                0x00077ca4      0x298 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
-                0x00077ca4                fp_exp10
+                0x00077c98      0x298 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+                0x00077c98                fp_exp10
  .text.fp_factor
-                0x00077f3c       0x48 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
-                0x00077f3c                fp_factor
- .text          0x00077f84       0xd4 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
-                0x00077f84                __aeabi_ldivmod
- .text          0x00078058       0x3c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
-                0x00078058                __aeabi_uldivmod
- .text          0x00078094       0x44 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_popcountsi2.o)
-                0x00078094                __popcountsi2
- .text          0x000780d8      0x140 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
-                0x000780d8                __udivmoddi4
- .text          0x00078218        0x4 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
-                0x00078218                __aeabi_ldiv0
-                0x00078218                __aeabi_idiv0
- .text          0x0007821c       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
-                0x0007821c                __clzdi2
- *fill*         0x00078244        0x4 
- .text.__stub   0x00078248       0xa8 linker stubs
+                0x00077f30       0x48 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+                0x00077f30                fp_factor
+ .text          0x00077f78       0xd4 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+                0x00077f78                __aeabi_ldivmod
+ .text          0x0007804c       0x3c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+                0x0007804c                __aeabi_uldivmod
+ .text          0x00078088       0x44 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_popcountsi2.o)
+                0x00078088                __popcountsi2
+ .text          0x000780cc      0x140 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+                0x000780cc                __udivmoddi4
+ .text          0x0007820c        0x4 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                0x0007820c                __aeabi_ldiv0
+                0x0007820c                __aeabi_idiv0
+ .text          0x00078210       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+                0x00078210                __clzdi2
+ .text.__stub   0x00078238       0xa8 linker stubs
  *(.glue_7)
- .glue_7        0x000782f0        0x0 linker stubs
+ .glue_7        0x000782e0        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x000782f0        0x0 linker stubs
-                0x000782f0                        . = ALIGN (0x4)
+ .glue_7t       0x000782e0        0x0 linker stubs
+                0x000782e0                        . = ALIGN (0x4)
 
-.vfp11_veneer   0x000782f0        0x0
- .vfp11_veneer  0x000782f0        0x0 linker stubs
+.vfp11_veneer   0x000782e0        0x0
+ .vfp11_veneer  0x000782e0        0x0 linker stubs
 
-.v4_bx          0x000782f0        0x0
- .v4_bx         0x000782f0        0x0 linker stubs
+.v4_bx          0x000782e0        0x0
+ .v4_bx         0x000782e0        0x0 linker stubs
 
-.iplt           0x000782f0        0x0
- .iplt          0x000782f0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/target/arm/pp/crt0-pp.o
+.iplt           0x000782e0        0x0
+ .iplt          0x000782e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/target/arm/pp/crt0-pp.o
 
-.rodata         0x000782f0    0x13070
+.rodata         0x000782e0    0x1307c
  *(.rodata)
- .rodata        0x000782f0       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/action.o
- .rodata        0x00078320       0x4b /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/alarm_menu.o
- *fill*         0x0007836b        0x1 
- .rodata        0x0007836c       0x40 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/bookmark.o
- .rodata        0x000783ac       0xd0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/debug_menu.o
- .rodata        0x0007847c      0x4c0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/filetypes.o
- .rodata        0x0007893c       0xa4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menu.o
- .rodata        0x000789e0      0x230 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/display_menu.o
-                0x00078a10                display_menu
-                0x00078a34                peak_meter_menu
-                0x00078a4c                peak_meter_max_item
-                0x00078a6c                peak_meter_min_item
-                0x00078a8c                peak_meter_scale_item
-                0x00078ad0                scroll_settings_menu
-                0x00078b54                lcd_settings
-                0x00078b90                sel_backlight
-                0x00078ba8                sel_backlight_mask
- .rodata        0x00078c10      0x13c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/theme_menu.o
-                0x00078c1c                theme_menu
-                0x00078c4c                browse_themes
-                0x00078c78                browse_wps
-                0x00078c98                browse_sbs
-                0x00078cb8                browse_fonts
-                0x00078cd8                bars_menu
-                0x00078d2c                clear_main_bd
- .rodata        0x00078d4c       0x90 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/plugin_menu.o
-                0x00078d64                plugin_menu
-                0x00078d7c                demos_item
-                0x00078d9c                apps_item
-                0x00078dbc                games_item
- .rodata        0x00078ddc      0x178 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/eq_menu.o
-                0x00078e84                equalizer_menu
-                0x00078e9c                eq_browse
-                0x00078ebc                eq_save
-                0x00078edc                eq_graphical
-                0x00078efc                advanced_menu
-                0x00078f1c                gain_menu
- .rodata        0x00078f54       0x16 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/buffering.o
- *fill*         0x00078f6a        0x2 
- .rodata        0x00078f6c        0x6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/voice_thread.o
- *fill*         0x00078f72        0x2 
- .rodata        0x00078f74       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/rbcodec_helpers.o
- .rodata        0x00078f84      0x1b4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/main_menu.o
-                0x00078fa8                main_menu_
-                0x00078fc0                info_menu
-                0x00078fd8                debug_menu_item
-                0x00078ff8                show_runtime_item
-                0x00079018                show_credits_item
-                0x00079038                timedate_item
-                0x00079058                show_info_item
-                0x00079078                manage_settings
-                0x00079090                reset_settings_item
-                0x000790b0                save_sound_item
-                0x000790d0                save_theme_item
-                0x000790f0                save_settings_item
-                0x00079110                browse_configs
- .rodata        0x00079138      0x1d4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/playback_menu.o
-                0x0007915c                playback_settings
-                0x000791a4                unplug_menu
-                0x00079210                replaygain_settings_menu
-                0x0007924c                crossfade_settings_menu
-                0x000792d0                ff_rewind_settings_menu
- .rodata        0x0007930c      0x104 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/playlist_menu.o
-                0x0007930c                playlist_options
-                0x00079324                playlist_settings
-                0x0007933c                viewer_settings_menu
-                0x00079378                clear_catalog_directory_item
-                0x000793b0                save_playlist
-                0x000793d0                view_cur_playlist
-                0x000793f0                create_playlist_item
- .rodata        0x00079410      0x460 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/settings_menu.o
-                0x0007942c                settings_menu_item
-                0x00079444                browse_langs
-                0x00079464                hotkey_menu
-                0x00079494                voice_settings_menu
-                0x000794f4                autoresume_menu
-                0x00079524                bookmark_settings_menu
-                0x0007956c                startup_shutdown_menu
-                0x000795a8                sleeptimer_toggle
-                0x000795e8                system_menu
-                0x00079630                keyclick_menu
-                0x0007966c                limits_menu
-                0x000796a8                disk_menu
-                0x000796d8                battery_menu
-                0x000796fc                file_menu
-                0x00079714                clear_start_directory_item
-                0x00079794                tagcache_menu
-                0x000797ac                tc_paths
-                0x000797cc                tc_import
-                0x000797ec                tc_export
-                0x00079818                tc_update
-                0x00079838                tc_init
- .rodata        0x00079870      0x1d4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/sound_menu.o
-                0x00079870                sound_settings
-                0x00079888                compressor_menu
-                0x000798e8                surround_menu
-                0x00079948                pbe_menu
-                0x0007999c                crossfeed_menu
- .rodata        0x00079a44       0x64 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/time_menu.o
-                0x00079a44                time_menu
-                0x00079a5c                alarm_screen_call
-                0x00079a88                time_set
- .rodata        0x00079aa8       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/misc.o
-                0x00079ad8                kbyte_units
-                0x00079adc                byte_units
- .rodata        0x00079aec      0x5e0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/onplay.o
-                0x00079afc                bookmark_create_menu_item
-                0x00079b08                bookmark_load_menu_item
-                0x00079b20                view_playlist_item
-                0x00079b2c                i_shuf_pl_item
-                0x00079b38                q_last_shuf_pl_item
-                0x00079b44                i_last_shuf_pl_item
-                0x00079b50                properties_item
-                0x00079b5c                clipboard_paste_item
-                0x00079b68                create_dir_item
-                0x00079b74                clipboard_cut_item
-                0x00079b80                rename_file_item
-                0x00079b8c                clipboard_copy_item
-                0x00079b98                add_to_faves_item
-                0x00079ba4                set_startdir_item
-                0x00079bb0                delete_dir_item
-                0x00079bbc                set_catalogdir_item
-                0x00079bc8                list_viewers_item
-                0x00079bd4                delete_file_item
-                0x00079be0                set_backdrop_item
-                0x00079dc0                pitch_screen_item
-                0x00079de0                browse_id3_item
-                0x00079e00                view_cue_item
-                0x00079e38                rating_item
-                0x00079e64                cat_add_to_new
-                0x00079e84                cat_add_to_list
-                0x00079ed8                replace_pl_item
-                0x00079f0c                q_shuf_pl_item
-                0x00079f2c                q_last_pl_item
-                0x00079f4c                q_first_pl_item
-                0x00079f6c                q_pl_item
-                0x00079fb4                i_last_pl_item
-                0x00079fd4                i_first_pl_item
-                0x00079ff4                i_pl_item
-                0x0007a02c                reshuffle_item
-                0x0007a04c                playlist_save_item
-                0x0007a06c                search_playlist_item
- .rodata        0x0007a0cc       0x94 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playlist.o
- .rodata        0x0007a160       0xbc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playlist_viewer.o
- .rodata        0x0007a21c      0x5a8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugin.o
- .rodata        0x0007a7c4      0x188 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/root_menu.o
- .rodata        0x0007a94c       0xd4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/screens.o
- .rodata        0x0007aa20       0x2c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/settings.o
- .rodata        0x0007aa4c     0x1a07 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/settings_list.o
-                0x0007aa4c                nb_settings
-                0x0007aa50                settings
- *fill*         0x0007c453        0x1 
- .rodata        0x0007c454       0x4c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/shortcuts.o
- .rodata        0x0007c4a0        0xf /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/cuesheet.o
- *fill*         0x0007c4af        0x1 
- .rodata        0x0007c4b0       0xd0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/talk.o
-                0x0007c578                file_thumbnail_ext
-                0x0007c57c                dir_thumbnail_name
- .rodata        0x0007c580       0x60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/tree.o
- .rodata        0x0007c5e0      0x1fc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/tagtree.o
- .rodata        0x0007c7dc        0x6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/filetree.o
- .rodata        0x0007c7e2       0x2d /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/list.o
- *fill*         0x0007c80f        0x1 
- .rodata        0x0007c810       0x54 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/option_select.o
- .rodata        0x0007c864       0x5c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/pitchscreen.o
- .rodata        0x0007c8c0       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/quickscreen.o
- .rodata        0x0007c8d4        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/folder_select.o
- .rodata        0x0007c8dc       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/mask_select.o
- .rodata        0x0007c8ec       0x54 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/wps.o
- .rodata        0x0007c940       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_display.o
- .rodata        0x0007c968       0x20 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_engine.o
- .rodata        0x0007c988      0x11b /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_parser.o
- *fill*         0x0007caa3        0x1 
- .rodata        0x0007caa4       0xd2 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_render.o
- .rodata        0x0007cb76      0x1f4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_tokens.o
- *fill*         0x0007cd6a        0x2 
- .rodata        0x0007cd6c       0x74 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/recorder/bmp.o
-                0x0007cd90                dither_table
- .rodata        0x0007cde0       0xa0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/recorder/icons.o
-                0x0007cde0                bitmap_icon_disk
-                0x0007cdec                bitmap_icons_7x8
-                0x0007ce6c                bitmap_icons_5x8
- .rodata        0x0007ce80      0x1e2 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/recorder/keyboard.o
- *fill*         0x0007d062        0x2 
- .rodata        0x0007d064       0xa0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/recorder/peakmeter.o
- .rodata        0x0007d104      0x7e0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/recorder/jpeg_load.o
- .rodata        0x0007d8e4       0x19 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/recorder/albumart.o
- *fill*         0x0007d8fd        0x3 
- .rodata        0x0007d900        0x6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/audio_thread.o
- *fill*         0x0007d906        0x2 
- .rodata        0x0007d908       0x13 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/pcmbuf.o
- *fill*         0x0007d91b        0x1 
- .rodata        0x0007d91c       0x22 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/codec_thread.o
- *fill*         0x0007d93e        0x2 
- .rodata        0x0007d940       0x94 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playback.o
- .rodata        0x0007d9d4       0x9d /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/tagcache.o
- *fill*         0x0007da71        0x3 
- .rodata        0x0007da74      0x488 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/keymaps/keymap-ipod.o
- .rodata        0x0007defc       0xd4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/bitmaps/mono/default_icons.o
-                0x0007defc                bm_default_icons
-                0x0007df10                default_icons
- .rodata        0x0007dfd0      0x85c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/bitmaps/native/rockboxlogo.160x53x2.o
-                0x0007dfd0                bm_rockboxlogo
-                0x0007dfe4                rockboxlogo
- .rodata        0x0007e82c      0x434 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/bitmaps/native/usblogo.128x33x2.o
-                0x0007e82c                bm_usblogo
-                0x0007e840                usblogo
- .rodata        0x0007ec60     0x1e37 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lang/lang_core.o
-                0x0007ec60                core_language_builtin
- *fill*         0x00080a97        0x1 
- .rodata        0x00080a98        0xa /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(backlight.o)
- *fill*         0x00080aa2        0x2 
- .rodata        0x00080aa4       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(powermgmt.o)
- .rodata        0x00080ac0        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(usb.o)
- .rodata        0x00080ac4      0x101 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(ctype.o)
-                0x00080ac4                _ctype_
- *fill*         0x00080bc5        0x3 
- .rodata        0x00080bc8       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(mktime.o)
- .rodata        0x00080bf8       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(gmtime.o)
- *fill*         0x00080c12        0x2 
- .rodata        0x00080c14       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(version.o)
-                0x00080c14                rbversion
- .rodata        0x00080c24       0x40 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(crc32.o)
- .rodata        0x00080c64        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(loader_strerror.o)
- .rodata        0x00080c6c        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(disk.o)
- .rodata        0x00080c70       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(dircache.o)
- .rodata        0x00080c88       0x69 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(format.o)
- *fill*         0x00080cf1        0x3 
- .rodata        0x00080cf4        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(timefuncs.o)
- .rodata        0x00080d00       0xc6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(unicode.o)
- *fill*         0x00080dc6        0x2 
- .rodata        0x00080dc8       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(scroll_engine.o)
- .rodata        0x00080de2        0xd /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(bidi.o)
- *fill*         0x00080def        0x1 
- .rodata        0x00080df0       0x99 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(hangul.o)
-                0x00080df0                jamo_table
- *fill*         0x00080e89        0x3 
- .rodata        0x00080e8c       0x46 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(screendump.o)
- *fill*         0x00080ed2        0x2 
- .rodata        0x00080ed4       0x84 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(lcd-2bit-horz.o)
-                0x00080ed8                lcd_pixelfuncs_backdrop
-                0x00080ef8                lcd_blockfuncs_backdrop
-                0x00080f18                lcd_pixelfuncs_bgcolor
-                0x00080f38                lcd_blockfuncs_bgcolor
- .rodata        0x00080f58      0x238 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(diacritic.o)
- .rodata        0x00081190        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(ata.o)
- .rodata        0x00081194       0x3b /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(fat.o)
- *fill*         0x000811cf        0x1 
- .rodata        0x000811d0        0x7 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(rtc_pcf50605.o)
- *fill*         0x000811d7        0x1 
- .rodata        0x000811d8       0x8c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(sound.o)
- .rodata        0x00081264       0x48 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(pcm_sampr.o)
-                0x00081264                hw_freq_sampr
-                0x0008127c                audio_master_sampr_list
- .rodata        0x000812ac        0x6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(wm8731.o)
- *fill*         0x000812b2        0x2 
- .rodata        0x000812b4       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(system-arm.o)
- .rodata        0x000812c8        0xa /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(piezo.o)
- *fill*         0x000812d2        0x2 
- .rodata        0x000812d4       0x36 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(powermgmt-ipod-pcf.o)
-                0x000812d4                percent_to_volt_charge
-                0x000812ec                percent_to_volt_discharge
-                0x00081304                battery_level_shutoff
-                0x00081308                battery_level_dangerous
- *fill*         0x0008130a        0x2 
- .rodata        0x0008130c       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(button-1g-3g.o)
- .rodata        0x0008131c       0x27 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(mrsw_lock.o)
- *fill*         0x00081343        0x1 
- .rodata        0x00081344        0xb /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(mutex.o)
- *fill*         0x0008134f        0x1 
- .rodata        0x00081350       0x2b /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(queue.o)
+ .rodata        0x000782e0       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/action.o
+ .rodata        0x00078310       0x4b /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/alarm_menu.o
+ *fill*         0x0007835b        0x1 
+ .rodata        0x0007835c       0x40 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/bookmark.o
+ .rodata        0x0007839c       0xd0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/debug_menu.o
+ .rodata        0x0007846c      0x4c0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/filetypes.o
+ .rodata        0x0007892c       0xa4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menu.o
+ .rodata        0x000789d0      0x230 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/display_menu.o
+                0x00078a00                display_menu
+                0x00078a24                peak_meter_menu
+                0x00078a3c                peak_meter_max_item
+                0x00078a5c                peak_meter_min_item
+                0x00078a7c                peak_meter_scale_item
+                0x00078ac0                scroll_settings_menu
+                0x00078b44                lcd_settings
+                0x00078b80                sel_backlight
+                0x00078b98                sel_backlight_mask
+ .rodata        0x00078c00      0x13c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/theme_menu.o
+                0x00078c0c                theme_menu
+                0x00078c3c                browse_themes
+                0x00078c68                browse_wps
+                0x00078c88                browse_sbs
+                0x00078ca8                browse_fonts
+                0x00078cc8                bars_menu
+                0x00078d1c                clear_main_bd
+ .rodata        0x00078d3c       0x90 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/plugin_menu.o
+                0x00078d54                plugin_menu
+                0x00078d6c                demos_item
+                0x00078d8c                apps_item
+                0x00078dac                games_item
+ .rodata        0x00078dcc      0x178 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/eq_menu.o
+                0x00078e74                equalizer_menu
+                0x00078e8c                eq_browse
+                0x00078eac                eq_save
+                0x00078ecc                eq_graphical
+                0x00078eec                advanced_menu
+                0x00078f0c                gain_menu
+ .rodata        0x00078f44       0x16 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/buffering.o
+ *fill*         0x00078f5a        0x2 
+ .rodata        0x00078f5c        0x6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/voice_thread.o
+ *fill*         0x00078f62        0x2 
+ .rodata        0x00078f64       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/rbcodec_helpers.o
+ .rodata        0x00078f74      0x1b4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/main_menu.o
+                0x00078f98                main_menu_
+                0x00078fb0                info_menu
+                0x00078fc8                debug_menu_item
+                0x00078fe8                show_runtime_item
+                0x00079008                show_credits_item
+                0x00079028                timedate_item
+                0x00079048                show_info_item
+                0x00079068                manage_settings
+                0x00079080                reset_settings_item
+                0x000790a0                save_sound_item
+                0x000790c0                save_theme_item
+                0x000790e0                save_settings_item
+                0x00079100                browse_configs
+ .rodata        0x00079128      0x1d4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/playback_menu.o
+                0x0007914c                playback_settings
+                0x00079194                unplug_menu
+                0x00079200                replaygain_settings_menu
+                0x0007923c                crossfade_settings_menu
+                0x000792c0                ff_rewind_settings_menu
+ .rodata        0x000792fc      0x104 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/playlist_menu.o
+                0x000792fc                playlist_options
+                0x00079314                playlist_settings
+                0x0007932c                viewer_settings_menu
+                0x00079368                clear_catalog_directory_item
+                0x000793a0                save_playlist
+                0x000793c0                view_cur_playlist
+                0x000793e0                create_playlist_item
+ .rodata        0x00079400      0x460 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/settings_menu.o
+                0x0007941c                settings_menu_item
+                0x00079434                browse_langs
+                0x00079454                hotkey_menu
+                0x00079484                voice_settings_menu
+                0x000794e4                autoresume_menu
+                0x00079514                bookmark_settings_menu
+                0x0007955c                startup_shutdown_menu
+                0x00079598                sleeptimer_toggle
+                0x000795d8                system_menu
+                0x00079620                keyclick_menu
+                0x0007965c                limits_menu
+                0x00079698                disk_menu
+                0x000796c8                battery_menu
+                0x000796ec                file_menu
+                0x00079704                clear_start_directory_item
+                0x00079784                tagcache_menu
+                0x0007979c                tc_paths
+                0x000797bc                tc_import
+                0x000797dc                tc_export
+                0x00079808                tc_update
+                0x00079828                tc_init
+ .rodata        0x00079860      0x1d4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/sound_menu.o
+                0x00079860                sound_settings
+                0x00079878                compressor_menu
+                0x000798d8                surround_menu
+                0x00079938                pbe_menu
+                0x0007998c                crossfeed_menu
+ .rodata        0x00079a34       0x64 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/time_menu.o
+                0x00079a34                time_menu
+                0x00079a4c                alarm_screen_call
+                0x00079a78                time_set
+ .rodata        0x00079a98       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/misc.o
+                0x00079ac8                kbyte_units
+                0x00079acc                byte_units
+ .rodata        0x00079adc      0x5e0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/onplay.o
+                0x00079aec                bookmark_create_menu_item
+                0x00079af8                bookmark_load_menu_item
+                0x00079b10                view_playlist_item
+                0x00079b1c                i_shuf_pl_item
+                0x00079b28                q_last_shuf_pl_item
+                0x00079b34                i_last_shuf_pl_item
+                0x00079b40                properties_item
+                0x00079b4c                clipboard_paste_item
+                0x00079b58                create_dir_item
+                0x00079b64                clipboard_cut_item
+                0x00079b70                rename_file_item
+                0x00079b7c                clipboard_copy_item
+                0x00079b88                add_to_faves_item
+                0x00079b94                set_startdir_item
+                0x00079ba0                delete_dir_item
+                0x00079bac                set_catalogdir_item
+                0x00079bb8                list_viewers_item
+                0x00079bc4                delete_file_item
+                0x00079bd0                set_backdrop_item
+                0x00079db0                pitch_screen_item
+                0x00079dd0                browse_id3_item
+                0x00079df0                view_cue_item
+                0x00079e28                rating_item
+                0x00079e54                cat_add_to_new
+                0x00079e74                cat_add_to_list
+                0x00079ec8                replace_pl_item
+                0x00079efc                q_shuf_pl_item
+                0x00079f1c                q_last_pl_item
+                0x00079f3c                q_first_pl_item
+                0x00079f5c                q_pl_item
+                0x00079fa4                i_last_pl_item
+                0x00079fc4                i_first_pl_item
+                0x00079fe4                i_pl_item
+                0x0007a01c                reshuffle_item
+                0x0007a03c                playlist_save_item
+                0x0007a05c                search_playlist_item
+ .rodata        0x0007a0bc       0x94 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playlist.o
+ .rodata        0x0007a150       0xbc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playlist_viewer.o
+ .rodata        0x0007a20c      0x5a8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugin.o
+ .rodata        0x0007a7b4      0x188 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/root_menu.o
+ .rodata        0x0007a93c       0xd4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/screens.o
+ .rodata        0x0007aa10       0x2c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/settings.o
+ .rodata        0x0007aa3c     0x1a07 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/settings_list.o
+                0x0007aa3c                nb_settings
+                0x0007aa40                settings
+ *fill*         0x0007c443        0x1 
+ .rodata        0x0007c444       0x4c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/shortcuts.o
+ .rodata        0x0007c490        0xf /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/cuesheet.o
+ *fill*         0x0007c49f        0x1 
+ .rodata        0x0007c4a0       0xd0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/talk.o
+                0x0007c568                file_thumbnail_ext
+                0x0007c56c                dir_thumbnail_name
+ .rodata        0x0007c570       0x60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/tree.o
+ .rodata        0x0007c5d0      0x1fc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/tagtree.o
+ .rodata        0x0007c7cc        0x6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/filetree.o
+ .rodata        0x0007c7d2       0x2d /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/list.o
+ *fill*         0x0007c7ff        0x1 
+ .rodata        0x0007c800       0x54 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/option_select.o
+ .rodata        0x0007c854       0x5c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/pitchscreen.o
+ .rodata        0x0007c8b0       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/quickscreen.o
+ .rodata        0x0007c8c4        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/folder_select.o
+ .rodata        0x0007c8cc       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/mask_select.o
+ .rodata        0x0007c8dc       0x54 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/wps.o
+ .rodata        0x0007c930       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_display.o
+ .rodata        0x0007c958       0x20 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_engine.o
+ .rodata        0x0007c978      0x11b /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_parser.o
+ *fill*         0x0007ca93        0x1 
+ .rodata        0x0007ca94       0xd2 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_render.o
+ .rodata        0x0007cb66      0x1f4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_tokens.o
+ *fill*         0x0007cd5a        0x2 
+ .rodata        0x0007cd5c       0x74 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/recorder/bmp.o
+                0x0007cd80                dither_table
+ .rodata        0x0007cdd0       0xa0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/recorder/icons.o
+                0x0007cdd0                bitmap_icon_disk
+                0x0007cddc                bitmap_icons_7x8
+                0x0007ce5c                bitmap_icons_5x8
+ .rodata        0x0007ce70      0x1e2 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/recorder/keyboard.o
+ *fill*         0x0007d052        0x2 
+ .rodata        0x0007d054       0xa0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/recorder/peakmeter.o
+ .rodata        0x0007d0f4      0x7e0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/recorder/jpeg_load.o
+ .rodata        0x0007d8d4       0x19 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/recorder/albumart.o
+ *fill*         0x0007d8ed        0x3 
+ .rodata        0x0007d8f0        0x6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/audio_thread.o
+ *fill*         0x0007d8f6        0x2 
+ .rodata        0x0007d8f8       0x13 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/pcmbuf.o
+ *fill*         0x0007d90b        0x1 
+ .rodata        0x0007d90c       0x22 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/codec_thread.o
+ *fill*         0x0007d92e        0x2 
+ .rodata        0x0007d930       0x94 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playback.o
+ .rodata        0x0007d9c4       0x9d /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/tagcache.o
+ *fill*         0x0007da61        0x3 
+ .rodata        0x0007da64      0x488 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/keymaps/keymap-ipod.o
+ .rodata        0x0007deec       0xd4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/bitmaps/mono/default_icons.o
+                0x0007deec                bm_default_icons
+                0x0007df00                default_icons
+ .rodata        0x0007dfc0      0x85c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/bitmaps/native/rockboxlogo.160x53x2.o
+                0x0007dfc0                bm_rockboxlogo
+                0x0007dfd4                rockboxlogo
+ .rodata        0x0007e81c      0x434 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/bitmaps/native/usblogo.128x33x2.o
+                0x0007e81c                bm_usblogo
+                0x0007e830                usblogo
+ .rodata        0x0007ec50     0x1e37 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lang/lang_core.o
+                0x0007ec50                core_language_builtin
+ *fill*         0x00080a87        0x1 
+ .rodata        0x00080a88        0xa /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(backlight.o)
+ *fill*         0x00080a92        0x2 
+ .rodata        0x00080a94       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(powermgmt.o)
+ .rodata        0x00080ab0        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(usb.o)
+ .rodata        0x00080ab4      0x101 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(ctype.o)
+                0x00080ab4                _ctype_
+ *fill*         0x00080bb5        0x3 
+ .rodata        0x00080bb8       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(mktime.o)
+ .rodata        0x00080be8       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(gmtime.o)
+ *fill*         0x00080c02        0x2 
+ .rodata        0x00080c04       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(version.o)
+                0x00080c04                rbversion
+ .rodata        0x00080c14       0x40 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(crc32.o)
+ .rodata        0x00080c54        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(loader_strerror.o)
+ .rodata        0x00080c5c        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(disk.o)
+ .rodata        0x00080c60       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(dircache.o)
+ .rodata        0x00080c78       0x69 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(format.o)
+ *fill*         0x00080ce1        0x3 
+ .rodata        0x00080ce4        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(timefuncs.o)
+ .rodata        0x00080cf0       0xc6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(unicode.o)
+ *fill*         0x00080db6        0x2 
+ .rodata        0x00080db8       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(scroll_engine.o)
+ .rodata        0x00080dd2        0xd /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(bidi.o)
+ *fill*         0x00080ddf        0x1 
+ .rodata        0x00080de0       0x99 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(hangul.o)
+                0x00080de0                jamo_table
+ *fill*         0x00080e79        0x3 
+ .rodata        0x00080e7c       0x46 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(screendump.o)
+ *fill*         0x00080ec2        0x2 
+ .rodata        0x00080ec4       0x84 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(lcd-2bit-horz.o)
+                0x00080ec8                lcd_pixelfuncs_backdrop
+                0x00080ee8                lcd_blockfuncs_backdrop
+                0x00080f08                lcd_pixelfuncs_bgcolor
+                0x00080f28                lcd_blockfuncs_bgcolor
+ .rodata        0x00080f48      0x238 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(diacritic.o)
+ .rodata        0x00081180        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(ata.o)
+ .rodata        0x00081184       0x3b /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(fat.o)
+ *fill*         0x000811bf        0x1 
+ .rodata        0x000811c0        0x7 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(rtc_pcf50605.o)
+ *fill*         0x000811c7        0x1 
+ .rodata        0x000811c8       0x8c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(sound.o)
+ .rodata        0x00081254       0x48 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(pcm_sampr.o)
+                0x00081254                hw_freq_sampr
+                0x0008126c                audio_master_sampr_list
+ .rodata        0x0008129c        0x6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(wm8731.o)
+ *fill*         0x000812a2        0x2 
+ .rodata        0x000812a4       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(system-arm.o)
+ .rodata        0x000812b8        0xa /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(piezo.o)
+ *fill*         0x000812c2        0x2 
+ .rodata        0x000812c4       0x36 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(powermgmt-ipod-pcf.o)
+                0x000812c4                percent_to_volt_charge
+                0x000812dc                percent_to_volt_discharge
+                0x000812f4                battery_level_shutoff
+                0x000812f8                battery_level_dangerous
+ *fill*         0x000812fa        0x2 
+ .rodata        0x000812fc       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(button-1g-3g.o)
+ .rodata        0x0008130c       0x27 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(mrsw_lock.o)
+ *fill*         0x00081333        0x1 
+ .rodata        0x00081334        0xb /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(mutex.o)
+ *fill*         0x0008133f        0x1 
+ .rodata        0x00081340       0x2b /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(queue.o)
+ *fill*         0x0008136b        0x1 
+ .rodata        0x0008136c        0xf /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(semaphore.o)
  *fill*         0x0008137b        0x1 
- .rodata        0x0008137c        0xf /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(semaphore.o)
- *fill*         0x0008138b        0x1 
- .rodata        0x0008138c       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(thread.o)
-                0x00081398                idle_stacks
- .rodata        0x000813a0        0xd /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(thread-common.o)
-                0x000813a8                __main_thread_name_str
- *fill*         0x000813ad        0x3 
- .rodata        0x000813b0      0x6f6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(sysfont.o)
-                0x000813b0                sysfont
- *fill*         0x00081aa6        0x2 
- .rodata        0x00081aa8      0x478 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(arabjoin.o)
-                0x00081aa8                jointable
-                0x00081ef8                lamaleph
-                0x00081f18                zwj
- .rodata        0x00081f20      0x1d0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(modes_wb.o)
-                0x00081f20                speex_mode_list
-                0x00081f2c                speex_wb_mode
- .rodata        0x000820f0       0x6b /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(sb_celp.o)
- .rodata        0x0008215b        0x9 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(speex.o)
- .rodata        0x00082164       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(filters.o)
- *fill*         0x0008218e        0x2 
- .rodata        0x00082190      0x140 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(hexc_10_32_table.o)
-                0x00082190                hexc_10_32_table
- .rodata        0x000822d0      0x400 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(hexc_table.o)
-                0x000822d0                hexc_table
- .rodata        0x000826d0      0x400 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(high_lsp_tables.o)
-                0x000826d0                high_lsp_cdbk2
-                0x000828d0                high_lsp_cdbk
- .rodata        0x00082ad0      0x780 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(lsp_tables_nb.o)
-                0x00082ad0                cdbk_nb_high2
-                0x00082c10                cdbk_nb_high1
-                0x00082d50                cdbk_nb_low2
-                0x00082e90                cdbk_nb_low1
-                0x00082fd0                cdbk_nb
- .rodata        0x00083250      0x318 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(modes.o)
-                0x00083250                speex_nb_mode
- .rodata        0x00083568       0x90 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(nb_celp.o)
-                0x000835e4                attenuation
- .rodata        0x000835f8       0xa0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(exc_10_16_table.o)
-                0x000835f8                exc_10_16_table
- .rodata        0x00083698      0x140 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(exc_10_32_table.o)
-                0x00083698                exc_10_32_table
- .rodata        0x000837d8      0x280 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(exc_20_32_table.o)
-                0x000837d8                exc_20_32_table
- .rodata        0x00083a58      0x500 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(exc_5_256_table.o)
-                0x00083a58                exc_5_256_table
- .rodata        0x00083f58      0x140 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(exc_5_64_table.o)
-                0x00083f58                exc_5_64_table
- .rodata        0x00084098      0x400 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(exc_8_128_table.o)
-                0x00084098                exc_8_128_table
- .rodata        0x00084498      0x200 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(gain_table.o)
-                0x00084498                gain_cdbk_nb
- .rodata        0x00084698       0x80 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(gain_table_lbr.o)
-                0x00084698                gain_cdbk_lbr
- .rodata        0x00084718      0x57a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(metadata.o)
-                0x00084748                audio_formats
- *fill*         0x00084c92        0x2 
- .rodata        0x00084c94      0x494 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(id3tags.o)
- .rodata        0x00085128       0xf8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mp3data.o)
- .rodata        0x00085220       0x20 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(channel_mode.o)
-                0x00085238                CHANNEL_MODE_proc_db_entry
- .rodata        0x00085240      0x128 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(compressor.o)
-                0x00085360                COMPRESSOR_proc_db_entry
- .rodata        0x00085368       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(crossfeed.o)
-                0x00085370                CROSSFEED_proc_db_entry
- .rodata        0x00085378       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_core.o)
- .rodata        0x000853a8        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(pbe.o)
-                0x000853a8                PBE_proc_db_entry
- .rodata        0x000853b0        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(afr.o)
-                0x000853b0                AFR_proc_db_entry
- .rodata        0x000853b8       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(surround.o)
-                0x000853c0                SURROUND_proc_db_entry
- .rodata        0x000853c8       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_misc.o)
-                0x000853d8                MISC_HANDLER_proc_db_entry
- .rodata        0x000853e0       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_sample_input.o)
- .rodata        0x00085404       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_sample_output.o)
- .rodata        0x00085414       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(eq.o)
-                0x0008541c                EQUALIZER_proc_db_entry
- .rodata        0x00085424       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(resample.o)
-                0x00085430                RESAMPLE_proc_db_entry
- .rodata        0x00085438        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(pga.o)
-                0x00085438                PGA_proc_db_entry
- .rodata        0x00085440       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(tdspeed.o)
-                0x00085460                TIMESTRETCH_proc_db_entry
- .rodata        0x00085468        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(tone_controls.o)
-                0x00085468                TONE_CONTROLS_proc_db_entry
- .rodata        0x00085470       0x11 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(metadata_common.o)
- *fill*         0x00085481        0x3 
- .rodata        0x00085484       0x74 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(a52.o)
- .rodata        0x000854f8       0x80 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(asf.o)
- .rodata        0x00085578        0x9 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(au.o)
- *fill*         0x00085581        0x3 
- .rodata        0x00085584       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mp4.o)
- .rodata        0x000855b4       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mpc.o)
- .rodata        0x000855c4       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(oma.o)
- .rodata        0x000855d4       0x60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(smaf.o)
- .rodata        0x00085634       0xb9 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(wave.o)
- *fill*         0x000856ed        0x3 
- .rodata        0x000856f0       0x3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(wavpack.o)
- .rodata        0x0008572c       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(backtrace.o)
-                0x0008572c                cliCallbacks
- .rodata        0x0008573c       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(unwarm_thumb.o)
- .rodata        0x0008574c       0x38 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(unwarm_arm.o)
- .rodata        0x00085784       0x50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libskin_parser.a(skin_parser.o)
- .rodata        0x000857d4      0xb6a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libskin_parser.a(tag_table.o)
+ .rodata        0x0008137c       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(thread.o)
+                0x00081388                idle_stacks
+ .rodata        0x00081390        0xd /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(thread-common.o)
+                0x00081398                __main_thread_name_str
+ *fill*         0x0008139d        0x3 
+ .rodata        0x000813a0      0x6f6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(sysfont.o)
+                0x000813a0                sysfont
+ *fill*         0x00081a96        0x2 
+ .rodata        0x00081a98      0x478 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(arabjoin.o)
+                0x00081a98                jointable
+                0x00081ee8                lamaleph
+                0x00081f08                zwj
+ .rodata        0x00081f10      0x1d0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(modes_wb.o)
+                0x00081f10                speex_mode_list
+                0x00081f1c                speex_wb_mode
+ .rodata        0x000820e0       0x6b /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(sb_celp.o)
+ .rodata        0x0008214b        0x9 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(speex.o)
+ .rodata        0x00082154       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(filters.o)
+ *fill*         0x0008217e        0x2 
+ .rodata        0x00082180      0x140 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(hexc_10_32_table.o)
+                0x00082180                hexc_10_32_table
+ .rodata        0x000822c0      0x400 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(hexc_table.o)
+                0x000822c0                hexc_table
+ .rodata        0x000826c0      0x400 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(high_lsp_tables.o)
+                0x000826c0                high_lsp_cdbk2
+                0x000828c0                high_lsp_cdbk
+ .rodata        0x00082ac0      0x780 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(lsp_tables_nb.o)
+                0x00082ac0                cdbk_nb_high2
+                0x00082c00                cdbk_nb_high1
+                0x00082d40                cdbk_nb_low2
+                0x00082e80                cdbk_nb_low1
+                0x00082fc0                cdbk_nb
+ .rodata        0x00083240      0x318 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(modes.o)
+                0x00083240                speex_nb_mode
+ .rodata        0x00083558       0x90 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(nb_celp.o)
+                0x000835d4                attenuation
+ .rodata        0x000835e8       0xa0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(exc_10_16_table.o)
+                0x000835e8                exc_10_16_table
+ .rodata        0x00083688      0x140 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(exc_10_32_table.o)
+                0x00083688                exc_10_32_table
+ .rodata        0x000837c8      0x280 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(exc_20_32_table.o)
+                0x000837c8                exc_20_32_table
+ .rodata        0x00083a48      0x500 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(exc_5_256_table.o)
+                0x00083a48                exc_5_256_table
+ .rodata        0x00083f48      0x140 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(exc_5_64_table.o)
+                0x00083f48                exc_5_64_table
+ .rodata        0x00084088      0x400 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(exc_8_128_table.o)
+                0x00084088                exc_8_128_table
+ .rodata        0x00084488      0x200 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(gain_table.o)
+                0x00084488                gain_cdbk_nb
+ .rodata        0x00084688       0x80 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(gain_table_lbr.o)
+                0x00084688                gain_cdbk_lbr
+ .rodata        0x00084708      0x57a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(metadata.o)
+                0x00084738                audio_formats
+ *fill*         0x00084c82        0x2 
+ .rodata        0x00084c84      0x494 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(id3tags.o)
+ .rodata        0x00085118       0xf8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mp3data.o)
+ .rodata        0x00085210       0x20 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(channel_mode.o)
+                0x00085228                CHANNEL_MODE_proc_db_entry
+ .rodata        0x00085230      0x128 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(compressor.o)
+                0x00085350                COMPRESSOR_proc_db_entry
+ .rodata        0x00085358       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(crossfeed.o)
+                0x00085360                CROSSFEED_proc_db_entry
+ .rodata        0x00085368       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_core.o)
+ .rodata        0x00085398        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(pbe.o)
+                0x00085398                PBE_proc_db_entry
+ .rodata        0x000853a0        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(afr.o)
+                0x000853a0                AFR_proc_db_entry
+ .rodata        0x000853a8       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(surround.o)
+                0x000853b0                SURROUND_proc_db_entry
+ .rodata        0x000853b8       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_misc.o)
+                0x000853c8                MISC_HANDLER_proc_db_entry
+ .rodata        0x000853d0       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_sample_input.o)
+ .rodata        0x000853f4       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_sample_output.o)
+ .rodata        0x00085404       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(eq.o)
+                0x0008540c                EQUALIZER_proc_db_entry
+ .rodata        0x00085414       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(resample.o)
+                0x00085420                RESAMPLE_proc_db_entry
+ .rodata        0x00085428        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(pga.o)
+                0x00085428                PGA_proc_db_entry
+ .rodata        0x00085430       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(tdspeed.o)
+                0x00085450                TIMESTRETCH_proc_db_entry
+ .rodata        0x00085458        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(tone_controls.o)
+                0x00085458                TONE_CONTROLS_proc_db_entry
+ .rodata        0x00085460       0x11 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(metadata_common.o)
+ *fill*         0x00085471        0x3 
+ .rodata        0x00085474       0x74 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(a52.o)
+ .rodata        0x000854e8       0x80 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(asf.o)
+ .rodata        0x00085568        0x9 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(au.o)
+ *fill*         0x00085571        0x3 
+ .rodata        0x00085574       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mp4.o)
+ .rodata        0x000855a4       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mpc.o)
+ .rodata        0x000855b4       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(oma.o)
+ .rodata        0x000855c4       0x60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(smaf.o)
+ .rodata        0x00085624       0xb9 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(wave.o)
+ *fill*         0x000856dd        0x3 
+ .rodata        0x000856e0       0x3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(wavpack.o)
+ .rodata        0x0008571c       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(backtrace.o)
+                0x0008571c                cliCallbacks
+ .rodata        0x0008572c       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(unwarm_thumb.o)
+ .rodata        0x0008573c       0x38 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(unwarm_arm.o)
+ .rodata        0x00085774       0x50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libskin_parser.a(skin_parser.o)
+ .rodata        0x000857c4      0xb6a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libskin_parser.a(tag_table.o)
  *(.rodata*)
- *fill*         0x0008633e        0x2 
+ *fill*         0x0008632e        0x2 
  .rodata.str1.4
-                0x00086340     0x4fa0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/logfdisp.o
+                0x00086330     0x4fac /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/logfdisp.o
                                  0x2f (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/action.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/action.o
                                  0x55 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/alarm_menu.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/alarm_menu.o
                                   0xa (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/bookmark.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/bookmark.o
                                  0x8a (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/debug_menu.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/debug_menu.o
                                 0xa86 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/filetypes.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/filetypes.o
                                 0x1b5 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/main.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/main.o
                                  0x9b (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menu.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menu.o
                                   0xe (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/display_menu.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/display_menu.o
                                   0x2 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/theme_menu.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/theme_menu.o
                                  0x54 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/plugin_menu.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/plugin_menu.o
                                  0x46 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/eq_menu.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/eq_menu.o
                                  0x92 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/buffering.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/buffering.o
                                  0x19 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/voice_thread.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/voice_thread.o
                                   0xa (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/rbcodec_helpers.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/rbcodec_helpers.o
                                  0x3e (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/main_menu.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/main_menu.o
                                  0x4e (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/playlist_menu.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/playlist_menu.o
                                  0x2a (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/settings_menu.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/settings_menu.o
                                  0x24 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/time_menu.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/time_menu.o
                                  0x35 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/misc.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/misc.o
                                  0x5c (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/onplay.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/onplay.o
                                  0x23 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playlist.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playlist.o
                                  0xf4 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playlist_catalog.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playlist_catalog.o
                                  0x32 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playlist_viewer.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playlist_viewer.o
                                  0x2a (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugin.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugin.o
                                  0x27 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/root_menu.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/root_menu.o
                                  0xaa (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/screens.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/screens.o
                                  0x5e (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/settings.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/settings.o
                                 0x130 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/settings_list.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/settings_list.o
                                0x14b5 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/shortcuts.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/shortcuts.o
                                 0x105 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/cuesheet.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/cuesheet.o
                                  0x77 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/talk.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/talk.o
                                  0x8e (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/tree.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/tree.o
                                  0xb1 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/tagtree.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/tagtree.o
                                 0x252 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/filetree.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/filetree.o
                                  0x38 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/scrobbler.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/scrobbler.o
                                  0x86 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/icon.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/icon.o
                                  0x24 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/line.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/line.o
                                   0x7 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/bitmap/list.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/bitmap/list.o
                                  0x2f (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/option_select.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/option_select.o
                                  0x5f (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/pitchscreen.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/pitchscreen.o
                                  0x52 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/quickscreen.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/quickscreen.o
                                   0x7 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/folder_select.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/folder_select.o
                                  0x2f (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/mask_select.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/mask_select.o
                                   0x1 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/wps.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/wps.o
                                  0xca (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/splash.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/splash.o
                                   0x7 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/statusbar.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/statusbar.o
                                  0x1e (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/statusbar-skinned.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/statusbar-skinned.o
                                  0x5d (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/viewport.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/viewport.o
                                  0x46 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_backdrops.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_backdrops.o
                                  0x12 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_display.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_display.o
                                  0x19 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_engine.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_engine.o
                                  0x34 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_parser.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_parser.o
                                 0x123 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_render.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_render.o
                                   0x2 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_tokens.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_tokens.o
                                  0xec (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/recorder/keyboard.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/recorder/keyboard.o
                                 0x29e (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/recorder/albumart.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/recorder/albumart.o
                                  0x7c (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playback.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playback.o
                                  0x30 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/codecs.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/codecs.o
                                  0xe3 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/tagcache.o
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/tagcache.o
                                 0x20f (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(events.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(events.o)
                                  0x10 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(buflib.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(buflib.o)
                                  0x88 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(core_alloc.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(core_alloc.o)
                                  0x14 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(general.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(general.o)
                                  0x33 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(usb.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(usb.o)
                                  0x16 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(logf.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(logf.o)
                                  0x55 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(rolo.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(rolo.o)
                                  0x72 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(panic.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(panic.o)
                                   0x8 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(loader_strerror.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(loader_strerror.o)
                                  0x9e (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(file_internal.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(file_internal.o)
                                  0x17 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(dircache.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(dircache.o)
                                  0x2a (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(pathfuncs.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(pathfuncs.o)
                                   0x1 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(unicode.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(unicode.o)
                                  0xd8 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(scroll_engine.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(scroll_engine.o)
                                   0xc (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(font.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(font.o)
                                   0x9 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(screendump.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(screendump.o)
                                  0x12 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(lcd-2bit-horz.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(lcd-2bit-horz.o)
                                   0x2 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(ata.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(ata.o)
                                  0x27 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(fat.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(fat.o)
                                 0x11d (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(sound.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(sound.o)
                                   0xb (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(system-arm.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(system-arm.o)
                                  0x58 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(piezo.o)
-                                0x26e (size before relaxing)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(piezo.o)
+                                0x27a (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(usb-fw-pp5002.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(usb-fw-pp5002.o)
                                  0x12 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(debug-pp.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(debug-pp.o)
                                 0x11d (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(mrsw_lock.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(mrsw_lock.o)
                                  0x2c (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(mutex.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(mutex.o)
                                  0x2c (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(queue.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(queue.o)
                                  0x48 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(semaphore.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(semaphore.o)
                                  0x2c (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(thread.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(thread.o)
                                  0x4e (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(thread-common.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(thread-common.o)
                                  0x15 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(tick.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(tick.o)
                                  0x25 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(rb-loader.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(rb-loader.o)
                                  0x14 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(modes_wb.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(modes_wb.o)
                                  0x19 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(speex.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(speex.o)
                                  0x11 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(modes.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libspeex-voice.a(modes.o)
                                   0xb (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(metadata.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(metadata.o)
                                 0x219 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(id3tags.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(id3tags.o)
                                 0x755 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mp3data.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mp3data.o)
                                  0x15 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(pbe.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(pbe.o)
                                   0xf (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(surround.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(surround.o)
                                  0x14 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(replaygain.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(replaygain.o)
                                  0x9a (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(metadata_common.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(metadata_common.o)
                                  0xef (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(adx.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(adx.o)
                                   0xf (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(aiff.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(aiff.o)
                                  0x21 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(asap.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(asap.o)
                                  0x31 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(asf.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(asf.o)
                                  0xa2 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(au.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(au.o)
                                   0x5 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(ay.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(ay.o)
                                   0x9 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(flac.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(flac.o)
                                  0x20 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(gbs.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(gbs.o)
                                   0x4 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(hes.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(hes.o)
                                   0x5 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mod.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mod.o)
                                  0x33 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(monkeys.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(monkeys.o)
                                   0x5 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mp4.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mp4.o)
                                  0x51 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mpc.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(mpc.o)
                                  0x13 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(ogg.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(ogg.o)
                                  0x25 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(sid.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(sid.o)
                                   0x5 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(smaf.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(smaf.o)
                                  0x34 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(vgm.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(vgm.o)
                                   0xd (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(vorbis.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(vorbis.o)
                                  0x1d (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(wave.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(wave.o)
                                  0x79 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(wavpack.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(wavpack.o)
                                   0x5 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(ape.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(ape.o)
                                  0x45 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(backtrace.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(backtrace.o)
                                  0x27 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libskin_parser.a(skin_parser.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libskin_parser.a(skin_parser.o)
                                   0x1 (size before relaxing)
  .rodata.str1.4
-                0x0008b2e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libskin_parser.a(tag_table.o)
+                0x0008b2dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libskin_parser.a(tag_table.o)
                                 0x404 (size before relaxing)
  .rodata.atan_table
-                0x0008b2e0       0x80 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+                0x0008b2dc       0x80 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
  *(.rodata.str1.1)
  *(.rodata.str1.4)
-                0x0008b360                        . = ALIGN (0x4)
+                0x0008b35c                        . = ALIGN (0x4)
 
-.ARM.exidx      0x0008b360        0x8
- .ARM.exidx     0x0008b360        0x8 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+.ARM.exidx      0x0008b35c        0x8
+ .ARM.exidx     0x0008b35c        0x8 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
 
-.data           0x0008b368     0x1ab0
+.data           0x0008b364     0x1ab0
  *(.data*)
- .data          0x0008b368        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/action.o
- .data          0x0008b36c        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/bookmark.o
- .data          0x0008b374        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/debug_menu.o
- .data          0x0008b378       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/filetypes.o
- .data          0x0008b388       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menu.o
- .data          0x0008b3a4       0x70 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/display_menu.o
- .data          0x0008b414       0x58 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/theme_menu.o
- .data          0x0008b46c        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/plugin_menu.o
- .data          0x0008b478       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/eq_menu.o
- .data          0x0008b49c        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/voice_thread.o
- .data          0x0008b4a8        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/rbcodec_helpers.o
- .data          0x0008b4b4       0x50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/main_menu.o
- .data          0x0008b504       0x84 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/playback_menu.o
- .data          0x0008b588       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/playlist_menu.o
- .data          0x0008b5b0      0x120 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/settings_menu.o
- .data          0x0008b6d0       0x88 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/sound_menu.o
- .data          0x0008b758        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/time_menu.o
- .data          0x0008b764        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/misc.o
- .data          0x0008b768       0xc0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/onplay.o
- .data          0x0008b828        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playlist.o
- .data          0x0008b834       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playlist_viewer.o
- .data          0x0008b850        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugin.o
- .data          0x0008b858      0x168 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/root_menu.o
- .data          0x0008b9c0       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/screens.o
- .data          0x0008b9d0     0x10bc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/settings_list.o
-                0x0008ca14                eq_defaults
- .data          0x0008ca8c       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/shortcuts.o
- .data          0x0008ca9c        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/talk.o
- .data          0x0008caa8       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/tree.o
- .data          0x0008cab8        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/tagtree.o
- .data          0x0008cac4       0xfc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/screen_access.o
-                0x0008cac4                screens
- .data          0x0008cbc0        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/icon.o
- .data          0x0008cbcc        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/list.o
- .data          0x0008cbd0       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/folder_select.o
- .data          0x0008cbe4       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/mask_select.o
- .data          0x0008cbfc        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/scrollbar.o
- .data          0x0008cc00        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/statusbar-skinned.o
- .data          0x0008cc04       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_backdrops.o
- .data          0x0008cc14        0x1 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_engine.o
- *fill*         0x0008cc15        0x3 
- .data          0x0008cc18       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_parser.o
- .data          0x0008cc28       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/recorder/peakmeter.o
- .data          0x0008cc44        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/pcmbuf.o
- .data          0x0008cc50       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playback.o
- .data          0x0008cc68       0xa0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/codecs.o
-                0x0008cc68                ci
- .data          0x0008cd08       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/tagcache.o
- .data          0x0008cd1c        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(backlight.o)
- .data          0x0008cd24        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(powermgmt.o)
-                0x0008cd28                battery_percent
- .data          0x0008cd30        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(usb.o)
- .data          0x0008cd34        0x1 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(logf.o)
-                0x0008cd34                logfenabled
- *fill*         0x0008cd35        0x3 
- .data          0x0008cd38        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(timer.o)
- .data          0x0008cd3c       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(unicode.o)
- .data          0x0008cd50       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(scroll_engine.o)
-                0x0008cd50                lcd_scroll_info
- .data          0x0008cd6c        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(font.o)
- .data          0x0008cd78       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(lcd-2bit-horz.o)
-                0x0008cd78                lcd_framebuffer
-                0x0008cd7c                lcd_pixelfuncs
-                0x0008cd80                lcd_blockfuncs
- .data          0x0008cda8        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(button.o)
- .data          0x0008cdac       0x20 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(ata.o)
- .data          0x0008cdcc        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(pcm_mixer.o)
- .data          0x0008cdd0        0xa /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(wm8731.o)
- *fill*         0x0008cdda        0x2 
- .data          0x0008cddc        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(button-1g-3g.o)
- .data          0x0008cde4        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(pbe.o)
- .data          0x0008cdec       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(surround.o)
- .data          0x0008ce00        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_misc.o)
- .data          0x0008ce04       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(pga.o)
- .data          0x0008ce14        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(safe_read.o)
-                0x0008ce18                        . = ALIGN (0x4)
+ .data          0x0008b364        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/action.o
+ .data          0x0008b368        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/bookmark.o
+ .data          0x0008b370        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/debug_menu.o
+ .data          0x0008b374       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/filetypes.o
+ .data          0x0008b384       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menu.o
+ .data          0x0008b3a0       0x70 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/display_menu.o
+ .data          0x0008b410       0x58 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/theme_menu.o
+ .data          0x0008b468        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/plugin_menu.o
+ .data          0x0008b474       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/eq_menu.o
+ .data          0x0008b498        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/voice_thread.o
+ .data          0x0008b4a4        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/rbcodec_helpers.o
+ .data          0x0008b4b0       0x50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/main_menu.o
+ .data          0x0008b500       0x84 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/playback_menu.o
+ .data          0x0008b584       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/playlist_menu.o
+ .data          0x0008b5ac      0x120 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/settings_menu.o
+ .data          0x0008b6cc       0x88 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/sound_menu.o
+ .data          0x0008b754        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/menus/time_menu.o
+ .data          0x0008b760        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/misc.o
+ .data          0x0008b764       0xc0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/onplay.o
+ .data          0x0008b824        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playlist.o
+ .data          0x0008b830       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playlist_viewer.o
+ .data          0x0008b84c        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugin.o
+ .data          0x0008b854      0x168 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/root_menu.o
+ .data          0x0008b9bc       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/screens.o
+ .data          0x0008b9cc     0x10bc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/settings_list.o
+                0x0008ca10                eq_defaults
+ .data          0x0008ca88       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/shortcuts.o
+ .data          0x0008ca98        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/talk.o
+ .data          0x0008caa4       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/tree.o
+ .data          0x0008cab4        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/tagtree.o
+ .data          0x0008cac0       0xfc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/screen_access.o
+                0x0008cac0                screens
+ .data          0x0008cbbc        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/icon.o
+ .data          0x0008cbc8        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/list.o
+ .data          0x0008cbcc       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/folder_select.o
+ .data          0x0008cbe0       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/mask_select.o
+ .data          0x0008cbf8        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/scrollbar.o
+ .data          0x0008cbfc        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/statusbar-skinned.o
+ .data          0x0008cc00       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_backdrops.o
+ .data          0x0008cc10        0x1 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_engine.o
+ *fill*         0x0008cc11        0x3 
+ .data          0x0008cc14       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/gui/skin_engine/skin_parser.o
+ .data          0x0008cc24       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/recorder/peakmeter.o
+ .data          0x0008cc40        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/pcmbuf.o
+ .data          0x0008cc4c       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/playback.o
+ .data          0x0008cc64       0xa0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/codecs.o
+                0x0008cc64                ci
+ .data          0x0008cd04       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/tagcache.o
+ .data          0x0008cd18        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(backlight.o)
+ .data          0x0008cd20        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(powermgmt.o)
+                0x0008cd24                battery_percent
+ .data          0x0008cd2c        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(usb.o)
+ .data          0x0008cd30        0x1 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(logf.o)
+                0x0008cd30                logfenabled
+ *fill*         0x0008cd31        0x3 
+ .data          0x0008cd34        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(timer.o)
+ .data          0x0008cd38       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(unicode.o)
+ .data          0x0008cd4c       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(scroll_engine.o)
+                0x0008cd4c                lcd_scroll_info
+ .data          0x0008cd68        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(font.o)
+ .data          0x0008cd74       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(lcd-2bit-horz.o)
+                0x0008cd74                lcd_framebuffer
+                0x0008cd78                lcd_pixelfuncs
+                0x0008cd7c                lcd_blockfuncs
+ .data          0x0008cda4        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(button.o)
+ .data          0x0008cda8       0x20 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(ata.o)
+ .data          0x0008cdc8        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(pcm_mixer.o)
+ .data          0x0008cdcc        0xa /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(wm8731.o)
+ *fill*         0x0008cdd6        0x2 
+ .data          0x0008cdd8        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(button-1g-3g.o)
+ .data          0x0008cde0        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(pbe.o)
+ .data          0x0008cde8       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(surround.o)
+ .data          0x0008cdfc        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(dsp_misc.o)
+ .data          0x0008ce00       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/librbcodec.a(pga.o)
+ .data          0x0008ce10        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libunwarminder.a(safe_read.o)
+                0x0008ce14                        . = ALIGN (0x4)
 
-.igot.plt       0x0008ce18        0x0
- .igot.plt      0x0008ce18        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/target/arm/pp/crt0-pp.o
+.igot.plt       0x0008ce14        0x0
+ .igot.plt      0x0008ce14        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/target/arm/pp/crt0-pp.o
 
-.ncdata         0x2808ce18       0x18 load address 0x0008ce18
+.ncdata         0x2808ce14       0x1c load address 0x0008ce14
                 0x2808ce20                        . = ALIGN (0x10)
- *fill*         0x2808ce18        0x8 
+ *fill*         0x2808ce14        0xc 
  *(.ncdata*)
  .ncdata        0x2808ce20        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/voice_thread.o
  .ncdata        0x2808ce24        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(tick.o)
