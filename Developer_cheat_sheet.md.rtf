@@ -1,0 +1,453 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2869
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 \
+ # Rockbox iPod 3G Piezo Driver \'97 Developer Cheat Sheet\
+\
+> **Goal**: deliver a clean, mergeable patch that drives the iPod 3G (PP5002) hardware piezo for clicks/beeps; reuses the existing `firmware/target/arm/ipod/piezo.c` infrastructure; and resolves the historical blockers on **FS#5111** so a Rockbox maintainer can merge it on first review.\
+\
+> **Audience**: a developer who already knows C and embedded ARM; not necessarily someone who has touched Rockbox before. Read top-to-bottom once; then use as a checklist.\
+\
+---\
+\
+## 0. Context in 60 seconds\
+\
+- Apple firmware drives a small **piezoelectric buzzer** on the mainboard for click/beep feedback; Rockbox on iPod 3G currently does not, so the speaker is silent. Software keyclick (mixed into the headphone DAC) is the only feedback path today.\
+- A piezo driver **was committed** in 2011 (Rockbox r30995, from tracker entry **FS#5111**) but only for **PP502x** targets (4G mono, color, mini 1G/2G, video/5G, nano 1G). The iPod 3G uses **PP5002**, which has different timer/GPIO register addresses, so the file's build inclusion explicitly skips IPOD_3G.\
+- The work is therefore: (a) add a PP5002 variant of the existing piezo driver; (b) wire it into the build for IPOD_3G; (c) unify the UI/setting path with the existing software keyclick so the maintainer's old objections are gone.\
+\
+---\
+\
+## 1. Hardware reference\
+\
+### 1.1 SoC differences (this trips people up immediately)\
+\
+| Item | iPod 3G | iPod 4G / mini / video / nano1G |\
+|---|---|---|\
+| SoC | PortalPlayer **PP5002** | PortalPlayer **PP5020 / PP5022 / PP5024** |\
+| CPU | Single ARM7TDMI @ 75\'9680 MHz | Dual ARM7TDMI-S @ 75\'9680 MHz (PP5020), up to 80 MHz |\
+| Toolchain (Rockbox `configure`) | `arm7tdmicc` | `arm7tdmicc` (PP502x also dual-core variant) |\
+| Rockbox `CONFIG_CPU` | `PP5002` | `PP5020` / `PP5022` / `PP5024` |\
+| Timer base | `0xCF001100` (TIMER1), `0xCF001110` (TIMER2) | `0x60005000` block |\
+| GPIO base | `0xCF000000` block | `0x6000D000` block |\
+| `target_id` in `tools/configure` | **16** (`ipod3g`) | 6 (4G), 5 (mini), 7 (video), etc. |\
+| `memory` | 32 MB (fixed) | varies |\
+\
+> **Critical**: the existing `piezo.c` was written against PP502x timer addresses. You cannot just `#define IPOD_3G` it in; you must add PP5002 register paths.\
+\
+### 1.2 PP5002 piezo wiring\
+\
+- The piezo on PP-family iPods is driven by **toggling a GPIO line at the resonant audio frequency** (no DAC, no PWM peripheral; just bit-banging a square wave with a timer interrupt).\
+- On PP5002 the piezo GPIO is in the **GPIO port D area**; existing iPodLinux code uses **GPIO_D bit 7** on the 1G/2G/3G (verify on your hardware with `test_piezo.c` reference plugin from the FS#5111 attachments).\
+- Drive frequency for the OF-style "click": approx **3.3\'963.9 kHz**, ~4\'965 ms duration; for the menu wraparound beep it's typically lower frequency, longer duration.\
+- The 3G piezo will buzz through the headphone amp if you drive it while audio is muted improperly; this is the same hardware coupling complaint that delayed the original patch.\
+\
+### 1.3 Where to read more before touching code\
+\
+- `firmware/target/arm/pp/system-pp5002.c` \'97 PP5002 timer/IRQ setup\
+- `firmware/export/pp5002.h` \'97 PP5002 register definitions (TIMER1_CFG, TIMER1_VAL, IO_GPIO_*); confirm these names against the current tree\
+- `firmware/target/arm/ipod/piezo.c` \'97 existing PP502x driver (template to follow)\
+- iPodLinux wiki page on PP5002 (timer + GPIO register maps)\
+- FS#5111 attachments: `FS5111-piezo-r20564.patch` and `FS5111-piezo-with-ipod-soft-c....patch` (the latter unifies with software keyclick; closer to what you want)\
+\
+---\
+\
+## 2. Source tree map (current Rockbox master)\
+\
+```\
+firmware/\
+\uc0\u9500 \u9472 \u9472  export/\
+\uc0\u9474    \u9500 \u9472 \u9472  config/ipod3g.h           # board config; add HAVE_HARDWARE_BEEP here\
+\uc0\u9474    \u9500 \u9472 \u9472  pp5002.h                  # PP5002 register defs\
+\uc0\u9474    \u9492 \u9472 \u9472  system.h\
+\uc0\u9500 \u9472 \u9472  target/arm/\
+\uc0\u9474    \u9500 \u9472 \u9472  ipod/\
+\uc0\u9474    \u9474    \u9500 \u9472 \u9472  piezo.c               # \u8592  the file to extend\
+\uc0\u9474    \u9474    \u9500 \u9472 \u9472  piezo.h               # public API (button_beep, piezo_init, etc.)\
+\uc0\u9474    \u9474    \u9492 \u9472 \u9472  SOURCES               # build inclusion (currently excludes IPOD_3G)\
+\uc0\u9474    \u9492 \u9472 \u9472  pp/\
+\uc0\u9474        \u9500 \u9472 \u9472  system-pp5002.c       # PP5002 timer init lives here\
+\uc0\u9474        \u9492 \u9472 \u9472  system-pp502x.c\
+apps/\
+\uc0\u9500 \u9472 \u9472  keyclick.c                    # software click mixed into PCM; touch points for unified UI\
+\uc0\u9500 \u9472 \u9472  keyclick.h\
+\uc0\u9500 \u9472 \u9472  settings.c                    # add "Hardware Click" sub-setting here\
+\uc0\u9500 \u9472 \u9472  settings_list.c               # register the new setting\
+\uc0\u9500 \u9472 \u9472  lang/english.lang              # add LANG_HARDWARE_CLICK strings\
+\uc0\u9492 \u9472 \u9472  menus/sound_menu.c            # or general_settings \'97 add menu entry\
+manual/\
+\uc0\u9492 \u9472 \u9472  platform/ipod3g.tex / sub-includes   # update \'a78.6.8 (Keyclick) for the 3G\
+```\
+\
+---\
+\
+## 3. Build environment (do this once, in this order)\
+\
+```bash\
+# Debian/Ubuntu host. Use a clean directory.\
+sudo apt install -y build-essential git autoconf libtool pkg-config \\\
+    texinfo libusb-1.0-0-dev zip unzip subversion bison flex \\\
+    libncurses-dev gawk python3 perl gcc-arm-none-eabi\
+\
+git clone https://git.rockbox.org/rockbox.git\
+cd rockbox\
+\
+# Build the Rockbox-blessed cross toolchain (NOT system arm-none-eabi-gcc).\
+# This takes ~30 minutes on first run; it is mandatory because Rockbox's\
+# build system expects very specific GCC/binutils versions.\
+cd tools\
+./rockboxdev.sh   # pick option for arm (covers all iPod targets)\
+# Add the produced toolchain to PATH per the script's final message.\
+cd ..\
+\
+# Configure for ipod3g; pick "Normal" build, target 23 (ipod3g).\
+mkdir build-ipod3g && cd build-ipod3g\
+../tools/configure\
+# target: 23  \uc0\u8594  ipod3g\
+# type:   N   \uc0\u8594  Normal Build\
+make -j"$(nproc)"\
+make zip   # produces rockbox.zip you copy to /.rockbox on the device\
+\
+# Also build the simulator (catches the ifdef regressions early).\
+cd .. && mkdir build-sim && cd build-sim\
+../tools/configure\
+# target: 23 \uc0\u8594  ipod3g\
+# type:   S  \uc0\u8594  Simulator\
+make -j"$(nproc)"\
+```\
+\
+**Tip**: keep `build-ipod3g/` and `build-sim/` side by side; rebuild both on every change. The FS#5111 history shows simulator regressions are the most common cause of patch rejection.\
+\
+---\
+\
+## 4. What's already done (reuse, don't rewrite)\
+\
+From the existing `piezo.c` (PP502x) you inherit, conceptually:\
+\
+- A **piezo thread** at low priority that pulls beep requests from a queue (so calls are nonblocking from the UI thread).\
+- `piezo_button_beep(duration, can_queue)` and `piezo_beep(frequency, duration)` API entry points.\
+- An idle/sleep helper using `udelay()` or `sleep()` to time the half-period of the square wave.\
+- A bool setting `beep` (or similar) to enable/disable.\
+\
+You will **clone the .c body**, parameterize the timer/GPIO macros, and add a PP5002 implementation behind `#if CONFIG_CPU == PP5002`.\
+\
+---\
+\
+## 5. Implementation plan (12 atomic steps)\
+\
+Each step is a separate commit on your topic branch. Small commits make Gerrit review fast.\
+\
+### Step 1 \'97 Declare the capability\
+\
+In `firmware/export/config/ipod3g.h`:\
+\
+```c\
+#define HAVE_HARDWARE_BEEP\
+```\
+\
+This is the abstraction jdgordon asked for back in 2011 (he called it `HAVE_HARDWARE_CLICK`; the tree's accepted spelling today is `HAVE_HARDWARE_BEEP`, used by a few other targets; verify the canonical name with `grep -r HAVE_HARDWARE firmware/export/config/`).\
+\
+### Step 2 \'97 Add PP5002 register macros\
+\
+In `firmware/export/pp5002.h`, add (only if missing) the timer/GPIO register definitions you need for piezo bit-banging. Do not redefine names that already exist.\
+\
+### Step 3 \'97 Refactor piezo.c for multi-SoC support\
+\
+Split the existing PP502x register access into a small inline header `piezo-pp.h` with two implementations:\
+\
+```c\
+/* firmware/target/arm/ipod/piezo-pp.h */\
+#if CONFIG_CPU == PP5002\
+    #define PIEZO_TIMER_CFG  (*(volatile uint32_t*)0xCF001100)\
+    #define PIEZO_TIMER_VAL  (*(volatile uint32_t*)0xCF001104)\
+    #define PIEZO_GPIO_DIR   (*(volatile uint32_t*)0xCF000020)\
+    #define PIEZO_GPIO_OUT   (*(volatile uint32_t*)0xCF000030)\
+    #define PIEZO_GPIO_BIT   (1 << 7)\
+#else /* PP502x */\
+    /* existing definitions, moved here verbatim */\
+#endif\
+```\
+\
+> Validate every address against `system-pp5002.c` and the iPodLinux PP5002 register table **before** flashing anything to a real device. A wrong write to the wrong GPIO can wedge the boot path.\
+\
+### Step 4 \'97 Initialize the GPIO/timer for PP5002\
+\
+Add a `piezo_init_pp5002()` that:\
+1. Sets the piezo GPIO bit to output direction.\
+2. Enables the timer used (do not steal the timer already used by the kernel tick or backlight fade).\
+3. Hooks the timer IRQ to a toggle handler.\
+\
+The original FS#5111 critique called out using the same timer as backlight fade; PP5002 has multiple timer channels; use one that is free on iPod 3G (TIMER1 is normally the kernel tick; TIMER2 is free in most builds; double-check with `grep -n TIMER2 firmware/target/arm/pp/*-pp5002*`).\
+\
+### Step 5 \'97 Implement the toggle handler\
+\
+```c\
+static volatile int piezo_remaining_toggles;\
+\
+void piezo_timer_isr(void)\
+\{\
+    if (piezo_remaining_toggles > 0) \{\
+        PIEZO_GPIO_OUT ^= PIEZO_GPIO_BIT;\
+        --piezo_remaining_toggles;\
+    \} else \{\
+        /* mask further interrupts; leave GPIO low */\
+        PIEZO_GPIO_OUT &= ~PIEZO_GPIO_BIT;\
+        piezo_timer_disable();\
+    \}\
+\}\
+```\
+\
+Compute `piezo_remaining_toggles = 2 * frequency_hz * duration_seconds`. Square-wave drive; the piezo's mechanical Q does the rest.\
+\
+### Step 6 \'97 Public API parity\
+\
+Keep the function signatures **identical** to the PP502x driver so callers don't care which SoC they're on:\
+\
+```c\
+void piezo_button_beep(bool beep, bool force);\
+void piezo_beep(unsigned int frequency_hz, unsigned int duration_ms);\
+```\
+\
+This is the abstraction the maintainer wanted. Don't expose any PP5002-specific symbols outside the .c.\
+\
+### Step 7 \'97 Wire into SOURCES\
+\
+In `firmware/target/arm/ipod/SOURCES`, find the existing block that includes `piezo.c` for PP502x ipods and extend it to include IPOD_3G. The original block typically looks like:\
+\
+```\
+#if defined(IPOD_4G_PAD) || defined(IPOD_MINI) || defined(IPOD_NANO) \\\
+ || defined(IPOD_VIDEO)\
+piezo.c\
+#endif\
+```\
+\
+Change to:\
+\
+```\
+#if defined(IPOD_4G_PAD) || defined(IPOD_MINI) || defined(IPOD_NANO) \\\
+ || defined(IPOD_VIDEO) || defined(IPOD_3G)\
+piezo.c\
+#endif\
+```\
+\
+(Inspect the actual current condition; this is illustrative.)\
+\
+### Step 8 \'97 Unify with software keyclick (the merge-blocker)\
+\
+The historic reason this never landed: the maintainer wanted one Keyclick setting in the UI; not two parallel ones. Implement it like this:\
+\
+In `apps/keyclick.c`, where `keyclick_click()` is called (button press, wheel scroll, volume change):\
+\
+```c\
+#ifdef HAVE_HARDWARE_BEEP\
+    if (global_settings.keyclick_hw)\
+        piezo_button_beep(true, false);\
+    else\
+#endif\
+        /* existing software click code path */\
+```\
+\
+Add a single setting `keyclick_hw_mode` with values:\
+- `0` \'97 Off\
+- `1` \'97 Software (existing behavior)\
+- `2` \'97 Hardware piezo\
+- `3` \'97 Both (only meaningful if user wants the piezo *and* a headphone tick simultaneously)\
+\
+This matches Apple OF, satisfies the maintainer's UX objection, and means the existing Keyclick menu entry just gets an extra column of choices on hardware-beep-capable targets.\
+\
+### Step 9 \'97 Headphone-coupling avoidance\
+\
+On some PP iPods, driving the piezo while no audio is playing can leak a faint buzz through the line/headphone amp because of shared analog reference. Two options, do both:\
+\
+1. **Detect headphone presence** via `headphones_inserted()` (exists in `firmware/drivers/audio/` ipod-specific files).\
+2. If the user picks Hardware mode but headphones *are* plugged in, fall back silently to software click; this preserves a clean listening experience.\
+\
+This was the single biggest end-user complaint on the patch in 2009.\
+\
+### Step 10 \'97 Add the `SIMULATOR` and `HAVE_SCROLLWHEEL` guards\
+\
+The simulator build does not have GPIO or timer registers. Wrap every PP5002 register access in:\
+\
+```c\
+#if !defined(SIMULATOR)\
+    /* real hardware code */\
+#else\
+    /* no-op stubs; the sim has its own audio path */\
+#endif\
+```\
+\
+For wheel-scroll-induced clicks, gate with `HAVE_SCROLLWHEEL` so non-wheel iPod targets (theoretical future) don't break.\
+\
+### Step 11 \'97 Manual update\
+\
+In `manual/platform/ipod3g.tex` (or whichever sub-include hosts \'a78.6.8), replace the current Keyclick description with the new tri/quad-state behavior. **Build the manual locally** (`make manual` from your build dir) to confirm no LaTeX errors:\
+\
+```\
+8.6.8. Keyclick\
+  Keyclick:        Off / Software / Hardware / Both\
+  Keyclick repeats: On / Off\
+  ...\
+```\
+\
+Add a one-line note that Hardware mode uses the iPod's piezo speaker and works with or without headphones.\
+\
+### Step 12 \'97 Lang strings\
+\
+In `apps/lang/english.lang`, add:\
+\
+```\
+id: LANG_KEYCLICK_HW_MODE\
+  desc: keyclick hardware mode selector\
+  user: core\
+  <source>\
+    *: "Keyclick"\
+  </source>\
+  <dest>\
+    *: "Keyclick"\
+  </dest>\
+  <voice>\
+    *: "Keyclick"\
+  </voice>\
+```\
+\
+(Plus entries for Off/Software/Hardware/Both choices.) Run `tools/genlang -e english.lang -t ipod3g -P` to verify.\
+\
+---\
+\
+## 6. Test plan (do all of these before submitting)\
+\
+### 6.1 Build matrix\
+\
+| Build | Why |\
+|---|---|\
+| `ipod3g` Normal | Primary target |\
+| `ipod3g` Simulator | Catches register-access leaks outside `#ifndef SIMULATOR` |\
+| `ipodvideo` Normal | Regression: existing piezo target |\
+| `ipodmini2g` Normal | Regression: another existing piezo target |\
+| `ipod3g` Bootloader (`make bootloader`) | Optional but recommended |\
+\
+All five must build clean with `-Werror` for the patch to be merge-ready.\
+\
+### 6.2 On-device functional tests\
+\
+1. Fresh boot of Rockbox on iPod 3G; **no headphones**; enable Keyclick \uc0\u8594  Hardware. Scroll wheel: hear clicks from piezo.\
+2. Plug headphones; verify software click takes over (or stays piezo, depending on policy choice in Step 9).\
+3. Power off, power on, settings persist.\
+4. Battery test: 30-minute idle with Keyclick=Hardware vs Off should show <2% extra drain (piezo current is tiny but verify).\
+5. Boot Apple OF (Hold-on at boot) and back to Rockbox; no piezo state corruption.\
+6. Plugin: `test_piezo.rock` (port from FS#5111 attachments) \'97 sweeps frequencies, lets you find optimal click pitch.\
+\
+### 6.3 Stability tests\
+\
+- Skip rapidly between tracks (fast clicks); confirm no queue overflow and no audible glitches.\
+- Stress: hold scroll for 30 seconds; the piezo thread must not starve the audio thread.\
+- Confirm `udelay`/timer use does not lengthen kernel ticks; check `Debug \uc0\u8594  View I/O Ports` and `Debug \u8594  CPU Frequency` for anomalies.\
+\
+---\
+\
+## 7. Old blockers from FS#5111 and how this plan answers each\
+\
+| Maintainer concern (2008\'962011) | Fix in this plan |\
+|---|---|\
+| "Should be `HAVE_HARDWARE_CLICK` not piezo-specific" | Step 1 (`HAVE_HARDWARE_BEEP` capability flag); Step 6 (generic API) |\
+| "Setting should be like Apple OF: piezo / headphones / both" | Step 8 (Off / Software / Hardware / Both) |\
+| "Should share code paths with software click" | Step 8 (single dispatch site in `keyclick.c`) |\
+| "Patch breaks simulator (missing ifdefs)" | Step 10 (`SIMULATOR` + `HAVE_SCROLLWHEEL` guards) |\
+| "Beep duration too long, blocks UI" | Step 5 (timer-IRQ toggle; nonblocking from UI thread) |\
+| "Headphone buzz when piezo drives" | Step 9 (headphone detection + auto-fallback) |\
+| "Frequency/duration ugly hardcoded" | Step 6 (parameterized API; menu-settable defaults) |\
+\
+---\
+\
+## 8. Submission checklist (Rockbox Gerrit workflow)\
+\
+Rockbox uses Gerrit, **not** GitHub PRs. The flow:\
+\
+```bash\
+# One-time setup\
+git config user.name  "Your Name"\
+git config user.email "you@example.com"\
+git review --setup     # installs gerrit hooks if you have git-review installed\
+# alternatively, copy commit-msg hook from gerrit.rockbox.org\
+\
+# Per commit\
+git checkout -b ipod3g-piezo master\
+# ... do work, one commit per Step above ...\
+git push gerrit HEAD:refs/for/master\
+```\
+\
+Then go to https://gerrit.rockbox.org and:\
+\
+- [ ] Link the change to FS#5111 in the commit message footer: `Bug: FS#5111`\
+- [ ] Add reviewers from the iPod target maintainer list (check `MAINTAINERS` file)\
+- [ ] Make sure CI build matrix (auto-triggered) passes for all five targets in \'a76.1\
+- [ ] Respond to review comments in \uc0\u8804 72 hours; old patches rot\
+- [ ] Squash trivial fixups but keep logical commits separate\
+\
+Commit message template:\
+\
+```\
+ipod3g: Add hardware piezo beep driver\
+\
+Drives the iPod 3G's onboard piezoelectric buzzer for keyclicks and\
+beeps via PP5002 TIMER2 toggling GPIO D7. Integrates with the existing\
+software keyclick path via HAVE_HARDWARE_BEEP and a unified\
+keyclick_mode setting (Off/Software/Hardware/Both), matching the\
+behavior of Apple OF.\
+\
+Falls back to software click automatically when headphones are\
+inserted to avoid piezo coupling into the analog output stage.\
+\
+Change-Id: I<gerrit-generated>\
+Bug: FS#5111\
+```\
+\
+---\
+\
+## 9. Gotchas / known pitfalls (read before coding)\
+\
+1. **Don't grab the kernel tick timer.** PP5002 TIMER1 is reserved. Use TIMER2 or a free auxiliary. Grep `system-pp5002.c` for current allocation.\
+2. **PP5002 has no separate clickwheel interrupt** in the way PP502x does; the wheel events come through a different path. This does not matter for the piezo driver itself, but it matters when you wire keyclick on wheel scroll; reuse the existing event hook in `button-clickwheel.c` rather than polling.\
+3. **iPod 3G's USB stack in Rockbox is historically flaky.** Do not bundle USB fixes into this patch; reviewers will reject the scope.\
+4. **The 3G build is officially "Unstable"** in Rockbox's tier list. That's actually an advantage: maintainers are unlikely to nitpick if your patch is clean; the bar to entry is mostly "doesn't break PP502x targets."\
+5. **Test with a real iPod 3G, not just the simulator.** The simulator does not exercise GPIO timing and you cannot find piezo-to-headphone bleed in a sim.\
+6. **The piezo on an aging iPod may be physically degraded** (mine sounds quieter than a friend's; same firmware). If a tester reports "no sound," have them try Apple OF first to rule out a dead piezo before debugging your driver.\
+7. **License**: all new files must carry `GPL-2.0-or-later` and the Rockbox file header template (copy from `piezo.c`'s existing header).\
+\
+---\
+\
+## 10. Reference links\
+\
+- **FS#5111 (original tracker)**: https://www.rockbox.org/tracker/task/5111  *(read every comment; the design conversation between MoSPDude, DancemasterGlenn, and jdgordon is your spec)*\
+- **Rockbox source (Git, cgit)**: https://git.rockbox.org/cgit/rockbox.git/\
+- **Rockbox Gerrit**: https://gerrit.rockbox.org/\
+- **Rockbox dev mailing list**: https://www.rockbox.org/mail/\
+- **iPodLinux PP5002 page**: http://www.ipodlinux.org/PP5002/\
+- **PP5002 product brief PDF** (register map context): http://cfile215.uf.daum.net/attach/154A00264B417ED228394A\
+- **The Apple Wiki PP5002**: https://theapplewiki.com/wiki/PP5002\
+- **iPodLoader2 (for dual-boot testing)**: https://github.com/crozone/ipodloader2\
+\
+---\
+\
+## 11. Estimated effort\
+\
+For a developer comfortable with embedded C and the ARM toolchain:\
+\
+- Environment + first successful ipod3g build: **half a day**\
+- Read existing piezo.c and FS#5111 thread: **half a day**\
+- Code Steps 1\'967 (driver core): **1\'962 days**\
+- Steps 8\'969 (UI unification, headphone fallback): **1 day**\
+- Steps 10\'9612 (sim guards, manual, lang): **half a day**\
+- Testing matrix + bench validation: **1 day**\
+- Gerrit review iterations: **1\'962 weeks elapsed, ~1 day active**\
+\
+**Total**: ~5 working days of focused effort, plus Gerrit review latency.\
+\
+---\
+\
+*End of cheat sheet. Hand this to a developer with an iPod 3G, a soldering-free workspace, and a copy of the manual; they should be able to start pushing commits within 24 hours.*\
+}

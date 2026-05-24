@@ -23,6 +23,11 @@ case "$TEST_NUM" in
         echo "Flashing TEST D: full fixed + debug output (LCD + logf + file)"
         echo "  Purpose: see exactly what's happening during init and beeps"
         ;;
+    E)
+        FW="rockbox-build/rockbox-testE-dblburst.ipod"
+        echo "Flashing TEST E: double burst (32 bytes total) for longer click"
+        echo "  Purpose: longer audible tone if UART is working but too brief"
+        ;;
     1)
         FW="rockbox-build/rockbox-test1.ipod"
         echo "Flashing TEST 1: no-op piezo_init (isolates BASETHREADS=17)"
@@ -44,7 +49,8 @@ case "$TEST_NUM" in
         echo ""
         echo "  B      - Test B: empty piezo_init, HAVE_HARDWARE_CLICK enabled"
         echo "  C      - Test C: full fixed implementation (safe)"
-        echo "  D      - Test D: full fixed + debug output (RECOMMENDED FOR DIAGNOSTICS)"
+        echo "  D      - Test D: full fixed + debug output"
+        echo "  E      - Test E: double burst for longer click"
         echo "  1/2/3  - Old test builds from previous session"
         echo "  backup - Original unmodified Rockbox firmware"
         exit 1
@@ -93,11 +99,14 @@ case "$TEST_NUM" in
         ;;
     D)
         echo "EXPECTED for Test D:"
-        echo "  - During boot: LCD shows 'PIEZO INIT' + register values for 2 sec"
-        echo "  - Then boots to main menu"
-        echo "  - After boot: System > Debug > Show Log File shows trace"
-        echo "  - After boot: System > Debug > Dump Log File writes to disk"
+        echo "  - Boots to main menu"
+        echo "  - After boot: System > Debug > Show Log File shows PIEZO trace"
         echo "  - If crash: panic screen may show last logf entries"
+        ;;
+    E)
+        echo "EXPECTED for Test E:"
+        echo "  - Same as D but with 32-byte UART burst instead of 16"
+        echo "  - Click should be ~2x longer if UART is working"
         ;;
 esac
 
