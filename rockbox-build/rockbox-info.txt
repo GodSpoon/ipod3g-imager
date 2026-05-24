@@ -4,7 +4,7 @@ Target define: -DIPOD_3G
 Memory: 32
 CPU: arm
 Manufacturer: ipod
-Version: 3886b6dM-260524
+Version: 0b3a8e2-260524
 Binary: rockbox.ipod
 Binary size: 591708
 Voice format: 400

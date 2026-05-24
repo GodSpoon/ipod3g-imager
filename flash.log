@@ -1,0 +1,12 @@
+ipodpatcher 3886b6dM-260522
+(C) Dave Chapman 2006-2009
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+[INFO] Reading partition table from /dev/disk5
+[INFO] Sector size is 512 bytes
+[ERR]  Firmware partition doesn't contain Apple copyright, aborting.
+[ERR]  Failed to read firmware directory - nimages=0
+[INFO] Part    Start Sector    End Sector   Size (MB)   Type
+[INFO]    0              63         80324        39.2   Empty (0x00)
+[INFO]    1           80325     250085374    122072.8   W95 FAT32 (0x0b)

@@ -2926,8 +2926,9 @@ LOAD /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/
  .rodata        0x00080c48       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(mktime.o)
  .rodata        0x00080c78       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(gmtime.o)
  *fill*         0x00080c92        0x2 
- .rodata        0x00080c94       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(version.o)
+ .rodata        0x00080c94        0xf /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(version.o)
                 0x00080c94                rbversion
+ *fill*         0x00080ca3        0x1 
  .rodata        0x00080ca4       0x40 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(crc32.o)
  .rodata        0x00080ce4        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(loader_strerror.o)
  .rodata        0x00080cec        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/firmware/libfirmware.a(disk.o)

@@ -1,13 +1,12 @@
 #!/bin/bash
 # Autoresearch script for iPod 3G Piezo Driver
-# Builds, flashes, and verifies firmware on real hardware
+# Builds firmware and copies to iPod data partition (/.rockbox/rockbox.ipod)
 
 set -e
 
 PROJECT_DIR="$(cd "$(dirname "$0")" && pwd)"
 BUILD_DIR="$PROJECT_DIR/rockbox-build"
 SRC_DIR="$PROJECT_DIR/rockbox-src"
-PATCHER="$SRC_DIR/rbutil/ipodpatcher/ipodpatcher"
 FW_IMAGE="$BUILD_DIR/rockbox.ipod"
 
 # Colors for output
@@ -51,125 +50,123 @@ build_firmware() {
     return 0
 }
 
-# Step 2: Find iPod device
-find_ipod() {
-    local disk
-    disk=$(diskutil list 2>/dev/null | grep -i "IPOD" | awk '{print $NF}' | sed 's/s[0-9]*$//' | head -1)
-    if [ -z "$disk" ]; then
+# Step 2: Find iPod data partition
+find_ipod_data() {
+    local part
+    # Look for the FAT32 partition on the iPod disk
+    part=$(diskutil list 2>/dev/null | grep -i "IPOD" | awk '{print $NF}' | head -1)
+    if [ -z "$part" ]; then
         log_error "iPod not found on USB"
         echo "METRIC ipod_found=0"
         return 1
     fi
-    log_info "Found iPod at /dev/$disk"
+    log_info "Found iPod data partition at /dev/$part"
     echo "METRIC ipod_found=1"
-    echo "IPOD_DISK=$disk"
+    echo "IPOD_PART=$part"
     return 0
 }
 
-# Step 3: Flash firmware
-flash_firmware() {
-    local disk="$1"
-    local flash_method=""
-    local flash_result=0
+# Step 3: Copy firmware to iPod data partition
+copy_firmware() {
+    local part="$1"
+    local mount_point=""
+    local copy_result=0
     
-    log_info "Attempting to flash firmware..."
+    log_info "Copying firmware to iPod data partition..."
     
+    # Check if already mounted
+    mount_point=$(mount | grep "/dev/$part " | awk '{print $3}' | head -1)
     
-    # Note: Do NOT unmount here. ipodpatcher handles unmounting internally
-    # via ipod_reopen_rw() when it needs write access.
-    # Try ipodpatcher first
-    if [ -x "$PATCHER" ]; then
-        log_info "Trying ipodpatcher..."
-        if sudo "$PATCHER" "/dev/$disk" -wf "$FW_IMAGE" > "$PROJECT_DIR/flash.log" 2>&1; then
-            log_info "Flash succeeded via ipodpatcher"
-            flash_method="ipodpatcher"
-            flash_result=1
-        else
-            log_warn "ipodpatcher failed, checking error..."
-            if grep -q "Bad boot sector signature" "$PROJECT_DIR/flash.log"; then
-                log_warn "Boot sector signature mismatch - trying direct write"
-                flash_method="direct"
-            else
-                log_warn "ipodpatcher error: $(tail -3 "$PROJECT_DIR/flash.log")"
-                flash_method="direct"
-            fi
+    # Mount if not already
+    if [ -z "$mount_point" ]; then
+        log_info "Mounting /dev/$part..."
+        if ! diskutil mount "$part" >/dev/null 2>&1; then
+            log_error "Failed to mount /dev/$part"
+            echo "METRIC flash_success=0"
+            return 1
         fi
+        # Wait for mount
+        sleep 1
+        mount_point=$(mount | grep "/dev/$part " | awk '{print $3}' | head -1)
     fi
     
-    # Fallback: direct dd write to firmware partition (sector 63)
-    if [ "$flash_method" = "direct" ] && [ -f "$PROJECT_DIR/mbr_bootsector.bin" ]; then
-        log_info "Attempting direct write to firmware partition offset..."
-        # The firmware partition starts at sector 63 (offset 32256)
-        # Write the .ipod file there
-        if sudo dd if="$FW_IMAGE" of="/dev/$disk" bs=512 seek=63 conv=notrunc > "$PROJECT_DIR/dd.log" 2>&1; then
-            log_info "Direct write succeeded"
-            flash_result=1
-        else
-            log_error "Direct write failed: $(tail -3 "$PROJECT_DIR/dd.log")"
-            flash_result=0
-        fi
+    if [ -z "$mount_point" ]; then
+        log_error "Could not determine mount point for /dev/$part"
+        echo "METRIC flash_success=0"
+        return 1
     fi
     
-    if [ "$flash_result" -eq 1 ]; then
+    log_info "iPod mounted at $mount_point"
+    
+    # Verify .rockbox directory exists
+    if [ ! -d "$mount_point/.rockbox" ]; then
+        log_error "No .rockbox directory found on iPod - is Rockbox installed?"
+        echo "METRIC flash_success=0"
+        return 1
+    fi
+    
+    # Backup existing firmware
+    if [ -f "$mount_point/.rockbox/rockbox.ipod" ]; then
+        cp "$mount_point/.rockbox/rockbox.ipod" "$mount_point/.rockbox/rockbox.ipod.bak"
+        log_info "Backed up existing firmware"
+    fi
+    
+    # Copy new firmware
+    if cp "$FW_IMAGE" "$mount_point/.rockbox/rockbox.ipod"; then
+        log_info "Firmware copied successfully"
+        copy_result=1
+        
+        # Also copy codecs and plugins if they exist
+        if [ -d "$BUILD_DIR/lib/rbcodec/codecs" ]; then
+            log_info "Copying codecs..."
+            cp "$BUILD_DIR"/lib/rbcodec/codecs/*.codec "$mount_point/.rockbox/codecs/" 2>/dev/null || true
+        fi
+        
+        if [ -d "$BUILD_DIR/apps/plugins" ]; then
+            log_info "Copying plugins..."
+            cp "$BUILD_DIR"/apps/plugins/*.rock "$mount_point/.rockbox/rocks/" 2>/dev/null || true
+        fi
+        
+        # Sync to ensure writes complete
+        sync
+    else
+        log_error "Failed to copy firmware"
+        copy_result=0
+    fi
+    
+    # Unmount
+    log_info "Unmounting iPod..."
+    diskutil unmount "$mount_point" >/dev/null 2>&1 || true
+    
+    if [ "$copy_result" -eq 1 ]; then
         echo "METRIC flash_success=1"
-        echo "METRIC flash_method=$flash_method"
+        echo "METRIC flash_method=copy"
     else
         echo "METRIC flash_success=0"
         echo "METRIC flash_method=none"
     fi
     
-    return $((1 - flash_result))
+    return $((1 - copy_result))
 }
 
-# Step 4: Verify iPod still alive after flash
+# Step 4: Verify iPod still alive after copy
 verify_ipod() {
-    local disk="$1"
+    local part="$1"
     log_info "Verifying iPod is still accessible..."
     
-    # Wait a moment for the iPod to process
+    # Wait a moment
     sleep 2
     
-    # Check if disk still exists
-    if ! diskutil list "$disk" >/dev/null 2>&1; then
-        log_error "iPod disk disappeared after flash"
+    # Check if partition still exists
+    if ! diskutil list "$part" >/dev/null 2>&1; then
+        log_error "iPod partition disappeared after copy"
         echo "METRIC disk_alive=0"
         return 1
     fi
     
-    log_info "iPod disk still accessible"
+    log_info "iPod still accessible"
     echo "METRIC disk_alive=1"
     return 0
-}
-
-# Step 5: Check for debug output files (after user boots)
-check_debug_files() {
-    log_info "Checking for debug output files..."
-    
-    # Try to mount the data partition
-    local mount_point=""
-    mount_point=$(mount | grep "disk6s2" | awk '{print $3}' | head -1)
-    
-    if [ -z "$mount_point" ]; then
-        diskutil mount disk6s2 >/dev/null 2>&1 || true
-        sleep 1
-        mount_point=$(mount | grep "disk6s2" | awk '{print $3}' | head -1)
-    fi
-    
-    if [ -n "$mount_point" ] && [ -f "$mount_point/piezo_debug.txt" ]; then
-        log_info "Found piezo_debug.txt"
-        cp "$mount_point/piezo_debug.txt" "$PROJECT_DIR/piezo_debug_last.txt"
-        echo "METRIC debug_file_found=1"
-    else
-        echo "METRIC debug_file_found=0"
-    fi
-    
-    if [ -n "$mount_point" ] && [ -f "$mount_point/logf_dump.txt" ]; then
-        log_info "Found logf_dump.txt"
-        cp "$mount_point/logf_dump.txt" "$PROJECT_DIR/logf_dump_last.txt"
-        echo "METRIC logf_dump_found=1"
-    else
-        echo "METRIC logf_dump_found=0"
-    fi
 }
 
 # Main execution
@@ -181,8 +178,6 @@ main() {
     
     # Clear old logs
     > "$PROJECT_DIR/build.log"
-    > "$PROJECT_DIR/flash.log"
-    > "$PROJECT_DIR/dd.log"
     
     # Step 1: Build
     if ! build_firmware; then
@@ -192,36 +187,33 @@ main() {
     fi
     
     # Step 2: Find iPod
-    local ipod_disk
-    if ! ipod_info=$(find_ipod); then
+    local ipod_part
+    if ! ipod_info=$(find_ipod_data); then
         echo "ASI flash_error=\"iPod not found\""
         echo "METRIC overall_success=0"
         exit 1
     fi
-    ipod_disk=$(echo "$ipod_info" | grep "^IPOD_DISK=" | cut -d= -f2)
+    ipod_part=$(echo "$ipod_info" | grep "^IPOD_PART=" | cut -d= -f2)
     
-    if [ -z "$ipod_disk" ]; then
-        log_error "Could not determine iPod disk"
+    if [ -z "$ipod_part" ]; then
+        log_error "Could not determine iPod partition"
         echo "METRIC overall_success=0"
         exit 1
     fi
     
-    # Step 3: Flash
-    if ! flash_firmware "$ipod_disk"; then
-        echo "ASI flash_error=\"Flash failed\""
+    # Step 3: Copy firmware
+    if ! copy_firmware "$ipod_part"; then
+        echo "ASI flash_error=\"Copy failed\""
         echo "METRIC overall_success=0"
         exit 1
     fi
     
-    # Step 4: Verify disk alive
-    if ! verify_ipod "$ipod_disk"; then
-        echo "ASI verify_error=\"Disk not accessible after flash\""
+    # Step 4: Verify
+    if ! verify_ipod "$ipod_part"; then
+        echo "ASI verify_error=\"Disk not accessible after copy\""
         echo "METRIC overall_success=0"
         exit 1
     fi
-    
-    # Step 5: Check for debug files (if mounted)
-    check_debug_files
     
     log_info "Autoresearch run completed successfully"
     echo "METRIC overall_success=1"
