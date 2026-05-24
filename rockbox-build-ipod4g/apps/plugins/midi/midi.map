@@ -1,0 +1,430 @@
+Archive member included to satisfy reference by file (symbol)
+
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o (setjmp)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/sequencer.o (__aeabi_uidiv)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/sequencer.o (__aeabi_idiv)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/sequencer.o (__aeabi_uldivmod)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o) (__udivmoddi4)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o) (__clzdi2)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o) (__clzsi2)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midifile.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midiutil.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/guspat.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/synth.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/synth.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .ARM.extab     0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PLUGIN_RAM       0x01f80000         0x00080000
+PLUGIN_IRAM      0x4000c000         0x0000c000
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midifile.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midiutil.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/sequencer.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/guspat.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/synth.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midiplay.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a
+LOAD /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a
+
+.header         0x01f80000       0x18
+                0x01f80000                        _plugin_start_addr = .
+                0x01f80000                        plugin_start_addr = .
+ *(.header)
+ .header        0x01f80000       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                0x01f80000                __header
+
+.text           0x01f80018     0x2810
+ *(.text*)
+ .text          0x01f80018      0x858 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midifile.o
+                0x01f802bc                readTrack
+                0x01f8040c                readID
+                0x01f804f4                loadFile
+                0x01f807cc                readFourBytes
+                0x01f80800                readTwoBytes
+                0x01f80824                readVarData
+ .text          0x01f80870      0x2e0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midiutil.o
+                0x01f80870                readChar
+                0x01f808a8                eof
+                0x01f80944                midi_debug
+                0x01f80afc                my_malloc
+                0x01f80b00                readData
+ .text          0x01f80b50      0x2ac /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/sequencer.o
+                0x01f80c78                rewindFile
+                0x01f80cb4                seekBackward
+                0x01f80dc4                seekForward
+ .text          0x01f80dfc      0x5ac /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/guspat.o
+                0x01f80e40                gusload
+ .text          0x01f813a8      0x538 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/synth.o
+                0x01f81454                resetControllers
+                0x01f81524                initSynth
+ .text          0x01f818e0      0x88c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midiplay.o
+                0x01f81968                plugin_start
+ .text          0x01f8216c      0x23c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                0x01f82194                plugin__start
+                0x01f822e0                rb_atexit
+                0x01f82304                exit
+                0x01f8232c                _exit
+                0x01f8234c                exit_on_usb
+ .text          0x01f823a8       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+                0x01f823a8                setjmp
+                0x01f823b4                longjmp
+ .text          0x01f823c4      0x114 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                0x01f823c4                __udivsi3
+                0x01f823c4                __aeabi_uidiv
+                0x01f824b8                __aeabi_uidivmod
+ .text          0x01f824d8      0x148 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                0x01f824d8                __aeabi_idiv
+                0x01f824d8                __divsi3
+                0x01f82600                __aeabi_idivmod
+ .text          0x01f82620        0x4 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                0x01f82620                __aeabi_ldiv0
+                0x01f82620                __aeabi_idiv0
+ .text          0x01f82624       0x3c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+                0x01f82624                __aeabi_uldivmod
+ .text          0x01f82660      0x140 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+                0x01f82660                __udivmoddi4
+ .text          0x01f827a0       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+                0x01f827a0                __clzdi2
+ .text          0x01f827c8       0x48 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+                0x01f827c8                __clzsi2
+ .text.__stub   0x01f82810       0x18 linker stubs
+ *(.glue_7)
+ .glue_7        0x01f82828        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x01f82828        0x0 linker stubs
+
+.vfp11_veneer   0x01f82828        0x0
+ .vfp11_veneer  0x01f82828        0x0 linker stubs
+
+.v4_bx          0x01f82828        0x0
+ .v4_bx         0x01f82828        0x0 linker stubs
+
+.iplt           0x01f82828        0x0
+ .iplt          0x01f82828        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midifile.o
+
+.rodata         0x01f82828      0x77c
+ *(.rodata*)
+ .rodata.str1.4
+                0x01f82828      0x4b1 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midifile.o
+                                0x1e7 (size before relaxing)
+ .rodata        0x01f82cd9        0x9 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midifile.o
+ .rodata.str1.4
+                0x01f82ce2        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midiutil.o
+                                 0x1c (size before relaxing)
+ .rodata.str1.4
+                0x01f82ce2        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/sequencer.o
+                                 0x54 (size before relaxing)
+ *fill*         0x01f82ce2        0x2 
+ .rodata        0x01f82ce4       0x84 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/sequencer.o
+ .rodata.str1.4
+                0x01f82d68        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/guspat.o
+                                 0x11 (size before relaxing)
+ .rodata        0x01f82d68      0x200 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/guspat.o
+                0x01f82d68                freqtable
+ .rodata.str1.4
+                0x01f82f68        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/synth.o
+                                0x13d (size before relaxing)
+ .rodata.str1.4
+                0x01f82f68        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midiplay.o
+                                0x10d (size before relaxing)
+ .rodata        0x01f82f68       0x3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midiplay.o
+
+.ARM.exidx      0x01f82fa4        0x8
+ .ARM.exidx     0x01f82fa4        0x8 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+
+.data           0x01f82fac        0xc
+ *(.data*)
+ .data          0x01f82fac        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/sequencer.o
+                0x01f82fac                tempo
+ .data          0x01f82fb0        0x1 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midiplay.o
+                0x01f82fb0                lastswap
+ *fill*         0x01f82fb1        0x3 
+ .data          0x01f82fb4        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                0x01f82fb4                rb
+
+.igot.plt       0x01f82fb8        0x0
+ .igot.plt      0x01f82fb8        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midifile.o
+
+.ncdata         0x11f82fb8        0x8 load address 0x01f82fb8
+                0x11f82fc0                        . = ALIGN (0x10)
+ *fill*         0x11f82fb8        0x8 
+ *(.ncdata*)
+                0x11f82fc0                        . = ALIGN (0x10)
+                0x01f82fc0                        bssaddr = (. - 0x10000000)
+                0x01f82fc0                        iramcopy = (. - 0x10000000)
+
+/DISCARD/
+ *(.eh_frame)
+
+.bss            0x01f82fc0    0x204a8
+                0x01f82fc0                        plugin_bss_start = .
+                0x01f82fc0                        _plugin_bss_start = .
+ *(.bss*)
+ .bss           0x01f82fc0        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midifile.o
+                0x01f82fc0                rStatus
+                0x01f82fc4                curr_track
+ .bss           0x01f82fc8      0x42c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midiutil.o
+                0x01f82fd4                drumSet
+                0x01f831d4                patchSet
+                0x01f833d4                chLastCtrlLSB
+                0x01f833e4                chLastCtrlMSB
+ .bss           0x01f833f4        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/sequencer.o
+ .bss           0x01f833f8        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/guspat.o
+                0x01f833f8                curr_waveform
+ .bss           0x01f833fc    0x2000c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midiplay.o
+                0x01f833fc                swap
+                0x01f83404                quit
+                0x01f83405                midi_end
+                0x01f83408                gmbuf
+ .bss           0x01fa3408       0x60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+ *(COMMON)
+                0x01fa3468                        . = ALIGN (0x4)
+
+.ncbss          0x11fa3468        0x8 load address 0x01fa3468
+                0x11fa3470                        . = ALIGN (0x10)
+ *fill*         0x11fa3468        0x8 
+ *(.ncbss*)
+                0x11fa3470                        . = ALIGN (0x10)
+                0x01fa3470                        pluginendaddr = (. - 0x10000000)
+
+.pluginend      0x01fa3470        0x0
+                0x01fa3470                        _plugin_end_addr = .
+                0x01fa3470                        plugin_end_addr = .
+
+.iram           0x4000c000     0x1424 load address 0x01f82fc0
+                0x4000c000                        iramstart = .
+ *(.icode)
+ .icode         0x4000c000      0x638 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/sequencer.o
+                0x4000c000                tick
+ .icode         0x4000c638      0x5b4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/synth.o
+                0x4000c638                setPoint
+                0x4000c6e0                synthSamples
+ *fill*         0x4000cbec        0x4 
+ .icode.__stub  0x4000cbf0       0x30 linker stubs
+ *(.irodata)
+ .irodata       0x4000cc20      0x804 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/sequencer.o
+                0x4000cc20                pitchTbl
+ *(.idata)
+                0x4000d424                        iramend = .
+
+.rel.dyn        0x4000d424        0x0 load address 0x01f843e4
+ .rel.iplt      0x4000d424        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midifile.o
+
+.ibss           0x4000d424     0x6260 load address 0x01f843e4
+                0x4000d424                        iedata = .
+ *(.ibss)
+ .ibss          0x4000d424      0x50c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midifile.o
+                0x4000d424                tracks
+                0x4000d7e4                midi_file
+ .ibss          0x4000d930      0x540 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midiutil.o
+                0x4000d930                voices
+                0x4000dcb0                chPBDepth
+                0x4000dcf0                chPW
+                0x4000dd30                chPat
+                0x4000dd70                chPan
+                0x4000ddb0                chVol
+                0x4000ddf0                chPBFractBend
+                0x4000de30                chPBNoteOffset
+ .ibss          0x4000de70     0x5000 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/guspat.o
+                0x4000de70                waveforms
+ .ibss          0x40012e70      0x800 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/synth.o
+                0x40012e70                samp_buf
+ .ibss          0x40013670       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midiplay.o
+                0x40013670                mf
+                0x40013674                bpm
+                0x40013678                number_of_samples
+                0x4001367c                playing_time
+                0x40013680                samples_this_second
+                0x40013684                        . = ALIGN (0x4)
+                0x40013684                        iend = .
+                0x01fa3470                        loadendaddr = MAX (plugin_end_addr, (LOADADDR (.iram) + SIZEOF (.iram)))
+
+.pluginloadend  0x01fa3470        0x0
+                0x01fa3470                        _plugin_load_end_addr = .
+                0x01fa3470                        plugin_load_end_addr = .
+
+.comment        0x00000000       0x12
+ *(.comment)
+ .comment       0x00000000       0x12 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midifile.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midiutil.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/sequencer.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/guspat.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/synth.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midiplay.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+                                 0x13 (size before relaxing)
+OUTPUT(/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midi.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x28
+ .ARM.attributes
+                0x00000000       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midifile.o
+ .ARM.attributes
+                0x0000002a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midiutil.o
+ .ARM.attributes
+                0x00000054       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/sequencer.o
+ .ARM.attributes
+                0x0000007e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/guspat.o
+ .ARM.attributes
+                0x000000a8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/synth.o
+ .ARM.attributes
+                0x000000d2       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/midi/midiplay.o
+ .ARM.attributes
+                0x000000fc       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+ .ARM.attributes
+                0x00000126       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+ .ARM.attributes
+                0x00000140       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x0000015c       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x00000178       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x00000194       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+ .ARM.attributes
+                0x000001b0       0x2a /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x000001da       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .ARM.attributes
+                0x000001f6       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+
+.debug_frame    0x00000000       0xac
+ .debug_frame   0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_frame   0x00000020       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_frame   0x00000040       0x2c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+ .debug_frame   0x0000006c       0x40 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+
+.debug_line     0x00000000      0x38b
+ .debug_line    0x00000000       0x67 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_line    0x00000067       0x73 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_line    0x000000da       0x4a /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_line    0x00000124       0x4e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+ .debug_line    0x00000172      0x16e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_line    0x000002e0       0x54 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .debug_line    0x00000334       0x57 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+
+.debug_line_str
+                0x00000000       0x9b
+ .debug_line_str
+                0x00000000       0x9b /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x0000009b        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x0000009b        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x0000009b        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+                                 0x8f (size before relaxing)
+ .debug_line_str
+                0x0000009b        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x0000009b        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+                                 0x93 (size before relaxing)
+
+.debug_info     0x00000000      0x4da
+ .debug_info    0x00000000       0x3e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_info    0x0000003e       0x3e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_info    0x0000007c       0x3c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_info    0x000000b8       0x24 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+ .debug_info    0x000000dc      0x39c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_info    0x00000478       0x31 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .debug_info    0x000004a9       0x31 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+
+.debug_abbrev   0x00000000      0x200
+ .debug_abbrev  0x00000000       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_abbrev  0x00000028       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_abbrev  0x00000050       0x26 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_abbrev  0x00000076       0x14 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+ .debug_abbrev  0x0000008a      0x126 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_abbrev  0x000001b0       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .debug_abbrev  0x000001d8       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+
+.debug_aranges  0x00000000       0xe0
+ .debug_aranges
+                0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_aranges
+                0x00000020       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_aranges
+                0x00000040       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_aranges
+                0x00000060       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+ .debug_aranges
+                0x00000080       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_aranges
+                0x000000a0       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .debug_aranges
+                0x000000c0       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+
+.debug_str      0x00000000      0x6a5
+ .debug_str     0x00000000      0x6a5 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                                 0xbc (size before relaxing)
+ .debug_str     0x000006a5        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                                 0xba (size before relaxing)
+ .debug_str     0x000006a5        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0xbd (size before relaxing)
+ .debug_str     0x000006a5        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+                                 0x9d (size before relaxing)
+ .debug_str     0x000006a5        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+                                0x61f (size before relaxing)
+ .debug_str     0x000006a5        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+                                 0xaa (size before relaxing)
+ .debug_str     0x000006a5        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+                                 0xaa (size before relaxing)
+
+.debug_loclists
+                0x00000000      0x16d
+ .debug_loclists
+                0x00000000      0x16d /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)

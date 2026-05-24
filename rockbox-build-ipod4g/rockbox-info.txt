@@ -1,0 +1,17 @@
+Target: ipod4g
+Target id: 17
+Target define: -DIPOD_4G
+Memory: 32
+CPU: arm
+Manufacturer: ipod
+Version: 3886b6dM-260522
+Binary: rockbox.ipod
+Binary size: 681296
+Voice format: 400
+Actual size: 681288
+RAM usage: 1053536
+Features: accessory_supply:alarm:backlight_brightness:crossfade:dircache:headphone_detection:hold_button:hotkey:lcd_bitmap:lcd_non-mono:lcd_invert:morse_input:pitchscreen:quickscreen:radio:recording:recording_swcodec:recording_linein:recording_mic:rtc:serial_port:swcodec:tagcache:tc_ramcache:charging:usb_charging_enable:wheel_acceleration:lineout_poweroff:large_plugin_buffer:albumart:disk_storage:lcd_flip:lcd_contrast:scrollwheel:usb_power:usbstack:usb_hid:usb_hid_mouse:hardware_click
+gcc: arm-none-eabi-gcc (GCC) 16.1.0
+ld: GNU ld (GNU Binutils) 2.46.0.20260210
+Host gcc: Apple clang version 21.0.0 (clang-2100.0.123.102)
+Host system: Darwin

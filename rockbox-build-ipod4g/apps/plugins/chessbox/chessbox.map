@@ -1,0 +1,603 @@
+Archive member included to satisfy reference by file (symbol)
+
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/gnuchess.o (memcpy)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox.o (playback_control)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(chessbox_pieces.128x128x2.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox.o (chessbox_pieces)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o (setjmp)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/gnuchess.o (__aeabi_idiv)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o) (__aeabi_idiv0)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/opening.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/opening.o
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .text.__div0   0x00000000       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .text.memset   0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .text.memmove  0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .text.memcmp   0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .text.playback_control_init
+                0x00000000       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(chessbox_pieces.128x128x2.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(chessbox_pieces.128x128x2.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(chessbox_pieces.128x128x2.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PLUGIN_RAM       0x01f80000         0x00080000
+PLUGIN_IRAM      0x4000c000         0x0000c000
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/gnuchess.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/opening.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox_pgn.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a
+LOAD /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a
+
+.header         0x01f80000       0x18
+                0x01f80000                        _plugin_start_addr = .
+                0x01f80000                        plugin_start_addr = .
+ *(.header)
+ .header        0x01f80000       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                0x01f80000                __header
+
+.text           0x01f80018     0xbc34
+ *(.text*)
+ .text          0x01f80018     0x1b0c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox.o
+                0x01f80c74                plugin_start
+ .text          0x01f81b24     0x7864 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/gnuchess.o
+                0x01f81b94                ScoreKPK
+                0x01f81d74                ScoreKBNK
+                0x01f81ea4                KingScan
+                0x01f8240c                BRscan
+                0x01f82660                trapped
+                0x01f8293c                SqValue
+                0x01f8350c                UpdateWeights
+                0x01f837f4                ScoreLoneKing
+                0x01f839a0                ScorePosition
+                0x01f83d24                distance
+                0x01f83d7c                BlendBoard
+                0x01f83dd8                CopyBoard
+                0x01f83df8                ProbeTTable
+                0x01f83ecc                PutInTTable
+                0x01f83f54                ZeroTTable
+                0x01f83fa0                LinkMove
+                0x01f8417c                GenMoves
+                0x01f844b8                CaptureList
+                0x01f848cc                UpdateHashbd
+                0x01f84968                UpdatePieceList
+                0x01f849ac                InitializeStats
+                0x01f84b70                EnPassant
+                0x01f84bb0                pick
+                0x01f84c60                OpeningBook
+                0x01f84e04                repetition
+                0x01f84ef4                SqAtakd
+                0x01f85188                castle
+                0x01f853b4                MoveList
+                0x01f855b4                MakeMove
+                0x01f85ae8                UnmakeMove
+                0x01f85ef8                ataks
+                0x01f860f4                ExaminePosition
+                0x01f86fe0                evaluate
+                0x01f872c0                ElapsedTime
+                0x01f873d8                search
+                0x01f8811c                SetTimeControl
+                0x01f8818c                NewGame
+                0x01f88434                GNUChess_Initialize
+                0x01f88488                algbr
+                0x01f8862c                SelectMove
+                0x01f89070                VerifyMove
+ .text          0x01f89388     0x2228 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox_pgn.o
+                0x01f89698                pgn_list_games
+                0x01f89844                pgn_show_game_list
+                0x01f899e8                pgn_parse_game
+                0x01f8a844                pgn_init_game
+                0x01f8a9e4                pgn_append_ply
+                0x01f8aaa0                pgn_set_result
+                0x01f8aacc                pgn_store_game
+ .text          0x01f8b5b0      0x23c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                0x01f8b5d8                plugin__start
+                0x01f8b724                rb_atexit
+                0x01f8b748                exit
+                0x01f8b770                _exit
+                0x01f8b790                exit_on_usb
+ .text.memcpy   0x01f8b7ec       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+                0x01f8b7ec                memcpy
+ .text.prevtrack
+                0x01f8b810       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .text.play     0x01f8b838       0xc0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .text.stop     0x01f8b8f8       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .text.nexttrack
+                0x01f8b920       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .text.volume   0x01f8b948       0x54 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .text.shuffle  0x01f8b99c       0x5c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .text.repeat_mode
+                0x01f8b9f8       0x9c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .text.playback_control
+                0x01f8ba94       0x50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f8ba94                playback_control
+ .text          0x01f8bae4       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+                0x01f8bae4                setjmp
+                0x01f8baf0                longjmp
+ .text          0x01f8bb00      0x148 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                0x01f8bb00                __aeabi_idiv
+                0x01f8bb00                __divsi3
+                0x01f8bc28                __aeabi_idivmod
+ .text          0x01f8bc48        0x4 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                0x01f8bc48                __aeabi_ldiv0
+                0x01f8bc48                __aeabi_idiv0
+ *(.glue_7)
+ .glue_7        0x01f8bc4c        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x01f8bc4c        0x0 linker stubs
+
+.vfp11_veneer   0x01f8bc4c        0x0
+ .vfp11_veneer  0x01f8bc4c        0x0 linker stubs
+
+.v4_bx          0x01f8bc4c        0x0
+ .v4_bx         0x01f8bc4c        0x0 linker stubs
+
+.iplt           0x01f8bc4c        0x0
+ .iplt          0x01f8bc4c        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox.o
+
+.rodata         0x01f8bc4c      0xe24
+ *(.rodata*)
+ .rodata.str1.4
+                0x01f8bc4c      0x51f /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox.o
+                                0x26b (size before relaxing)
+ *fill*         0x01f8c16b        0x1 
+ .rodata        0x01f8c16c      0x124 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox.o
+ .rodata.cst16  0x01f8c290       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox.o
+ .rodata        0x01f8c2a0       0x17 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/gnuchess.o
+ .rodata.str1.4
+                0x01f8c2b7        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/gnuchess.o
+                                 0x2c (size before relaxing)
+ .rodata.str1.4
+                0x01f8c2b7        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox_pgn.o
+                                0x1f7 (size before relaxing)
+ *fill*         0x01f8c2b7        0x1 
+ .rodata.cst8   0x01f8c2b8        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox_pgn.o
+ .rodata        0x01f8c2c0       0x22 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox_pgn.o
+ .rodata.volume.str1.4
+                0x01f8c2e2        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                                  0x7 (size before relaxing)
+ .rodata.shuffle.str1.4
+                0x01f8c2e2        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                                  0x8 (size before relaxing)
+ .rodata.repeat_mode.str1.4
+                0x01f8c2e2        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                                  0x7 (size before relaxing)
+ *fill*         0x01f8c2e2        0x2 
+ .rodata.playback_control_menu
+                0x01f8c2e4        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f8c2e4                playback_control_menu
+ .rodata.str1.4
+                0x01f8c2f0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                                 0x8b (size before relaxing)
+ .rodata.playback_control_menu__
+                0x01f8c2f0        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.repeat_mode_item
+                0x01f8c2fc        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f8c2fc                repeat_mode_item
+ .rodata.repeat_mode_item__
+                0x01f8c308        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.repeat_mode_item_
+                0x01f8c310        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.shuffle_item
+                0x01f8c31c        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f8c31c                shuffle_item
+ .rodata.shuffle_item__
+                0x01f8c328        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.shuffle_item_
+                0x01f8c330        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.volume_item
+                0x01f8c33c        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f8c33c                volume_item
+ .rodata.volume_item__
+                0x01f8c348        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.volume_item_
+                0x01f8c350        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.nexttrack_item
+                0x01f8c35c        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f8c35c                nexttrack_item
+ .rodata.nexttrack_item__
+                0x01f8c368        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.nexttrack_item_
+                0x01f8c370        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.stop_item
+                0x01f8c37c        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f8c37c                stop_item
+ .rodata.stop_item__
+                0x01f8c388        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.stop_item_
+                0x01f8c390        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.playpause_item
+                0x01f8c39c        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f8c39c                playpause_item
+ .rodata.playpause_item__
+                0x01f8c3a8        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.playpause_item_
+                0x01f8c3b0        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.prevtrack_item
+                0x01f8c3bc        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f8c3bc                prevtrack_item
+ .rodata.prevtrack_item__
+                0x01f8c3c8        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.prevtrack_item_
+                0x01f8c3d0        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata        0x01f8c3dc      0x694 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(chessbox_pieces.128x128x2.o)
+                0x01f8c3dc                bm_chessbox_pieces
+                0x01f8c3f0                chessbox_pieces
+
+.rel.dyn        0x01f8ca70        0x0
+ .rel.iplt      0x01f8ca70        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox.o
+
+.data           0x01f8ca70     0x7218
+ *(.data*)
+ .data          0x01f8ca70       0x50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox.o
+                0x01f8ca74                level_string
+ .data          0x01f8cac0      0x7f8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/gnuchess.o
+                0x01f8cac0                KBNK
+                0x01f8cb40                map
+                0x01f8cbc0                Dstart
+                0x01f8cbd0                Dstop
+                0x01f8cbe0                Dir
+                0x01f8cc00                unmap
+                0x01f8ccf0                Kthreat
+                0x01f8cd10                control
+                0x01f8cd20                sweep
+                0x01f8cd30                Dpwn
+                0x01f8cd38                ISOLANI
+                0x01f8cd48                BACKWARD
+                0x01f8cd58                PassedPawn2
+                0x01f8cd68                PassedPawn1
+                0x01f8cd78                PassedPawn0
+                0x01f8cd88                BMBLTY
+                0x01f8cda4                RMBLTY
+                0x01f8cdc0                rank7
+                0x01f8cdc8                PassedPawn3
+                0x01f8cdd8                otherside
+                0x01f8cde0                KingEnding
+                0x01f8ce60                value
+                0x01f8ce70                Dcode
+                0x01f8cf60                Pdir
+                0x01f8cfa4                pbit
+                0x01f8cfb4                pknight
+                0x01f8d034                pbishop
+                0x01f8d0b8                KingOpening
+                0x01f8d138                PawnAdvance
+                0x01f8d1b8                Stboard
+                0x01f8d238                Stcolor
+ .data          0x01f8d2b8     0x6970 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/opening.o
+                0x01f8d2b8                OBook
+ .data          0x01f93c28       0x40 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox_pgn.o
+                0x01f93c28                kn_offs
+                0x01f93c48                rk_offs
+                0x01f93c58                bp_offs
+ .data          0x01f93c68        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                0x01f93c68                rb
+ .data.playback_control_menu_
+                0x01f93c6c       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+
+.igot.plt       0x01f93c88        0x0
+ .igot.plt      0x01f93c88        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox.o
+
+.ncdata         0x11f93c88        0x8 load address 0x01f93c88
+                0x11f93c90                        . = ALIGN (0x10)
+ *fill*         0x11f93c88        0x8 
+ *(.ncdata*)
+                0x11f93c90                        . = ALIGN (0x10)
+                0x01f93c90                        bssaddr = (. - 0x10000000)
+                0x01f93c90                        iramcopy = (. - 0x10000000)
+
+/DISCARD/
+ *(.eh_frame)
+
+.bss            0x01f93c90    0x15560
+                0x01f93c90                        plugin_bss_start = .
+                0x01f93c90                        _plugin_bss_start = .
+ *(.bss*)
+ .bss           0x01f93c90        0x6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox.o
+                0x01f93c90                wt_command
+                0x01f93c94                plugin_mode
+ *fill*         0x01f93c96        0x2 
+ .bss           0x01f93c98    0x154e8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/gnuchess.o
+                0x01f93c98                PieceCnt
+                0x01f93c9c                Pindex
+                0x01f93d1c                PieceList
+                0x01f93d5c                row
+                0x01f93ddc                column
+                0x01f93e5c                emtl
+                0x01f93e60                KBNKsq
+                0x01f93e64                locn
+                0x01f93ee4                c2
+                0x01f93ee8                HasBishop
+                0x01f93eec                HasQueen
+                0x01f93ef0                atk2
+                0x01f93ef4                atk1
+                0x01f93ef8                color
+                0x01f93f78                HasRook
+                0x01f93f7c                HasKnight
+                0x01f93f80                KSFTY
+                0x01f93f84                board
+                0x01f94004                c1
+                0x01f94008                Kfield
+                0x01f94108                PINVAL
+                0x01f9410c                hung
+                0x01f94110                XRAY
+                0x01f94114                Mwpawn
+                0x01f94194                PEDRNK2B
+                0x01f94198                PC1
+                0x01f9419c                PDOUBLED
+                0x01f941a0                PC2
+                0x01f941a4                PWEAKH
+                0x01f941a6                PBLOK
+                0x01f941a8                bking
+                0x01f941aa                stage
+                0x01f941ac                Mbpawn
+                0x01f9422c                wking
+                0x01f94230                Mknight
+                0x01f94330                Mbishop
+                0x01f94430                RookBonus
+                0x01f94432                RHOPN
+                0x01f94434                RHOPNX
+                0x01f94438                pmtl
+                0x01f9443c                EnemyKing
+                0x01f94440                Mking
+                0x01f94540                Developed
+                0x01f94544                castld
+                0x01f94548                KCASTLD
+                0x01f9454c                kingmoved
+                0x01f94550                KMOVD
+                0x01f94552                KHOPN
+                0x01f94554                KHOPNX
+                0x01f94556                HUNGP
+                0x01f94558                ATAKD
+                0x01f9455c                mtl
+                0x01f94560                Zwmtl
+                0x01f94562                Zbmtl
+                0x01f94564                stage2
+                0x01f94566                PAWNSHIELD
+                0x01f94568                PADVNCM
+                0x01f9456a                PADVNCI
+                0x01f9456c                PawnBonus
+                0x01f9456e                KNIGHTPOST
+                0x01f94570                KNIGHTSTRONG
+                0x01f94572                BISHOPSTRONG
+                0x01f94574                BishopBonus
+                0x01f94576                KATAK
+                0x01f94578                HUNGX
+                0x01f9457c                atak
+                0x01f9467c                PawnCnt
+                0x01f9469c                svalue
+                0x01f9471c                dither
+                0x01f9471e                hashkey
+                0x01f94720                ptbl
+                0x01f94724                hashbd
+                0x01f94728                HashCnt
+                0x01f9472c                PV
+                0x01f9472e                hashflag
+                0x01f94730                TrPnt
+                0x01f9476c                Swag0
+                0x01f9476e                Swag1
+                0x01f94770                Swag2
+                0x01f94772                Swag3
+                0x01f94774                Swag4
+                0x01f94776                TOsquare
+                0x01f94778                epsquare
+                0x01f9477a                hint
+                0x01f9477c                GameCnt
+                0x01f9477d                withbook
+                0x01f9477e                Game50
+                0x01f94780                killr0
+                0x01f947bc                killr1
+                0x01f947f8                killr2
+                0x01f94834                killr3
+                0x01f94870                FROMsquare
+                0x01f94872                INCscore
+                0x01f94874                HasPawn
+                0x01f94878                PawnStorm
+                0x01f9487c                Pscore
+                0x01f948b8                Xscore
+                0x01f948ba                slk
+                0x01f948bc                Sdepth
+                0x01f948be                xwndw
+                0x01f948c0                EvalNodes
+                0x01f948c4                InChk
+                0x01f948c8                ChkFlag
+                0x01f94904                time0
+                0x01f94908                et
+                0x01f9490c                ETnodes
+                0x01f94910                et0
+                0x01f94914                ResponseTime
+                0x01f94918                ExtraTime
+                0x01f9491c                timeout
+                0x01f94920                NodeCnt
+                0x01f94924                PawnThreat
+                0x01f94960                rcptr
+                0x01f94964                CptrFlag
+                0x01f949a0                Zscore
+                0x01f949a2                zwndw
+                0x01f949a4                Tscore
+                0x01f949e0                contempt
+                0x01f949e2                computer
+                0x01f949e4                TCminutes
+                0x01f949e6                TCflag
+                0x01f949e8                TCmoves
+                0x01f949ec                TimeControl
+                0x01f949f8                Level
+                0x01f949fc                post
+                0x01f949fe                bothsides
+                0x01f94a00                reverse
+                0x01f94a02                quit
+                0x01f94a04                mate
+                0x01f94a06                force
+                0x01f94a08                beep
+                0x01f94a0a                easy
+                0x01f94a0c                lpost
+                0x01f94a0e                Awindow
+                0x01f94a10                Bwindow
+                0x01f94a12                MaxSearchDepth
+                0x01f94a14                Threat
+                0x01f94a50                opponent
+                0x01f94a52                OperatorTime
+                0x01f94a54                mvstr1
+                0x01f94a5c                mvstr2
+                0x01f94a64                mvstr3
+                0x01f94a6c                player
+                0x01f94a70                root
+                0x01f94a74                ft
+                0x01f94a7c                PrVar
+                0x01f94ae0                history
+                0x01f96ae0                ttable
+                0x01fa2ae0                hashcode
+                0x01fa46e0                GameList
+                0x01fa56e0                evrate
+                0x01fa56e4                cputimer
+                0x01fa56e8                Tree
+ .bss           0x01fa9180        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox_pgn.o
+                0x01fa9180                bufptr
+                0x01fa9184                bufleft
+                0x01fa9188                loghandler
+ .bss           0x01fa918c       0x60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+ .bss.parentvp  0x01fa91ec        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01fa91ec                parentvp
+ *(COMMON)
+                0x01fa91f0                        . = ALIGN (0x4)
+
+.ncbss          0x11fa91f0        0x0 load address 0x01fa91f0
+                0x11fa91f0                        . = ALIGN (0x10)
+ *(.ncbss*)
+                0x11fa91f0                        . = ALIGN (0x10)
+                0x01fa91f0                        pluginendaddr = (. - 0x10000000)
+
+.pluginend      0x01fa91f0        0x0
+                0x01fa91f0                        _plugin_end_addr = .
+                0x01fa91f0                        plugin_end_addr = .
+
+.iram           0x4000c000        0x0 load address 0x01f93c90
+                0x4000c000                        iramstart = .
+ *(.icode)
+ *(.irodata)
+ *(.idata)
+                0x4000c000                        iramend = .
+
+.ibss           0x4000c000        0x0
+                0x4000c000                        iedata = .
+ *(.ibss)
+                0x4000c000                        . = ALIGN (0x4)
+                0x4000c000                        iend = .
+                0x01fa91f0                        loadendaddr = MAX (plugin_end_addr, (LOADADDR (.iram) + SIZEOF (.iram)))
+
+.pluginloadend  0x01fa91f0        0x0
+                0x01fa91f0                        _plugin_load_end_addr = .
+                0x01fa91f0                        plugin_load_end_addr = .
+
+.comment        0x00000000       0x12
+ *(.comment)
+ .comment       0x00000000       0x12 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/gnuchess.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/opening.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox_pgn.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(chessbox_pieces.128x128x2.o)
+                                 0x13 (size before relaxing)
+OUTPUT(/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x28
+ .ARM.attributes
+                0x00000000       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox.o
+ .ARM.attributes
+                0x0000002a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/gnuchess.o
+ .ARM.attributes
+                0x00000054       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/opening.o
+ .ARM.attributes
+                0x0000007e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/chessbox/chessbox_pgn.o
+ .ARM.attributes
+                0x000000a8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+ .ARM.attributes
+                0x000000d2       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .ARM.attributes
+                0x000000fc       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .ARM.attributes
+                0x00000126       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(chessbox_pieces.128x128x2.o)
+ .ARM.attributes
+                0x00000150       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+ .ARM.attributes
+                0x0000016a       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x00000186       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_frame    0x00000000       0x20
+ .debug_frame   0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+
+.debug_line     0x00000000       0xbd
+ .debug_line    0x00000000       0x73 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_line    0x00000073       0x4a /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_line_str
+                0x00000000       0x93
+ .debug_line_str
+                0x00000000       0x93 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_line_str
+                0x00000093        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0x93 (size before relaxing)
+
+.debug_info     0x00000000       0x7a
+ .debug_info    0x00000000       0x3e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_info    0x0000003e       0x3c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_abbrev   0x00000000       0x4e
+ .debug_abbrev  0x00000000       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_abbrev  0x00000028       0x26 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_aranges  0x00000000       0x40
+ .debug_aranges
+                0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_aranges
+                0x00000020       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_str      0x00000000       0xd6
+ .debug_str     0x00000000       0xd6 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                                 0xba (size before relaxing)
+ .debug_str     0x000000d6        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0xbd (size before relaxing)

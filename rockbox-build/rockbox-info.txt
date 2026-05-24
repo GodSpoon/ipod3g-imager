@@ -1,0 +1,17 @@
+Target: ipod3g
+Target id: 16
+Target define: -DIPOD_3G
+Memory: 32
+CPU: arm
+Manufacturer: ipod
+Version: 3886b6dM-260524
+Binary: rockbox.ipod
+Binary size: 591708
+Voice format: 400
+Actual size: 591700
+RAM usage: 904688
+Features: accessory_supply:alarm:crossfade:dircache:headphone_detection:hold_button:hotkey:lcd_bitmap:lcd_non-mono:lcd_invert:morse_input:pitchscreen:quickscreen:rtc:swcodec:tagcache:tc_ramcache:charging:wheel_acceleration:large_plugin_buffer:albumart:disk_storage:lcd_flip:lcd_contrast:scrollwheel:hardware_click:play_frequency
+gcc: arm-none-eabi-gcc (GCC) 16.1.0
+ld: GNU ld (GNU Binutils) 2.46.0.20260210
+Host gcc: Apple clang version 21.0.0 (clang-2100.0.123.102)
+Host system: Darwin

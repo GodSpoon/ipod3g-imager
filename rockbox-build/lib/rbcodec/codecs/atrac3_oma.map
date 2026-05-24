@@ -1,0 +1,350 @@
+Archive member included to satisfy reference by file (symbol)
+
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a(atrac3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/atrac3_oma.o (atrac3_decode_frame)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a(atrac3_arm.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a(atrac3.o) (atrac3_iqmf_matrixing)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/atrac3_oma.o (codec_init)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(ffmpeg_bitstream.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a(atrac3.o) (init_vlc_sparse)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(mdct.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a(atrac3.o) (ff_imdct_calc)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(mdct_lookup.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(mdct.o) (revtab)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(fft-ffmpeg.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(mdct.o) (ff_fft_calc_c)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/atrac3_oma.o (__aeabi_uidiv)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a(atrac3.o) (__aeabi_idiv)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/atrac3_oma.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/codec_crt0.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a(atrac3.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a(atrac3_arm.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a(atrac3_arm.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.codec_malloc
+                0x00000000       0x40 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.codec_calloc
+                0x00000000       0x48 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.codec_free
+                0x00000000        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.codec_realloc
+                0x00000000       0x50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.codec_strlen
+                0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.strcpy   0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.strcat   0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.strcmp   0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.memcmp   0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.memchr   0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .irodata       0x00000000      0x200 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(ffmpeg_bitstream.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(ffmpeg_bitstream.o)
+ .text.ff_copy_bits
+                0x00000000      0x2dc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(ffmpeg_bitstream.o)
+ .rodata        0x00000000       0x20 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(ffmpeg_bitstream.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(mdct.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(mdct.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(mdct.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(mdct_lookup.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(mdct_lookup.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(mdct_lookup.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(fft-ffmpeg.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(fft-ffmpeg.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(fft-ffmpeg.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PLUGIN_RAM       0x01e80000         0x00100000
+PLUGIN_IRAM      0x4000c000         0x0000c000
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/atrac3_oma.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/codec_crt0.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a
+LOAD /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a
+
+.header         0x01e80000       0x1c
+                0x01e80000                        _plugin_start_addr = .
+                0x01e80000                        plugin_start_addr = .
+ *(.header)
+ .header        0x01e80000       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/atrac3_oma.o
+                0x01e80000                __header
+
+.text           0x01e80020     0x3650
+ *(.text*)
+ .text          0x01e80020      0x3b4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/atrac3_oma.o
+                0x01e80020                codec_run
+                0x01e803cc                codec_main
+ .text          0x01e803d4       0xf8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/codec_crt0.o
+                0x01e803d4                _start
+                0x01e803dc                codec_start
+                0x01e804b8                __div0
+ .text          0x01e804cc     0x21f8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a(atrac3.o)
+                0x01e81b2c                atrac3_decode_frame
+                0x01e8233c                atrac3_decode_init
+ .text          0x01e826c4      0x1e8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a(atrac3_arm.o)
+                0x01e826c4                atrac3_iqmf_matrixing
+                0x01e82700                atrac3_iqmf_dewindowing
+ .text.codec_init
+                0x01e828ac       0x40 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                0x01e828ac                codec_init
+ .text.codec_set_replaygain
+                0x01e828ec       0x54 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                0x01e828ec                codec_set_replaygain
+ .text.memcpy   0x01e82940       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                0x01e82940                memcpy
+ .text.memset   0x01e82964       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                0x01e82964                memset
+ .text.memmove  0x01e82988       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                0x01e82988                memmove
+ .text.qsort    0x01e829ac       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                0x01e829ac                qsort
+ .text.compare_vlcspec
+                0x01e829d0       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(ffmpeg_bitstream.o)
+ .text.build_table
+                0x01e82a14      0x268 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(ffmpeg_bitstream.o)
+ .text.init_vlc_sparse
+                0x01e82c7c      0x340 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(ffmpeg_bitstream.o)
+                0x01e82c7c                init_vlc_sparse
+ .text.TRANSFORM
+                0x01e82fbc       0xbc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(fft-ffmpeg.o)
+ .text.TRANSFORM_W01
+                0x01e83078       0xc0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(fft-ffmpeg.o)
+ .text.TRANSFORM_W10
+                0x01e83138       0xc0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(fft-ffmpeg.o)
+ .text.TRANSFORM_EQUAL
+                0x01e831f8       0xbc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(fft-ffmpeg.o)
+ .text.fft4_dispatch
+                0x01e832b4       0x54 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(fft-ffmpeg.o)
+ .text.fft8_dispatch
+                0x01e83308       0xd4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(fft-ffmpeg.o)
+ .text.ff_fft_calc_c
+                0x01e833dc       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(fft-ffmpeg.o)
+                0x01e833dc                ff_fft_calc_c
+ .text          0x01e83404      0x114 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                0x01e83404                __udivsi3
+                0x01e83404                __aeabi_uidiv
+                0x01e834f8                __aeabi_uidivmod
+ .text          0x01e83518      0x148 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                0x01e83518                __aeabi_idiv
+                0x01e83518                __divsi3
+                0x01e83640                __aeabi_idivmod
+ .text          0x01e83660        0x4 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                0x01e83660                __aeabi_ldiv0
+                0x01e83660                __aeabi_idiv0
+ *fill*         0x01e83664        0x4 
+ .text.__stub   0x01e83668        0x8 linker stubs
+ *(.glue_7)
+ .glue_7        0x01e83670        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x01e83670        0x0 linker stubs
+
+.vfp11_veneer   0x01e83670        0x0
+ .vfp11_veneer  0x01e83670        0x0 linker stubs
+
+.v4_bx          0x01e83670        0x0
+ .v4_bx         0x01e83670        0x0 linker stubs
+
+.iplt           0x01e83670        0x0
+ .iplt          0x01e83670        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/atrac3_oma.o
+
+.rodata         0x01e83670     0x22b4
+ *(.rodata*)
+ .rodata        0x01e83670      0x285 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a(atrac3.o)
+ *fill*         0x01e838f5        0x3 
+ .rodata        0x01e838f8     0x2000 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(mdct_lookup.o)
+                0x01e838f8                revtab
+ .rodata        0x01e858f8       0x2c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(fft-ffmpeg.o)
+
+.data           0x01e85924        0x4
+ *(.data*)
+ .data          0x01e85924        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/codec_crt0.o
+                0x01e85924                ci
+
+.igot.plt       0x01e85928        0x0
+ .igot.plt      0x01e85928        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/atrac3_oma.o
+
+.ncdata         0x29e85928        0x8 load address 0x01e85928
+                0x29e85930                        . = ALIGN (0x10)
+ *fill*         0x29e85928        0x8 
+ *(.ncdata*)
+                0x29e85930                        . = ALIGN (0x10)
+                0x01e85930                        bssaddr = (. - 0x28000000)
+                0x01e85930                        iramcopy = (. - 0x28000000)
+
+/DISCARD/
+ *(.eh_frame)
+
+.bss            0x01e85930     0x822c
+                0x01e85930                        plugin_bss_start = .
+                0x01e85930                        _plugin_bss_start = .
+ *(.bss*)
+ .bss           0x01e85930        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/atrac3_oma.o
+ *fill*         0x01e85934        0xc 
+ .bss           0x01e85940     0x5d80 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a(atrac3.o)
+ .bss           0x01e8b6c0        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .bss           0x01e8b6cc     0x248f /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(ffmpeg_bitstream.o)
+ *(COMMON)
+                0x01e8db5c                        . = ALIGN (0x4)
+ *fill*         0x01e8db5b        0x1 
+
+.ncbss          0x29e8db5c        0x4 load address 0x01e8db5c
+                0x29e8db60                        . = ALIGN (0x10)
+ *fill*         0x29e8db5c        0x4 
+ *(.ncbss*)
+                0x29e8db60                        . = ALIGN (0x10)
+                0x01e8db60                        pluginendaddr = (. - 0x28000000)
+
+.pluginend      0x01e8db60        0x0
+                0x01e8db60                        _plugin_end_addr = .
+                0x01e8db60                        plugin_end_addr = .
+
+.iram           0x4000c000     0x3164 load address 0x01e85930
+                0x4000c000                        iramstart = .
+ *(.icode)
+ .icode         0x4000c000      0x710 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(mdct.o)
+                0x4000c000                ff_imdct_half
+                0x4000c604                ff_imdct_calc
+ .icode         0x4000c710      0x668 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(fft-ffmpeg.o)
+ .icode.__stub  0x4000cd78       0x28 linker stubs
+ *(.irodata)
+ *fill*         0x4000cda0        0x0 
+ .irodata       0x4000cda0      0x3bc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a(atrac3.o)
+ .irodata       0x4000d15c     0x2008 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(mdct_lookup.o)
+                0x4000d15c                sincos_lookup1
+                0x4000e15c                sincos_lookup0
+ *(.idata)
+                0x4000f164                        iramend = .
+
+.rel.dyn        0x4000f164        0x0 load address 0x01e88a94
+ .rel.iplt      0x4000f164        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/atrac3_oma.o
+
+.ibss           0x4000f170     0x8610 load address 0x01e88aa0
+                0x4000f170                        iedata = .
+ *(.ibss)
+ .ibss          0x4000f170     0x3550 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/atrac3_oma.o
+ .ibss          0x400126c0     0x50c0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a(atrac3.o)
+                0x40017780                        . = ALIGN (0x4)
+                0x40017780                        iend = .
+                0x01e8db60                        loadendaddr = MAX (plugin_end_addr, (LOADADDR (.iram) + SIZEOF (.iram)))
+
+.pluginloadend  0x01e8db60        0x0
+                0x01e8db60                        _plugin_load_end_addr = .
+                0x01e8db60                        plugin_load_end_addr = .
+
+.comment        0x00000000       0x12
+ *(.comment)
+ .comment       0x00000000       0x12 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/atrac3_oma.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/codec_crt0.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a(atrac3.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(ffmpeg_bitstream.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(mdct.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(mdct_lookup.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(fft-ffmpeg.o)
+                                 0x13 (size before relaxing)
+OUTPUT(/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/atrac3_oma.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x28
+ .ARM.attributes
+                0x00000000       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/atrac3_oma.o
+ .ARM.attributes
+                0x0000002a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/codec_crt0.o
+ .ARM.attributes
+                0x00000054       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a(atrac3.o)
+ .ARM.attributes
+                0x0000007e       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libatrac.a(atrac3_arm.o)
+ .ARM.attributes
+                0x00000098       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .ARM.attributes
+                0x000000c2       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(ffmpeg_bitstream.o)
+ .ARM.attributes
+                0x000000ec       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(mdct.o)
+ .ARM.attributes
+                0x00000116       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(mdct_lookup.o)
+ .ARM.attributes
+                0x00000140       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(fft-ffmpeg.o)
+ .ARM.attributes
+                0x0000016a       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x00000186       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x000001a2       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_frame    0x00000000       0x40
+ .debug_frame   0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_frame   0x00000020       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+
+.debug_line     0x00000000      0x124
+ .debug_line    0x00000000       0x67 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_line    0x00000067       0x73 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_line    0x000000da       0x4a /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_line_str
+                0x00000000       0x93
+ .debug_line_str
+                0x00000000       0x93 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_line_str
+                0x00000093        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x00000093        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0x93 (size before relaxing)
+
+.debug_info     0x00000000       0xb8
+ .debug_info    0x00000000       0x3e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_info    0x0000003e       0x3e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_info    0x0000007c       0x3c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_abbrev   0x00000000       0x76
+ .debug_abbrev  0x00000000       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_abbrev  0x00000028       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_abbrev  0x00000050       0x26 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_aranges  0x00000000       0x60
+ .debug_aranges
+                0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_aranges
+                0x00000020       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_aranges
+                0x00000040       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_str      0x00000000       0xf1
+ .debug_str     0x00000000       0xf1 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                                 0xbc (size before relaxing)
+ .debug_str     0x000000f1        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                                 0xba (size before relaxing)
+ .debug_str     0x000000f1        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0xbd (size before relaxing)

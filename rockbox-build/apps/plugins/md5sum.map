@@ -1,0 +1,171 @@
+Archive member included to satisfy reference by file (symbol)
+
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(md5.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/md5sum.o (InitMD5)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o (setjmp)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/md5sum.o
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(md5.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(md5.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(md5.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PLUGIN_RAM       0x01f80000         0x00080000
+PLUGIN_IRAM      0x4000c000         0x0000c000
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/md5sum.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a
+LOAD /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a
+
+.header         0x01f80000       0x18
+                0x01f80000                        _plugin_start_addr = .
+                0x01f80000                        plugin_start_addr = .
+ *(.header)
+ .header        0x01f80000       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+                0x01f80000                __header
+
+.text           0x01f80018     0x1948
+ *(.text*)
+ .text          0x01f80018      0xa18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/md5sum.o
+                0x01f8075c                plugin_start
+ .text          0x01f80a30      0x23c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+                0x01f80a58                plugin__start
+                0x01f80ba4                rb_atexit
+                0x01f80bc8                exit
+                0x01f80bf0                _exit
+                0x01f80c10                exit_on_usb
+ .text.DigestMD5
+                0x01f80c6c      0x9f8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(md5.o)
+ .text.InitMD5  0x01f81664       0x70 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(md5.o)
+                0x01f81664                InitMD5
+ .text.AddMD5   0x01f816d4      0x148 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(md5.o)
+                0x01f816d4                AddMD5
+ .text.EndMD5   0x01f8181c       0xa4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(md5.o)
+                0x01f8181c                EndMD5
+ .text.psz_md5_hash
+                0x01f818c0       0x84 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(md5.o)
+                0x01f818c0                psz_md5_hash
+ .text          0x01f81944       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)
+                0x01f81944                setjmp
+                0x01f81950                longjmp
+ *(.glue_7)
+ .glue_7        0x01f81960        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x01f81960        0x0 linker stubs
+
+.vfp11_veneer   0x01f81960        0x0
+ .vfp11_veneer  0x01f81960        0x0 linker stubs
+
+.v4_bx          0x01f81960        0x0
+ .v4_bx         0x01f81960        0x0 linker stubs
+
+.iplt           0x01f81960        0x0
+ .iplt          0x01f81960        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/md5sum.o
+
+.rodata         0x01f81960       0xe5
+ *(.rodata*)
+ .rodata.str1.4
+                0x01f81960       0xe5 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/md5sum.o
+                                 0xd5 (size before relaxing)
+ .rodata.psz_md5_hash.str1.4
+                0x01f81a45        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(md5.o)
+                                 0x11 (size before relaxing)
+
+.rel.dyn        0x01f81a48        0x0
+ .rel.iplt      0x01f81a48        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/md5sum.o
+
+.data           0x01f81a48        0x4
+ *(.data*)
+ .data          0x01f81a48        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+                0x01f81a48                rb
+
+.igot.plt       0x01f81a4c        0x0
+ .igot.plt      0x01f81a4c        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/md5sum.o
+
+.ncdata         0x29f81a4c        0x4 load address 0x01f81a4c
+                0x29f81a50                        . = ALIGN (0x10)
+ *fill*         0x29f81a4c        0x4 
+ *(.ncdata*)
+                0x29f81a50                        . = ALIGN (0x10)
+                0x01f81a50                        bssaddr = (. - 0x28000000)
+                0x01f81a50                        iramcopy = (. - 0x28000000)
+
+/DISCARD/
+ *(.eh_frame)
+
+.bss            0x01f81a50     0x406c
+                0x01f81a50                        plugin_bss_start = .
+                0x01f81a50                        _plugin_bss_start = .
+ *(.bss*)
+ .bss           0x01f81a50     0x400c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/md5sum.o
+ .bss           0x01f85a5c       0x60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+ *(COMMON)
+                0x01f85abc                        . = ALIGN (0x4)
+
+.ncbss          0x29f85abc        0x4 load address 0x01f85abc
+                0x29f85ac0                        . = ALIGN (0x10)
+ *fill*         0x29f85abc        0x4 
+ *(.ncbss*)
+                0x29f85ac0                        . = ALIGN (0x10)
+                0x01f85ac0                        pluginendaddr = (. - 0x28000000)
+
+.pluginend      0x01f85ac0        0x0
+                0x01f85ac0                        _plugin_end_addr = .
+                0x01f85ac0                        plugin_end_addr = .
+
+.iram           0x4000c000        0x0 load address 0x01f81a50
+                0x4000c000                        iramstart = .
+ *(.icode)
+ *(.irodata)
+ *(.idata)
+                0x4000c000                        iramend = .
+
+.ibss           0x4000c000        0x0
+                0x4000c000                        iedata = .
+ *(.ibss)
+                0x4000c000                        . = ALIGN (0x4)
+                0x4000c000                        iend = .
+                0x01f85ac0                        loadendaddr = MAX (plugin_end_addr, (LOADADDR (.iram) + SIZEOF (.iram)))
+
+.pluginloadend  0x01f85ac0        0x0
+                0x01f85ac0                        _plugin_load_end_addr = .
+                0x01f85ac0                        plugin_load_end_addr = .
+
+.comment        0x00000000       0x12
+ *(.comment)
+ .comment       0x00000000       0x12 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/md5sum.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(md5.o)
+                                 0x13 (size before relaxing)
+OUTPUT(/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/md5sum.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x28
+ .ARM.attributes
+                0x00000000       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/md5sum.o
+ .ARM.attributes
+                0x0000002a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+ .ARM.attributes
+                0x00000054       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(md5.o)
+ .ARM.attributes
+                0x0000007e       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)

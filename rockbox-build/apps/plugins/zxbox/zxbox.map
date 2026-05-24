@@ -1,0 +1,1709 @@
+Archive member included to satisfy reference by file (symbol)
+
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spmain.o (configfile_save)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox.o (grey_init)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxvid_grey.o (grey_gray_bitmap)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o) (grey_set_viewport)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o (setjmp)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o) (fp16_log)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spmain.o (__aeabi_uidivmod)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox_keyb.o (__aeabi_idiv)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o) (__clzsi2)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o) (__aeabi_ldivmod)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o) (__udivmoddi4)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o) (__clzdi2)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/compr.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/compr.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/helpers.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/interf.o
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/keynames.o
+ .data          0x00000000      0x57c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/keynames.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/keynames.o
+ .rodata.str1.4
+                0x00000000      0x5bb /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/keynames.o
+ .ARM.attributes
+                0x00000000       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/keynames.o
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/loadim.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/loadim.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxmisc.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxmisc.o
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/rom_imag.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/rom_imag.o
+ .rodata        0x00000000        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/rom_imag.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spect.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spect.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spscr.o
+ .rodata        0x00000000      0x100 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spsound.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/sptiming.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op1.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op1.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op2.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op2.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op3.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op3.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op4.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op4.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op5.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op5.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op6.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op6.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_step.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80optab.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox_keyb.o
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxvid_2bpp.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxvid_2bpp.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxvid_2bpp.o
+ .ARM.attributes
+                0x00000000       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxvid_2bpp.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxvid_grey.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxvid_grey.o
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .text.configfile_get_value
+                0x00000000      0x10c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .text.configfile_update_entry
+                0x00000000      0x160 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o)
+ .text.grey_update_rect
+                0x00000000       0x40 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o)
+ .text.grey_deferred_lcd_update
+                0x00000000       0x48 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.setpixel
+                0x00000000       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.clearpixel
+                0x00000000       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.flippixel
+                0x00000000       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.nopixel  0x00000000        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.output_row_grey_8
+                0x00000000       0x38 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.output_row_grey_32
+                0x00000000       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.get_size_grey
+                0x00000000       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_clear_display
+                0x00000000       0x58 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_drawpixel
+                0x00000000       0xa0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_drawline
+                0x00000000      0x1ac /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_hline
+                0x00000000      0x154 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_vline
+                0x00000000       0xdc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_filltriangle
+                0x00000000      0x21c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_drawrect
+                0x00000000       0x70 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_fillrect
+                0x00000000      0x15c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_clear_viewport
+                0x00000000       0x3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_mono_bitmap
+                0x00000000       0x34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_ub_clear_display
+                0x00000000       0x60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_ub_gray_bitmap
+                0x00000000       0x34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .rodata.format_grey
+                0x00000000        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .rodata._grey_pixelfuncs
+                0x00000000       0x20 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+ .text.grey_set_position
+                0x00000000       0x38 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+ .text.grey_set_drawmode
+                0x00000000       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+ .text.grey_get_drawmode
+                0x00000000       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+ .text.grey_set_foreground
+                0x00000000       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+ .text.grey_get_foreground
+                0x00000000       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+ .text.grey_set_background
+                0x00000000       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+ .text.grey_get_background
+                0x00000000       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+ .text.grey_set_drawinfo
+                0x00000000       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+ .text.grey_setfont
+                0x00000000       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+ .text.grey_getstringsize
+                0x00000000       0x34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+ .text.grey_viewport_set_pos
+                0x00000000       0x58 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+ .text.fp_sincos
+                0x00000000       0x8c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+ .text.fp_sqrt  0x00000000       0x90 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+ .text.isqrt    0x00000000       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+ .text.fp14_sin
+                0x00000000       0x74 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+ .text.fp14_cos
+                0x00000000       0xa0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+ .text.fp_exp10
+                0x00000000      0x298 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+ .text.fp_log10
+                0x00000000       0xfc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+ .text.fp_decibels
+                0x00000000       0x4c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+ .text.fp_factor
+                0x00000000       0x48 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+ .rodata.sin_table
+                0x00000000       0xb6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+ .rodata.atan_table
+                0x00000000       0x80 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .text          0x00000000       0x48 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .debug_line    0x00000000       0x57 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .debug_line_str
+                0x00000000       0x93 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .debug_info    0x00000000       0x31 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .debug_abbrev  0x00000000       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .debug_aranges
+                0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .debug_str     0x00000000       0xaa /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .ARM.attributes
+                0x00000000       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .text          0x00000000       0xd4 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_line    0x00000000       0x6c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_line_str
+                0x00000000       0x8f /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_info    0x00000000       0x25 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_abbrev  0x00000000       0x14 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_aranges
+                0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_str     0x00000000       0x9d /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_frame   0x00000000       0x44 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .ARM.attributes
+                0x00000000       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .text          0x00000000      0x140 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .ARM.extab     0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .ARM.exidx     0x00000000        0x8 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_info    0x00000000      0x39c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_abbrev  0x00000000      0x126 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_loclists
+                0x00000000      0x16d /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_aranges
+                0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_line    0x00000000      0x16e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_str     0x00000000      0x61f /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_frame   0x00000000       0x40 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x00000000       0x2a /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .text          0x00000000       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .debug_line    0x00000000       0x54 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .debug_line_str
+                0x00000000       0x93 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .debug_info    0x00000000       0x31 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .debug_abbrev  0x00000000       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .debug_aranges
+                0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .debug_str     0x00000000       0xaa /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .ARM.attributes
+                0x00000000       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PLUGIN_RAM       0x01f80000         0x00080000
+PLUGIN_IRAM      0x4000c000         0x0000c000
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/compr.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/helpers.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/interf.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/keynames.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/loadim.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxmisc.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/rom_imag.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/snapshot.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spconf.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spect.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spkey.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spmain.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spperif.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spscr.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spsound.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/sptape.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/sptiming.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/tapefile.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op1.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op2.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op3.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op4.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op5.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op6.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_step.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80optab.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox_keyb.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxvid_2bpp.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxvid_grey.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a
+LOAD /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a
+
+.header         0x01f80000       0x18
+                0x01f80000                        _plugin_start_addr = .
+                0x01f80000                        plugin_start_addr = .
+ *(.header)
+ .header        0x01f80000       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+                0x01f80000                __header
+
+.text           0x01f80018    0x1d078
+ *(.text*)
+ .text          0x01f80018      0x1dc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/compr.o
+                0x01f80018                compr
+ .text          0x01f801f4      0x12c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/helpers.o
+                0x01f801f4                my_getc
+                0x01f80234                my_ftell
+                0x01f80250                my_putc
+                0x01f80290                my_malloc
+ .text          0x01f80320       0x48 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/interf.o
+                0x01f80320                spif_get_filename
+                0x01f80328                spif_get_tape_fileinfo
+                0x01f80340                put_msg
+                0x01f80354                put_tmp_msg
+ .text          0x01f80368      0x778 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxmisc.o
+                0x01f80368                get_base_name
+                0x01f80510                check_ext
+                0x01f8083c                add_extension
+                0x01f808f8                file_exist
+                0x01f80940                try_extension
+                0x01f809d0                malloc_err
+                0x01f809e0                make_string
+                0x01f80a38                free_string
+                0x01f80a3c                mis_strcasecmp
+ .text          0x01f80ae0     0x22fc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/snapshot.o
+                0x01f82324                compr_read_byte
+                0x01f82354                compr_put_byte
+                0x01f82374                save_snapshot_file
+                0x01f827f4                save_quick_snapshot
+                0x01f829c4                save_snapshot
+                0x01f82a34                load_snapshot_file_type
+                0x01f82d20                snsh_z80_load_intern
+                0x01f82d4c                load_quick_snapshot
+                0x01f82db0                load_snapshot
+ .text          0x01f82ddc      0x3cc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spconf.o
+                0x01f82ddc                spcf_find_file_type
+                0x01f83068                spcf_read_command_line
+ .text          0x01f831a8      0x144 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spect.o
+                0x01f831a8                sp_halfframe
+ .text          0x01f832ec     0x14c8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spkey.o
+                0x01f838ac                spkey_new_custom
+                0x01f8391c                spkey_add_custom
+                0x01f83a94                init_basekeys
+                0x01f83d18                spkb_refresh
+                0x01f8420c                process_keys
+                0x01f84720                clear_keystates
+ .text          0x01f847b4      0xba4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spmain.o
+                0x01f847b4                spcf_read_conf_file
+                0x01f84978                check_params
+                0x01f8499c                start_spectemu
+ .text          0x01f85358      0x3a4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spperif.o
+                0x01f85358                sp_init_screen_mark
+                0x01f853d0                sp_init
+ .text          0x01f856fc      0xa68 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spscr.o
+                0x01f856fc                update_screen_line
+                0x01f858c0                spscr_init_mask_color
+                0x01f85b84                flash_change
+                0x01f85c60                spscr_init_line_pointers
+ .text          0x01f86164      0x40c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spsound.o
+                0x01f86178                init_spect_sound
+                0x01f861cc                autoclose_sound
+                0x01f861d0                play_sound
+                0x01f8656c                setbufsize
+ .text          0x01f86570      0xc64 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/sptape.o
+                0x01f867f4                play_tape
+                0x01f86ca0                rec_tape
+                0x01f86ca4                pause_play
+                0x01f86d08                start_play_file_type
+                0x01f86e40                start_play
+                0x01f86eb0                stop_play
+                0x01f86f18                start_rec
+                0x01f86f1c                qload
+ .text          0x01f871d4       0xe8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/sptiming.o
+                0x01f871d4                spti_init
+                0x01f871f8                spti_sleep
+                0x01f8720c                spti_reset
+                0x01f87230                spti_wait
+ .text          0x01f872bc     0x26f8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/tapefile.o
+                0x01f884d8                tf_get_block
+                0x01f888b0                next_byte
+                0x01f88938                next_imps
+                0x01f891bc                next_segment
+                0x01f896fc                goto_segment
+                0x01f8971c                segment_pos
+                0x01f8972c                close_tapefile
+                0x01f89780                open_tapefile
+                0x01f89960                get_level
+                0x01f89970                get_seglen
+                0x01f89980                get_segpos
+                0x01f89990                set_tapefile_options
+ .text          0x01f899b4      0x350 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80.o
+                0x01f899b4                z80_init
+                0x01f89bf0                z80_nmi
+                0x01f89c28                z80_interrupt
+                0x01f89cd8                z80_reset
+ .text          0x01f89d04     0x2350 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op1.o
+                0x01f89d04                z80op_nop
+                0x01f89d1c                z80op_ex_af_afb
+                0x01f89d44                z80op_djnz_e
+                0x01f89d88                z80op_jr_e
+                0x01f89db8                z80op_jr_nz_e
+                0x01f89df4                z80op_jr_z_e
+                0x01f89e30                z80op_jr_nc_e
+                0x01f89e6c                z80op_jr_c_e
+                0x01f89ea8                z80op_ld_bc_nn
+                0x01f89ee8                z80op_ld_de_nn
+                0x01f89f28                z80op_ld_hl_nn
+                0x01f89f68                z80op_ld_sp_nn
+                0x01f89fa8                z80op_add_hl_bc
+                0x01f8a018                z80op_add_hl_de
+                0x01f8a088                z80op_add_hl_hl
+                0x01f8a0f0                z80op_add_hl_sp
+                0x01f8a160                z80op_inc_bc
+                0x01f8a184                z80op_inc_de
+                0x01f8a1a8                z80op_inc_hl
+                0x01f8a1cc                z80op_inc_sp
+                0x01f8a1f0                z80op_dec_bc
+                0x01f8a214                z80op_dec_de
+                0x01f8a238                z80op_dec_hl
+                0x01f8a25c                z80op_dec_sp
+                0x01f8a280                z80op_ld_ibc_a
+                0x01f8a328                z80op_ld_ide_a
+                0x01f8a3d0                z80op_ld_inn_hl
+                0x01f8a518                z80op_ld_inn_a
+                0x01f8a5e4                z80op_ld_a_ibc
+                0x01f8a608                z80op_ld_a_ide
+                0x01f8a62c                z80op_ld_hl_inn
+                0x01f8a680                z80op_ld_a_inn
+                0x01f8a6c4                z80op_inc_b
+                0x01f8a708                z80op_inc_c
+                0x01f8a74c                z80op_inc_d
+                0x01f8a790                z80op_inc_e
+                0x01f8a7d4                z80op_inc_h
+                0x01f8a818                z80op_inc_l
+                0x01f8a85c                z80op_inc_a
+                0x01f8a8a0                z80op_inc_ihl
+                0x01f8a964                z80op_dec_b
+                0x01f8a9a8                z80op_dec_c
+                0x01f8a9ec                z80op_dec_d
+                0x01f8aa30                z80op_dec_e
+                0x01f8aa74                z80op_dec_h
+                0x01f8aab8                z80op_dec_l
+                0x01f8aafc                z80op_dec_a
+                0x01f8ab40                z80op_dec_ihl
+                0x01f8ac04                z80op_ld_b_n
+                0x01f8ac34                z80op_ld_c_n
+                0x01f8ac64                z80op_ld_d_n
+                0x01f8ac94                z80op_ld_e_n
+                0x01f8acc4                z80op_ld_h_n
+                0x01f8acf4                z80op_ld_l_n
+                0x01f8ad24                z80op_ld_a_n
+                0x01f8ad54                z80op_ld_ihl_n
+                0x01f8ae00                z80op_rlca
+                0x01f8ae38                z80op_rrca
+                0x01f8ae74                z80op_rla
+                0x01f8aeac                z80op_rra
+                0x01f8aeec                z80op_daa
+                0x01f8affc                z80op_cpl
+                0x01f8b02c                z80op_scf
+                0x01f8b054                z80op_ccf
+                0x01f8b07c                z80op_ld_ix_nn
+                0x01f8b0bc                z80op_add_ix_bc
+                0x01f8b12c                z80op_add_ix_de
+                0x01f8b19c                z80op_add_ix_ix
+                0x01f8b204                z80op_add_ix_sp
+                0x01f8b274                z80op_inc_ix
+                0x01f8b298                z80op_dec_ix
+                0x01f8b2bc                z80op_ld_inn_ix
+                0x01f8b404                z80op_ld_ix_inn
+                0x01f8b458                z80op_inc_ixh
+                0x01f8b49c                z80op_inc_ixl
+                0x01f8b4e0                z80op_inc_iixd
+                0x01f8b5c4                z80op_dec_ixh
+                0x01f8b608                z80op_dec_ixl
+                0x01f8b64c                z80op_dec_iixd
+                0x01f8b730                z80op_ld_ixh_n
+                0x01f8b760                z80op_ld_ixl_n
+                0x01f8b790                z80op_ld_iixd_n
+                0x01f8b868                z80op_ld_iy_nn
+                0x01f8b8a8                z80op_add_iy_bc
+                0x01f8b918                z80op_add_iy_de
+                0x01f8b988                z80op_add_iy_iy
+                0x01f8b9f0                z80op_add_iy_sp
+                0x01f8ba60                z80op_inc_iy
+                0x01f8ba84                z80op_dec_iy
+                0x01f8baa8                z80op_ld_inn_iy
+                0x01f8bbf0                z80op_ld_iy_inn
+                0x01f8bc44                z80op_inc_iyh
+                0x01f8bc88                z80op_inc_iyl
+                0x01f8bccc                z80op_inc_iiyd
+                0x01f8bdb0                z80op_dec_iyh
+                0x01f8bdf4                z80op_dec_iyl
+                0x01f8be38                z80op_dec_iiyd
+                0x01f8bf1c                z80op_ld_iyh_n
+                0x01f8bf4c                z80op_ld_iyl_n
+                0x01f8bf7c                z80op_ld_iiyd_n
+ .text          0x01f8c054     0x1ec8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op2.o
+                0x01f8c054                z80op_halt
+                0x01f8c090                z80op_ld_b_c
+                0x01f8c0b0                z80op_ld_b_d
+                0x01f8c0d0                z80op_ld_b_e
+                0x01f8c0f0                z80op_ld_b_h
+                0x01f8c110                z80op_ld_b_l
+                0x01f8c130                z80op_ld_b_a
+                0x01f8c150                z80op_ld_c_b
+                0x01f8c170                z80op_ld_c_d
+                0x01f8c190                z80op_ld_c_e
+                0x01f8c1b0                z80op_ld_c_h
+                0x01f8c1d0                z80op_ld_c_l
+                0x01f8c1f0                z80op_ld_c_a
+                0x01f8c210                z80op_ld_d_b
+                0x01f8c230                z80op_ld_d_c
+                0x01f8c250                z80op_ld_d_e
+                0x01f8c270                z80op_ld_d_h
+                0x01f8c290                z80op_ld_d_l
+                0x01f8c2b0                z80op_ld_d_a
+                0x01f8c2d0                z80op_ld_e_b
+                0x01f8c2f0                z80op_ld_e_c
+                0x01f8c310                z80op_ld_e_d
+                0x01f8c330                z80op_ld_e_h
+                0x01f8c350                z80op_ld_e_l
+                0x01f8c370                z80op_ld_e_a
+                0x01f8c390                z80op_ld_h_b
+                0x01f8c3b0                z80op_ld_h_c
+                0x01f8c3d0                z80op_ld_h_d
+                0x01f8c3f0                z80op_ld_h_e
+                0x01f8c410                z80op_ld_h_l
+                0x01f8c430                z80op_ld_h_a
+                0x01f8c450                z80op_ld_l_b
+                0x01f8c470                z80op_ld_l_c
+                0x01f8c490                z80op_ld_l_d
+                0x01f8c4b0                z80op_ld_l_e
+                0x01f8c4d0                z80op_ld_l_h
+                0x01f8c4f0                z80op_ld_l_a
+                0x01f8c510                z80op_ld_a_b
+                0x01f8c530                z80op_ld_a_c
+                0x01f8c550                z80op_ld_a_d
+                0x01f8c570                z80op_ld_a_e
+                0x01f8c590                z80op_ld_a_h
+                0x01f8c5b0                z80op_ld_a_l
+                0x01f8c5d0                z80op_ld_b_ihl
+                0x01f8c5f4                z80op_ld_c_ihl
+                0x01f8c618                z80op_ld_d_ihl
+                0x01f8c63c                z80op_ld_e_ihl
+                0x01f8c660                z80op_ld_h_ihl
+                0x01f8c684                z80op_ld_l_ihl
+                0x01f8c6a8                z80op_ld_a_ihl
+                0x01f8c6cc                z80op_ld_ihl_b
+                0x01f8c774                z80op_ld_ihl_c
+                0x01f8c81c                z80op_ld_ihl_d
+                0x01f8c8c4                z80op_ld_ihl_e
+                0x01f8c96c                z80op_ld_ihl_h
+                0x01f8ca14                z80op_ld_ihl_l
+                0x01f8cabc                z80op_ld_ihl_a
+                0x01f8cb64                z80op_ld_b_ixh
+                0x01f8cb84                z80op_ld_b_ixl
+                0x01f8cba4                z80op_ld_c_ixh
+                0x01f8cbc4                z80op_ld_c_ixl
+                0x01f8cbe4                z80op_ld_d_ixh
+                0x01f8cc04                z80op_ld_d_ixl
+                0x01f8cc24                z80op_ld_e_ixh
+                0x01f8cc44                z80op_ld_e_ixl
+                0x01f8cc64                z80op_ld_ixh_b
+                0x01f8cc84                z80op_ld_ixh_c
+                0x01f8cca4                z80op_ld_ixh_d
+                0x01f8ccc4                z80op_ld_ixh_e
+                0x01f8cce4                z80op_ld_ixh_ixl
+                0x01f8cd04                z80op_ld_ixh_a
+                0x01f8cd24                z80op_ld_ixl_b
+                0x01f8cd44                z80op_ld_ixl_c
+                0x01f8cd64                z80op_ld_ixl_d
+                0x01f8cd84                z80op_ld_ixl_e
+                0x01f8cda4                z80op_ld_ixl_ixh
+                0x01f8cdc4                z80op_ld_ixl_a
+                0x01f8cde4                z80op_ld_a_ixh
+                0x01f8ce04                z80op_ld_a_ixl
+                0x01f8ce24                z80op_ld_iixd_b
+                0x01f8cee4                z80op_ld_iixd_c
+                0x01f8cfa4                z80op_ld_iixd_d
+                0x01f8d064                z80op_ld_iixd_e
+                0x01f8d124                z80op_ld_iixd_h
+                0x01f8d1e4                z80op_ld_iixd_l
+                0x01f8d2a4                z80op_ld_iixd_a
+                0x01f8d364                z80op_ld_b_iixd
+                0x01f8d3a8                z80op_ld_c_iixd
+                0x01f8d3ec                z80op_ld_d_iixd
+                0x01f8d430                z80op_ld_e_iixd
+                0x01f8d474                z80op_ld_h_iixd
+                0x01f8d4b8                z80op_ld_l_iixd
+                0x01f8d4fc                z80op_ld_a_iixd
+                0x01f8d540                z80op_ld_b_iyh
+                0x01f8d560                z80op_ld_b_iyl
+                0x01f8d580                z80op_ld_c_iyh
+                0x01f8d5a0                z80op_ld_c_iyl
+                0x01f8d5c0                z80op_ld_d_iyh
+                0x01f8d5e0                z80op_ld_d_iyl
+                0x01f8d600                z80op_ld_e_iyh
+                0x01f8d620                z80op_ld_e_iyl
+                0x01f8d640                z80op_ld_iyh_b
+                0x01f8d660                z80op_ld_iyh_c
+                0x01f8d680                z80op_ld_iyh_d
+                0x01f8d6a0                z80op_ld_iyh_e
+                0x01f8d6c0                z80op_ld_iyh_iyl
+                0x01f8d6e0                z80op_ld_iyh_a
+                0x01f8d700                z80op_ld_iyl_b
+                0x01f8d720                z80op_ld_iyl_c
+                0x01f8d740                z80op_ld_iyl_d
+                0x01f8d760                z80op_ld_iyl_e
+                0x01f8d780                z80op_ld_iyl_iyh
+                0x01f8d7a0                z80op_ld_iyl_a
+                0x01f8d7c0                z80op_ld_a_iyh
+                0x01f8d7e0                z80op_ld_a_iyl
+                0x01f8d800                z80op_ld_iiyd_b
+                0x01f8d8c0                z80op_ld_iiyd_c
+                0x01f8d980                z80op_ld_iiyd_d
+                0x01f8da40                z80op_ld_iiyd_e
+                0x01f8db00                z80op_ld_iiyd_h
+                0x01f8dbc0                z80op_ld_iiyd_l
+                0x01f8dc80                z80op_ld_iiyd_a
+                0x01f8dd40                z80op_ld_b_iiyd
+                0x01f8dd84                z80op_ld_c_iiyd
+                0x01f8ddc8                z80op_ld_d_iiyd
+                0x01f8de0c                z80op_ld_e_iiyd
+                0x01f8de50                z80op_ld_h_iiyd
+                0x01f8de94                z80op_ld_l_iiyd
+                0x01f8ded8                z80op_ld_a_iiyd
+ .text          0x01f8df1c     0x25c4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op3.o
+                0x01f8df1c                z80op_add_a_b
+                0x01f8df78                z80op_add_a_c
+                0x01f8dfd4                z80op_add_a_d
+                0x01f8e030                z80op_add_a_e
+                0x01f8e08c                z80op_add_a_h
+                0x01f8e0e8                z80op_add_a_l
+                0x01f8e144                z80op_add_a_a
+                0x01f8e1a4                z80op_adc_a_b
+                0x01f8e20c                z80op_adc_a_c
+                0x01f8e274                z80op_adc_a_d
+                0x01f8e2dc                z80op_adc_a_e
+                0x01f8e344                z80op_adc_a_h
+                0x01f8e3ac                z80op_adc_a_l
+                0x01f8e414                z80op_adc_a_a
+                0x01f8e47c                z80op_sub_b
+                0x01f8e4d8                z80op_sub_c
+                0x01f8e534                z80op_sub_d
+                0x01f8e590                z80op_sub_e
+                0x01f8e5ec                z80op_sub_h
+                0x01f8e648                z80op_sub_l
+                0x01f8e6a4                z80op_sub_a
+                0x01f8e6f0                z80op_sbc_a_b
+                0x01f8e758                z80op_sbc_a_c
+                0x01f8e7c0                z80op_sbc_a_d
+                0x01f8e828                z80op_sbc_a_e
+                0x01f8e890                z80op_sbc_a_h
+                0x01f8e8f8                z80op_sbc_a_l
+                0x01f8e960                z80op_sbc_a_a
+                0x01f8e9c4                z80op_and_b
+                0x01f8ea00                z80op_and_c
+                0x01f8ea3c                z80op_and_d
+                0x01f8ea78                z80op_and_e
+                0x01f8eab4                z80op_and_h
+                0x01f8eaf0                z80op_and_l
+                0x01f8eb2c                z80op_and_a
+                0x01f8eb5c                z80op_xor_b
+                0x01f8eb94                z80op_xor_c
+                0x01f8ebcc                z80op_xor_d
+                0x01f8ec04                z80op_xor_e
+                0x01f8ec3c                z80op_xor_h
+                0x01f8ec74                z80op_xor_l
+                0x01f8ecac                z80op_xor_a
+                0x01f8ecdc                z80op_or_b
+                0x01f8ed14                z80op_or_c
+                0x01f8ed4c                z80op_or_d
+                0x01f8ed84                z80op_or_e
+                0x01f8edbc                z80op_or_h
+                0x01f8edf4                z80op_or_l
+                0x01f8ee2c                z80op_or_a
+                0x01f8ee58                z80op_cp_b
+                0x01f8eeb0                z80op_cp_c
+                0x01f8ef08                z80op_cp_d
+                0x01f8ef60                z80op_cp_e
+                0x01f8efb8                z80op_cp_h
+                0x01f8f010                z80op_cp_l
+                0x01f8f068                z80op_cp_a
+                0x01f8f0ac                z80op_add_a_ihl
+                0x01f8f10c                z80op_adc_a_ihl
+                0x01f8f178                z80op_sub_ihl
+                0x01f8f1d8                z80op_sbc_a_ihl
+                0x01f8f244                z80op_and_ihl
+                0x01f8f284                z80op_xor_ihl
+                0x01f8f2c0                z80op_or_ihl
+                0x01f8f2fc                z80op_cp_ihl
+                0x01f8f358                z80op_add_a_ixh
+                0x01f8f3b4                z80op_add_a_ixl
+                0x01f8f410                z80op_adc_a_ixh
+                0x01f8f478                z80op_adc_a_ixl
+                0x01f8f4e0                z80op_sub_ixh
+                0x01f8f53c                z80op_sub_ixl
+                0x01f8f598                z80op_sbc_a_ixh
+                0x01f8f600                z80op_sbc_a_ixl
+                0x01f8f668                z80op_and_ixh
+                0x01f8f6a4                z80op_and_ixl
+                0x01f8f6e0                z80op_xor_ixh
+                0x01f8f718                z80op_xor_ixl
+                0x01f8f750                z80op_or_ixh
+                0x01f8f788                z80op_or_ixl
+                0x01f8f7c0                z80op_cp_ixh
+                0x01f8f818                z80op_cp_ixl
+                0x01f8f870                z80op_add_a_iixd
+                0x01f8f8f0                z80op_adc_a_iixd
+                0x01f8f97c                z80op_sub_iixd
+                0x01f8f9fc                z80op_sbc_a_iixd
+                0x01f8fa88                z80op_and_iixd
+                0x01f8fae8                z80op_xor_iixd
+                0x01f8fb44                z80op_or_iixd
+                0x01f8fba0                z80op_cp_iixd
+                0x01f8fc1c                z80op_add_a_iyh
+                0x01f8fc78                z80op_add_a_iyl
+                0x01f8fcd4                z80op_adc_a_iyh
+                0x01f8fd3c                z80op_adc_a_iyl
+                0x01f8fda4                z80op_sub_iyh
+                0x01f8fe00                z80op_sub_iyl
+                0x01f8fe5c                z80op_sbc_a_iyh
+                0x01f8fec4                z80op_sbc_a_iyl
+                0x01f8ff2c                z80op_and_iyh
+                0x01f8ff68                z80op_and_iyl
+                0x01f8ffa4                z80op_xor_iyh
+                0x01f8ffdc                z80op_xor_iyl
+                0x01f90014                z80op_or_iyh
+                0x01f9004c                z80op_or_iyl
+                0x01f90084                z80op_cp_iyh
+                0x01f900dc                z80op_cp_iyl
+                0x01f90134                z80op_add_a_iiyd
+                0x01f901b4                z80op_adc_a_iiyd
+                0x01f90240                z80op_sub_iiyd
+                0x01f902c0                z80op_sbc_a_iiyd
+                0x01f9034c                z80op_and_iiyd
+                0x01f903ac                z80op_xor_iiyd
+                0x01f90408                z80op_or_iiyd
+                0x01f90464                z80op_cp_iiyd
+ .text          0x01f904e0     0x2d34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op4.o
+                0x01f904e0                z80op_ret_nz
+                0x01f90540                z80op_ret_z
+                0x01f905a0                z80op_ret_nc
+                0x01f90600                z80op_ret_c
+                0x01f90660                z80op_ret_po
+                0x01f906c0                z80op_ret_pe
+                0x01f90720                z80op_ret_p
+                0x01f90780                z80op_ret_m
+                0x01f907e0                z80op_pop_bc
+                0x01f90820                z80op_pop_de
+                0x01f90860                z80op_pop_hl
+                0x01f908a0                z80op_pop_af
+                0x01f908e0                z80op_ret
+                0x01f90920                z80op_exx
+                0x01f90968                z80op_jp_hl
+                0x01f90988                z80op_ld_sp_hl
+                0x01f909a8                z80op_jp_nz_nn
+                0x01f909ec                z80op_jp_z_nn
+                0x01f90a30                z80op_jp_nc_nn
+                0x01f90a74                z80op_jp_c_nn
+                0x01f90ab8                z80op_jp_po_nn
+                0x01f90afc                z80op_jp_pe_nn
+                0x01f90b40                z80op_jp_p_nn
+                0x01f90b84                z80op_jp_m_nn
+                0x01f90bc8                z80op_jp_nn
+                0x01f90c00                z80op_out_in_a
+                0x01f90c8c                z80op_in_a_in
+                0x01f90d40                z80op_ex_isp_hl
+                0x01f90e90                z80op_ex_de_hl
+                0x01f90eb8                z80op_di
+                0x01f90f24                z80op_ei
+                0x01f90f48                z80op_call_nz_nn
+                0x01f910a0                z80op_call_z_nn
+                0x01f911f8                z80op_call_nc_nn
+                0x01f91350                z80op_call_c_nn
+                0x01f914a8                z80op_call_po_nn
+                0x01f91600                z80op_call_pe_nn
+                0x01f91758                z80op_call_p_nn
+                0x01f918b0                z80op_call_m_nn
+                0x01f91a08                z80op_push_bc
+                0x01f91b28                z80op_push_de
+                0x01f91c48                z80op_push_hl
+                0x01f91d68                z80op_push_af
+                0x01f91e88                z80op_call_nn
+                0x01f91fc0                z80op_add_a_n
+                0x01f92034                z80op_adc_a_n
+                0x01f920b4                z80op_sub_n
+                0x01f92128                z80op_sbc_a_n
+                0x01f921a8                z80op_and_n
+                0x01f921f4                z80op_xor_n
+                0x01f9223c                z80op_or_n
+                0x01f92284                z80op_cp_n
+                0x01f922f4                z80op_rst_00
+                0x01f9241c                z80op_rst_08
+                0x01f92544                z80op_rst_10
+                0x01f9266c                z80op_rst_18
+                0x01f92794                z80op_rst_20
+                0x01f928bc                z80op_rst_28
+                0x01f929e4                z80op_rst_30
+                0x01f92b0c                z80op_rst_38
+                0x01f92c34                z80op_pop_ix
+                0x01f92c74                z80op_push_ix
+                0x01f92d94                z80op_jp_ix
+                0x01f92db4                z80op_ld_sp_ix
+                0x01f92dd4                z80op_ex_isp_ix
+                0x01f92f24                z80op_pop_iy
+                0x01f92f64                z80op_push_iy
+                0x01f93084                z80op_jp_iy
+                0x01f930a4                z80op_ld_sp_iy
+                0x01f930c4                z80op_ex_isp_iy
+ .text          0x01f93214     0x28c4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op5.o
+                0x01f93214                z80op_ill_ed
+                0x01f9322c                z80op_in_b_ic
+                0x01f932fc                z80op_in_c_ic
+                0x01f933cc                z80op_in_d_ic
+                0x01f9349c                z80op_in_e_ic
+                0x01f9356c                z80op_in_h_ic
+                0x01f9363c                z80op_in_l_ic
+                0x01f9370c                z80op_in_f_ic
+                0x01f937c8                z80op_in_a_ic
+                0x01f93898                z80op_out_ic_b
+                0x01f93924                z80op_out_ic_c
+                0x01f9398c                z80op_out_ic_d
+                0x01f93a18                z80op_out_ic_e
+                0x01f93aa4                z80op_out_ic_h
+                0x01f93b30                z80op_out_ic_l
+                0x01f93bbc                z80op_out_ic_0
+                0x01f93c18                z80op_out_ic_a
+                0x01f93ca4                z80op_sbc_hl_bc
+                0x01f93d20                z80op_sbc_hl_de
+                0x01f93d9c                z80op_sbc_hl_hl
+                0x01f93e10                z80op_sbc_hl_sp
+                0x01f93e8c                z80op_adc_hl_bc
+                0x01f93f08                z80op_adc_hl_de
+                0x01f93f84                z80op_adc_hl_hl
+                0x01f94000                z80op_adc_hl_sp
+                0x01f9407c                z80op_ld_inn_bc
+                0x01f941c4                z80op_ld_inn_de
+                0x01f9430c                z80op_ld_inn_hl_ed
+                0x01f94454                z80op_ld_inn_sp
+                0x01f9459c                z80op_ld_bc_inn
+                0x01f945f0                z80op_ld_de_inn
+                0x01f94644                z80op_ld_hl_inn_ed
+                0x01f94698                z80op_ld_sp_inn
+                0x01f946ec                z80op_neg
+                0x01f94738                z80op_retn
+                0x01f94780                z80op_reti
+                0x01f947c0                z80op_im_0
+                0x01f947e0                z80op_im_1
+                0x01f94800                z80op_im_2
+                0x01f94820                z80op_ld_i_a
+                0x01f94840                z80op_ld_r_a
+                0x01f94868                z80op_ld_a_i
+                0x01f948b0                z80op_ld_a_r
+                0x01f94904                z80op_rrd
+                0x01f949e4                z80op_rld
+                0x01f94ac0                z80op_ldi
+                0x01f94b98                z80op_ldd
+                0x01f94c70                z80op_ldir
+                0x01f94d58                z80op_lddr
+                0x01f94e40                z80op_cpi
+                0x01f94ee0                z80op_cpd
+                0x01f94f80                z80op_cpir
+                0x01f95054                z80op_cpdr
+                0x01f95128                z80op_ini
+                0x01f952a4                z80op_ind
+                0x01f95420                z80op_inir
+                0x01f955b8                z80op_indr
+                0x01f95750                z80op_outi
+                0x01f95828                z80op_outd
+                0x01f95900                z80op_otir
+                0x01f959ec                z80op_otdr
+ .text          0x01f95ad8     0x3ec0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op6.o
+                0x01f95ad8                z80op_rlc_b
+                0x01f95b18                z80op_rlc_c
+                0x01f95b58                z80op_rlc_d
+                0x01f95b98                z80op_rlc_e
+                0x01f95bd8                z80op_rlc_h
+                0x01f95c18                z80op_rlc_l
+                0x01f95c58                z80op_rlc_a
+                0x01f95c98                z80op_rrc_b
+                0x01f95cd8                z80op_rrc_c
+                0x01f95d18                z80op_rrc_d
+                0x01f95d58                z80op_rrc_e
+                0x01f95d98                z80op_rrc_h
+                0x01f95dd8                z80op_rrc_l
+                0x01f95e18                z80op_rrc_a
+                0x01f95e58                z80op_rl_b
+                0x01f95e9c                z80op_rl_c
+                0x01f95ee0                z80op_rl_d
+                0x01f95f24                z80op_rl_e
+                0x01f95f68                z80op_rl_h
+                0x01f95fac                z80op_rl_l
+                0x01f95ff0                z80op_rl_a
+                0x01f96034                z80op_rr_b
+                0x01f9607c                z80op_rr_c
+                0x01f960c4                z80op_rr_d
+                0x01f9610c                z80op_rr_e
+                0x01f96154                z80op_rr_h
+                0x01f9619c                z80op_rr_l
+                0x01f961e4                z80op_rr_a
+                0x01f9622c                z80op_sla_b
+                0x01f96268                z80op_sla_c
+                0x01f962a4                z80op_sla_d
+                0x01f962e0                z80op_sla_e
+                0x01f9631c                z80op_sla_h
+                0x01f96358                z80op_sla_l
+                0x01f96394                z80op_sla_a
+                0x01f963d0                z80op_sra_b
+                0x01f96414                z80op_sra_c
+                0x01f96458                z80op_sra_d
+                0x01f9649c                z80op_sra_e
+                0x01f964e0                z80op_sra_h
+                0x01f96524                z80op_sra_l
+                0x01f96568                z80op_sra_a
+                0x01f965ac                z80op_sll_b
+                0x01f965ec                z80op_sll_c
+                0x01f9662c                z80op_sll_d
+                0x01f9666c                z80op_sll_e
+                0x01f966ac                z80op_sll_h
+                0x01f966ec                z80op_sll_l
+                0x01f9672c                z80op_sll_a
+                0x01f9676c                z80op_srl_b
+                0x01f967a8                z80op_srl_c
+                0x01f967e4                z80op_srl_d
+                0x01f96820                z80op_srl_e
+                0x01f9685c                z80op_srl_h
+                0x01f96898                z80op_srl_l
+                0x01f968d4                z80op_srl_a
+                0x01f96910                z80op_rlc_ihl
+                0x01f969d8                z80op_rrc_ihl
+                0x01f96aa0                z80op_rl_ihl
+                0x01f96b70                z80op_rr_ihl
+                0x01f96c40                z80op_sla_ihl
+                0x01f96d04                z80op_sra_ihl
+                0x01f96dd0                z80op_sll_ihl
+                0x01f96e98                z80op_srl_ihl
+                0x01f96f5c                z80op_bit_0_b
+                0x01f96f9c                z80op_bit_0_c
+                0x01f96fdc                z80op_bit_0_d
+                0x01f9701c                z80op_bit_0_e
+                0x01f9705c                z80op_bit_0_h
+                0x01f9709c                z80op_bit_0_l
+                0x01f970dc                z80op_bit_0_a
+                0x01f9711c                z80op_bit_1_b
+                0x01f9715c                z80op_bit_1_c
+                0x01f9719c                z80op_bit_1_d
+                0x01f971dc                z80op_bit_1_e
+                0x01f9721c                z80op_bit_1_h
+                0x01f9725c                z80op_bit_1_l
+                0x01f9729c                z80op_bit_1_a
+                0x01f972dc                z80op_bit_2_b
+                0x01f9731c                z80op_bit_2_c
+                0x01f9735c                z80op_bit_2_d
+                0x01f9739c                z80op_bit_2_e
+                0x01f973dc                z80op_bit_2_h
+                0x01f9741c                z80op_bit_2_l
+                0x01f9745c                z80op_bit_2_a
+                0x01f9749c                z80op_bit_3_b
+                0x01f974dc                z80op_bit_3_c
+                0x01f9751c                z80op_bit_3_d
+                0x01f9755c                z80op_bit_3_e
+                0x01f9759c                z80op_bit_3_h
+                0x01f975dc                z80op_bit_3_l
+                0x01f9761c                z80op_bit_3_a
+                0x01f9765c                z80op_bit_4_b
+                0x01f9769c                z80op_bit_4_c
+                0x01f976dc                z80op_bit_4_d
+                0x01f9771c                z80op_bit_4_e
+                0x01f9775c                z80op_bit_4_h
+                0x01f9779c                z80op_bit_4_l
+                0x01f977dc                z80op_bit_4_a
+                0x01f9781c                z80op_bit_5_b
+                0x01f9785c                z80op_bit_5_c
+                0x01f9789c                z80op_bit_5_d
+                0x01f978dc                z80op_bit_5_e
+                0x01f9791c                z80op_bit_5_h
+                0x01f9795c                z80op_bit_5_l
+                0x01f9799c                z80op_bit_5_a
+                0x01f979dc                z80op_bit_6_b
+                0x01f97a18                z80op_bit_6_c
+                0x01f97a54                z80op_bit_6_d
+                0x01f97a90                z80op_bit_6_e
+                0x01f97acc                z80op_bit_6_h
+                0x01f97b08                z80op_bit_6_l
+                0x01f97b44                z80op_bit_6_a
+                0x01f97b80                z80op_bit_7_b
+                0x01f97bc0                z80op_bit_7_c
+                0x01f97c00                z80op_bit_7_d
+                0x01f97c40                z80op_bit_7_e
+                0x01f97c80                z80op_bit_7_h
+                0x01f97cc0                z80op_bit_7_l
+                0x01f97d00                z80op_bit_7_a
+                0x01f97d40                z80op_bit_0_ihl
+                0x01f97d88                z80op_bit_1_ihl
+                0x01f97dd0                z80op_bit_2_ihl
+                0x01f97e18                z80op_bit_3_ihl
+                0x01f97e60                z80op_bit_4_ihl
+                0x01f97ea8                z80op_bit_5_ihl
+                0x01f97ef0                z80op_bit_6_ihl
+                0x01f97f34                z80op_bit_7_ihl
+                0x01f97f7c                z80op_res_0_b
+                0x01f97fa0                z80op_res_0_c
+                0x01f97fc4                z80op_res_0_d
+                0x01f97fe8                z80op_res_0_e
+                0x01f9800c                z80op_res_0_h
+                0x01f98030                z80op_res_0_l
+                0x01f98054                z80op_res_0_a
+                0x01f98078                z80op_res_1_b
+                0x01f9809c                z80op_res_1_c
+                0x01f980c0                z80op_res_1_d
+                0x01f980e4                z80op_res_1_e
+                0x01f98108                z80op_res_1_h
+                0x01f9812c                z80op_res_1_l
+                0x01f98150                z80op_res_1_a
+                0x01f98174                z80op_res_2_b
+                0x01f98198                z80op_res_2_c
+                0x01f981bc                z80op_res_2_d
+                0x01f981e0                z80op_res_2_e
+                0x01f98204                z80op_res_2_h
+                0x01f98228                z80op_res_2_l
+                0x01f9824c                z80op_res_2_a
+                0x01f98270                z80op_res_3_b
+                0x01f98294                z80op_res_3_c
+                0x01f982b8                z80op_res_3_d
+                0x01f982dc                z80op_res_3_e
+                0x01f98300                z80op_res_3_h
+                0x01f98324                z80op_res_3_l
+                0x01f98348                z80op_res_3_a
+                0x01f9836c                z80op_res_4_b
+                0x01f98390                z80op_res_4_c
+                0x01f983b4                z80op_res_4_d
+                0x01f983d8                z80op_res_4_e
+                0x01f983fc                z80op_res_4_h
+                0x01f98420                z80op_res_4_l
+                0x01f98444                z80op_res_4_a
+                0x01f98468                z80op_res_5_b
+                0x01f9848c                z80op_res_5_c
+                0x01f984b0                z80op_res_5_d
+                0x01f984d4                z80op_res_5_e
+                0x01f984f8                z80op_res_5_h
+                0x01f9851c                z80op_res_5_l
+                0x01f98540                z80op_res_5_a
+                0x01f98564                z80op_res_6_b
+                0x01f98588                z80op_res_6_c
+                0x01f985ac                z80op_res_6_d
+                0x01f985d0                z80op_res_6_e
+                0x01f985f4                z80op_res_6_h
+                0x01f98618                z80op_res_6_l
+                0x01f9863c                z80op_res_6_a
+                0x01f98660                z80op_res_7_b
+                0x01f98684                z80op_res_7_c
+                0x01f986a8                z80op_res_7_d
+                0x01f986cc                z80op_res_7_e
+                0x01f986f0                z80op_res_7_h
+                0x01f98714                z80op_res_7_l
+                0x01f98738                z80op_res_7_a
+                0x01f9875c                z80op_res_0_ihl
+                0x01f98800                z80op_res_1_ihl
+                0x01f988a4                z80op_res_2_ihl
+                0x01f98948                z80op_res_3_ihl
+                0x01f989ec                z80op_res_4_ihl
+                0x01f98a90                z80op_res_5_ihl
+                0x01f98b34                z80op_res_6_ihl
+                0x01f98bd8                z80op_res_7_ihl
+                0x01f98c7c                z80op_set_0_b
+                0x01f98ca0                z80op_set_0_c
+                0x01f98cc4                z80op_set_0_d
+                0x01f98ce8                z80op_set_0_e
+                0x01f98d0c                z80op_set_0_h
+                0x01f98d30                z80op_set_0_l
+                0x01f98d54                z80op_set_0_a
+                0x01f98d78                z80op_set_1_b
+                0x01f98d9c                z80op_set_1_c
+                0x01f98dc0                z80op_set_1_d
+                0x01f98de4                z80op_set_1_e
+                0x01f98e08                z80op_set_1_h
+                0x01f98e2c                z80op_set_1_l
+                0x01f98e50                z80op_set_1_a
+                0x01f98e74                z80op_set_2_b
+                0x01f98e98                z80op_set_2_c
+                0x01f98ebc                z80op_set_2_d
+                0x01f98ee0                z80op_set_2_e
+                0x01f98f04                z80op_set_2_h
+                0x01f98f28                z80op_set_2_l
+                0x01f98f4c                z80op_set_2_a
+                0x01f98f70                z80op_set_3_b
+                0x01f98f94                z80op_set_3_c
+                0x01f98fb8                z80op_set_3_d
+                0x01f98fdc                z80op_set_3_e
+                0x01f99000                z80op_set_3_h
+                0x01f99024                z80op_set_3_l
+                0x01f99048                z80op_set_3_a
+                0x01f9906c                z80op_set_4_b
+                0x01f99090                z80op_set_4_c
+                0x01f990b4                z80op_set_4_d
+                0x01f990d8                z80op_set_4_e
+                0x01f990fc                z80op_set_4_h
+                0x01f99120                z80op_set_4_l
+                0x01f99144                z80op_set_4_a
+                0x01f99168                z80op_set_5_b
+                0x01f9918c                z80op_set_5_c
+                0x01f991b0                z80op_set_5_d
+                0x01f991d4                z80op_set_5_e
+                0x01f991f8                z80op_set_5_h
+                0x01f9921c                z80op_set_5_l
+                0x01f99240                z80op_set_5_a
+                0x01f99264                z80op_set_6_b
+                0x01f99288                z80op_set_6_c
+                0x01f992ac                z80op_set_6_d
+                0x01f992d0                z80op_set_6_e
+                0x01f992f4                z80op_set_6_h
+                0x01f99318                z80op_set_6_l
+                0x01f9933c                z80op_set_6_a
+                0x01f99360                z80op_set_7_b
+                0x01f99388                z80op_set_7_c
+                0x01f993b0                z80op_set_7_d
+                0x01f993d8                z80op_set_7_e
+                0x01f99400                z80op_set_7_h
+                0x01f99428                z80op_set_7_l
+                0x01f99450                z80op_set_7_a
+                0x01f99478                z80op_set_0_ihl
+                0x01f9951c                z80op_set_1_ihl
+                0x01f995c0                z80op_set_2_ihl
+                0x01f99664                z80op_set_3_ihl
+                0x01f99708                z80op_set_4_ihl
+                0x01f997ac                z80op_set_5_ihl
+                0x01f99850                z80op_set_6_ihl
+                0x01f998f4                z80op_set_7_ihl
+ .text          0x01f99998      0x66c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_step.o
+                0x01f99998                z80_pushpc
+                0x01f99ab0                z80_local_init
+                0x01f99f5c                z80_step
+ .text          0x01f9a004      0x1d8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80optab.o
+                0x01f9a004                z80op_special_cb
+                0x01f9a044                z80op_special_dd
+                0x01f9a08c                z80op_special_ed
+                0x01f9a0c8                z80op_special_fd
+                0x01f9a110                z80op_special_xx
+                0x01f9a134                z80op_special_dd_cb
+                0x01f9a188                z80op_special_fd_cb
+ .text          0x01f9a1dc      0x474 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox.o
+                0x01f9a1dc                plugin_start
+                0x01f9a2d8                init_spect_key
+                0x01f9a2ec                spkb_process_events
+                0x01f9a5e4                press_key
+ .text          0x01f9a650      0xbec /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox_keyb.o
+                0x01f9a650                zx_kbd_input
+ .text          0x01f9b23c      0x378 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxvid_grey.o
+                0x01f9b23c                init_spect_scr
+                0x01f9b3d0                update_screen
+ .text          0x01f9b5b4      0x23c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+                0x01f9b5dc                plugin__start
+                0x01f9b728                rb_atexit
+                0x01f9b74c                exit
+                0x01f9b774                _exit
+                0x01f9b794                exit_on_usb
+ .text.get_cfg_filename
+                0x01f9b7f0       0xac /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .text.configfile_save
+                0x01f9b89c      0x1a0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                0x01f9b89c                configfile_save
+ .text.configfile_load
+                0x01f9ba3c      0x268 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                0x01f9ba3c                configfile_load
+ .text._timer_isr
+                0x01f9bca4      0x16c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o)
+ .text.grey_screendump_hook
+                0x01f9be10      0x1f8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o)
+ .text.grey_init
+                0x01f9c008      0x1e4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o)
+                0x01f9c008                grey_init
+ .text.grey_show
+                0x01f9c1ec      0x130 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o)
+                0x01f9c1ec                grey_show
+ .text.grey_release
+                0x01f9c31c       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o)
+                0x01f9c31c                grey_release
+ .text.grey_update
+                0x01f9c330       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o)
+                0x01f9c330                grey_update
+ .text.grey_mono_bitmap_part
+                0x01f9c374      0x228 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+                0x01f9c374                grey_mono_bitmap_part
+ .text.grey_gray_bitmap_part
+                0x01f9c59c      0x11c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+                0x01f9c59c                grey_gray_bitmap_part
+ .text.grey_gray_bitmap
+                0x01f9c6b8       0x34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+                0x01f9c6b8                grey_gray_bitmap
+ .text.grey_putsxyofs
+                0x01f9c6ec      0x128 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+                0x01f9c6ec                grey_putsxyofs
+ .text.grey_putsxy
+                0x01f9c814       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+                0x01f9c814                grey_putsxy
+ .text.grey_ub_gray_bitmap_part
+                0x01f9c82c      0x12c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+                0x01f9c82c                grey_ub_gray_bitmap_part
+ .text.grey_update_clip_rect
+                0x01f9c958       0xa4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+ .text.grey_set_viewport
+                0x01f9c9fc       0x3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+                0x01f9c9fc                grey_set_viewport
+ .text.grey_viewport_set_fullscreen
+                0x01f9ca38       0x6c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+                0x01f9ca38                grey_viewport_set_fullscreen
+ .text.grey_framebuffer_set_pos
+                0x01f9caa4       0xb4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+                0x01f9caa4                grey_framebuffer_set_pos
+ .text.grey_set_framebuffer
+                0x01f9cb58       0x80 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+                0x01f9cb58                grey_set_framebuffer
+ .text          0x01f9cbd8       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)
+                0x01f9cbd8                setjmp
+                0x01f9cbe4                longjmp
+ .text.fp16_log
+                0x01f9cbf4      0x134 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+                0x01f9cbf4                fp16_log
+ .text.fp16_exp
+                0x01f9cd28      0x108 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+                0x01f9cd28                fp16_exp
+ .text          0x01f9ce30      0x114 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                0x01f9ce30                __udivsi3
+                0x01f9ce30                __aeabi_uidiv
+                0x01f9cf24                __aeabi_uidivmod
+ .text          0x01f9cf44      0x148 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                0x01f9cf44                __aeabi_idiv
+                0x01f9cf44                __divsi3
+                0x01f9d06c                __aeabi_idivmod
+ .text          0x01f9d08c        0x4 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                0x01f9d08c                __aeabi_ldiv0
+                0x01f9d08c                __aeabi_idiv0
+ *(.glue_7)
+ .glue_7        0x01f9d090        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x01f9d090        0x0 linker stubs
+
+.vfp11_veneer   0x01f9d090        0x0
+ .vfp11_veneer  0x01f9d090        0x0 linker stubs
+
+.v4_bx          0x01f9d090        0x0
+ .v4_bx         0x01f9d090        0x0 linker stubs
+
+.iplt           0x01f9d090        0x0
+ .iplt          0x01f9d090        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/compr.o
+
+.rodata         0x01f9d090     0x1248
+ *(.rodata*)
+ .rodata        0x01f9d090        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/loadim.o
+                0x01f9d090                loadim_size
+ .rodata.str1.4
+                0x01f9d094      0x949 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/snapshot.o
+                                0x281 (size before relaxing)
+ .rodata.str1.4
+                0x01f9d9dd        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spconf.o
+                                 0x10 (size before relaxing)
+ *fill*         0x01f9d9dd        0x3 
+ .rodata        0x01f9d9e0       0x3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spconf.o
+ .rodata.str1.4
+                0x01f9da1c        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spkey.o
+                                 0x7a (size before relaxing)
+ .rodata.str1.4
+                0x01f9da1c        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spmain.o
+                                0x1fc (size before relaxing)
+ .rodata        0x01f9da1c       0x90 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spmain.o
+ .rodata.str1.4
+                0x01f9daac        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/sptape.o
+                                 0xd3 (size before relaxing)
+ .rodata        0x01f9daac        0x6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/sptape.o
+ .rodata.str1.4
+                0x01f9dab2        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/tapefile.o
+                                0x2dc (size before relaxing)
+ *fill*         0x01f9dab2        0x2 
+ .rodata        0x01f9dab4      0x69c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/tapefile.o
+ .rodata.str1.4
+                0x01f9e150        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox.o
+                                 0x11 (size before relaxing)
+ .rodata.str1.4
+                0x01f9e150        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox_keyb.o
+                                 0x2c (size before relaxing)
+ .rodata        0x01f9e150       0x3d /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox_keyb.o
+ .rodata.str1.4
+                0x01f9e18d        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxvid_grey.o
+                                  0x6 (size before relaxing)
+ .rodata.get_cfg_filename.str1.4
+                0x01f9e18d        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                                 0x13 (size before relaxing)
+ .rodata.configfile_save.str1.4
+                0x01f9e18d        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                                 0x28 (size before relaxing)
+ .rodata.configfile_save
+                0x01f9e18d        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .rodata.configfile_load.str1.4
+                0x01f9e191        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                                  0xd (size before relaxing)
+ .rodata.configfile_load
+                0x01f9e191        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ *fill*         0x01f9e195        0x3 
+ .rodata.colorindex
+                0x01f9e198        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o)
+ .rodata.bmpheader
+                0x01f9e19c       0x36 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o)
+ *fill*         0x01f9e1d2        0x2 
+ .rodata.lcdlinear
+                0x01f9e1d4      0x100 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o)
+ .rodata.grey_mono_bitmap_part
+                0x01f9e2d4        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+
+.rel.dyn        0x01f9e2d8        0x0
+ .rel.iplt      0x01f9e2d8        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/compr.o
+
+.data           0x01f9e2d8     0x674c
+ *(.data*)
+ .data          0x01f9e2d8      0x4b4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/loadim.o
+                0x01f9e2d8                loadim
+ .data          0x01f9e78c     0x4000 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/rom_imag.o
+                0x01f9e78c                rom_imag
+ .data          0x01fa278c       0x15 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/snapshot.o
+ *fill*         0x01fa27a1        0x3 
+ .data          0x01fa27a4        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spconf.o
+ .data          0x01fa27a8      0xce8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spkey.o
+                0x01fa31a8                spkb_trueshift
+                0x01fa3238                cursor_type
+                0x01fa3480                spkb_funcshift
+                0x01fa348c                spkb_allow_ascii
+ .data          0x01fa3490      0x164 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spmain.o
+                0x01fa3538                load_immed
+ .data          0x01fa35f4        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spperif.o
+                0x01fa35f4                sp_quick_load
+ .data          0x01fa35f8        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spscr.o
+                0x01fa35f8                accept_keys
+                0x01fa35fc                screen_visible
+ .data          0x01fa3600        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spsound.o
+                0x01fa3604                sound_on
+                0x01fa3608                bufframes
+ .data          0x01fa360c        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/sptape.o
+                0x01fa3610                spt_auto_stop
+ .data          0x01fa3614        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/tapefile.o
+ .data          0x01fa3620     0x1400 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80optab.o
+                0x01fa3620                z80c_op_tab_cb
+                0x01fa3a20                z80c_op_tab_dd
+                0x01fa3e20                z80c_op_tab_ed
+                0x01fa4220                z80c_op_tab_fd
+                0x01fa4620                z80c_op_tab
+ .data          0x01fa4a20        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+                0x01fa4a20                rb
+
+.igot.plt       0x01fa4a24        0x0
+ .igot.plt      0x01fa4a24        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/compr.o
+
+.ncdata         0x29fa4a24        0xc load address 0x01fa4a24
+                0x29fa4a30                        . = ALIGN (0x10)
+ *fill*         0x29fa4a24        0xc 
+ *(.ncdata*)
+                0x29fa4a30                        . = ALIGN (0x10)
+                0x01fa4a30                        bssaddr = (. - 0x28000000)
+                0x01fa4a30                        iramcopy = (. - 0x28000000)
+
+/DISCARD/
+ *(.eh_frame)
+
+.bss            0x01fa4a30    0x1d398
+                0x01fa4a30                        plugin_bss_start = .
+                0x01fa4a30                        _plugin_bss_start = .
+ *(.bss*)
+ .bss           0x01fa4a30        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/helpers.o
+ .bss           0x01fa4a38      0xc00 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/interf.o
+                0x01fa4a38                msgbuf
+                0x01fa5238                filenamebuf
+ .bss           0x01fa5638        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/snapshot.o
+ .bss           0x01fa5640       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spconf.o
+                0x01fa5644                spcf_init_snapshot
+                0x01fa5648                spcf_init_snapshot_type
+                0x01fa564c                spcf_init_tapefile
+                0x01fa5650                spcf_init_tapefile_type
+ *fill*         0x01fa5654        0x4 
+ .bss           0x01fa5658     0x2444 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spkey.o
+                0x01fa6a64                keyboard_type
+                0x01fa6a70                spkey_state
+                0x01fa6a78                spmisc_state
+                0x01fa6a84                spkb_state_changed
+                0x01fa6a88                spkb_last
+                0x01fa6a9c                spkb_kbstate
+ .bss           0x01fa7a9c       0x20 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spmain.o
+ *fill*         0x01fa7abc        0x4 
+ .bss           0x01fa7ac0     0x52b8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spperif.o
+                0x01fa7ac0                sp_border_update
+                0x01fa7ac4                sp_fe_inport_high
+                0x01fa7bc4                sp_tape_impinfo
+                0x01fa7fc4                sp_load_trapped
+                0x01fa7fc8                sp_fe_inport_default
+                0x01fa7fcc                sp_scline
+                0x01fa7fd0                sp_lastborder
+                0x01fa7fd4                sp_imag_vert
+                0x01fa7fd8                sp_imag_horiz
+                0x01fa7fdc                sp_imag_mark
+                0x01fa82dc                sp_updating
+                0x01fa82e0                sp_image
+                0x01fa82e4                sp_playing_tape
+                0x01fa82e8                sp_coli
+                0x01fa92e8                sp_scri
+                0x01faa2e8                sp_tape_sound
+                0x01faa558                sp_sound_buf
+                0x01faa958                sp_fe_outport_time
+                0x01faad58                sp_scr_f1_table
+                0x01faad5c                sp_scr_f0_table
+                0x01faad60                sp_flash_state
+                0x01faad64                sp_colors
+                0x01faad78                sp_scr_mark
+ .bss           0x01facd78     0x3a94 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spsound.o
+                0x01facd78                doneplay
+                0x01facd7c                sound_avail
+                0x01facd88                my_buf
+                0x01fb0808                sound_to_autoclose
+ .bss           0x01fb080c      0xc2c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/sptape.o
+ .bss           0x01fb1438        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/sptiming.o
+                0x01fb1438                shouldbe_tick
+ *fill*         0x01fb143c        0x4 
+ .bss           0x01fb1440      0x57e /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/tapefile.o
+                0x01fb1448                tf_cseg
+                0x01fb1470                seg_desc
+                0x01fb1570                tf_tpi
+                0x01fb1990                tf_segoffs
+ *fill*         0x01fb19be        0x2 
+ .bss           0x01fb19c0      0x500 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_step.o
+                0x01fb19c0                z80c_orf_tbl
+                0x01fb1ac0                z80c_incf_tbl
+                0x01fb1bc0                z80c_decf_tbl
+                0x01fb1cc0                z80c_addf_tbl
+                0x01fb1dc0                z80c_subf_tbl
+ .bss           0x01fb1ec0     0xfa4c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox.o
+                0x01fb1ec4                exit_requested
+                0x01fb1ecc                settings
+                0x01fb1eec                image_array
+                0x01fc18ec                vga_pause_bg
+                0x01fc18f0                pause_on_iconify
+                0x01fc18f4                small_screen
+                0x01fc18f8                use_shm
+                0x01fc18fc                privatemap
+                0x01fc1900                clear_kbd
+                0x01fc1904                kb_mkey
+ .bss           0x01fc190c      0x438 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox_keyb.o
+                0x01fc190c                param
+ .bss           0x01fc1d44       0x60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+ .bss._grey_default_vp
+                0x01fc1da4       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+                0x01fc1da4                _grey_default_vp
+ *(COMMON)
+                0x01fc1dc8                        . = ALIGN (0x4)
+
+.ncbss          0x29fc1dc8        0x8 load address 0x01fc1dc8
+                0x29fc1dd0                        . = ALIGN (0x10)
+ *fill*         0x29fc1dc8        0x8 
+ *(.ncbss*)
+                0x29fc1dd0                        . = ALIGN (0x10)
+                0x01fc1dd0                        pluginendaddr = (. - 0x28000000)
+
+.pluginend      0x01fc1dd0        0x0
+                0x01fc1dd0                        _plugin_end_addr = .
+                0x01fc1dd0                        plugin_end_addr = .
+
+.iram           0x4000c000        0x0 load address 0x01fa4a30
+                0x4000c000                        iramstart = .
+ *(.icode)
+ *(.irodata)
+ *(.idata)
+                0x4000c000                        iramend = .
+
+.ibss           0x4000c000     0x53ec
+                0x4000c000                        iedata = .
+ *(.ibss)
+ .ibss          0x4000c000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spmain.o
+                0x4000c000                showframe
+                0x4000c004                intkeys
+                0x4000c018                sp_int_ctr
+                0x4000c01c                endofsingle
+                0x4000c020                sp_nosync
+ .ibss          0x4000c024      0x270 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80.o
+                0x4000c024                z80_inports
+                0x4000c124                z80_proc
+                0x4000c194                z80_outports
+ .ibss          0x4000c294      0x158 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox.o
+                0x4000c294                start_time
+                0x4000c298                video_frames
+                0x4000c29c                _grey_info
+ .ibss          0x4000c3ec     0x5000 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxvid_grey.o
+                0x400113ec                        . = ALIGN (0x4)
+                0x400113ec                        iend = .
+                0x01fc1dd0                        loadendaddr = MAX (plugin_end_addr, (LOADADDR (.iram) + SIZEOF (.iram)))
+
+.pluginloadend  0x01fc1dd0        0x0
+                0x01fc1dd0                        _plugin_load_end_addr = .
+                0x01fc1dd0                        plugin_load_end_addr = .
+
+.comment        0x00000000       0x12
+ *(.comment)
+ .comment       0x00000000       0x12 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/compr.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/helpers.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/interf.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/keynames.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/loadim.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxmisc.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/rom_imag.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/snapshot.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spconf.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spect.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spkey.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spmain.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spperif.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spscr.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spsound.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/sptape.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/sptiming.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/tapefile.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op1.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op2.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op3.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op4.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op5.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op6.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_step.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80optab.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox_keyb.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxvid_2bpp.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxvid_grey.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+                                 0x13 (size before relaxing)
+OUTPUT(/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x28
+ .ARM.attributes
+                0x00000000       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/compr.o
+ .ARM.attributes
+                0x0000002a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/helpers.o
+ .ARM.attributes
+                0x00000054       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/interf.o
+ .ARM.attributes
+                0x0000007e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/loadim.o
+ .ARM.attributes
+                0x000000a8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxmisc.o
+ .ARM.attributes
+                0x000000d2       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/rom_imag.o
+ .ARM.attributes
+                0x000000fc       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/snapshot.o
+ .ARM.attributes
+                0x00000126       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spconf.o
+ .ARM.attributes
+                0x00000150       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spect.o
+ .ARM.attributes
+                0x0000017a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spkey.o
+ .ARM.attributes
+                0x000001a4       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spmain.o
+ .ARM.attributes
+                0x000001ce       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spperif.o
+ .ARM.attributes
+                0x000001f8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spscr.o
+ .ARM.attributes
+                0x00000222       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/spsound.o
+ .ARM.attributes
+                0x0000024c       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/sptape.o
+ .ARM.attributes
+                0x00000276       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/sptiming.o
+ .ARM.attributes
+                0x000002a0       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/tapefile.o
+ .ARM.attributes
+                0x000002ca       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80.o
+ .ARM.attributes
+                0x000002f4       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op1.o
+ .ARM.attributes
+                0x0000031e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op2.o
+ .ARM.attributes
+                0x00000348       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op3.o
+ .ARM.attributes
+                0x00000372       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op4.o
+ .ARM.attributes
+                0x0000039c       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op5.o
+ .ARM.attributes
+                0x000003c6       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_op6.o
+ .ARM.attributes
+                0x000003f0       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80_step.o
+ .ARM.attributes
+                0x0000041a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/z80optab.o
+ .ARM.attributes
+                0x00000444       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox.o
+ .ARM.attributes
+                0x0000046e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxbox_keyb.o
+ .ARM.attributes
+                0x00000498       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/zxbox/zxvid_grey.o
+ .ARM.attributes
+                0x000004c2       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+ .ARM.attributes
+                0x000004ec       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .ARM.attributes
+                0x00000516       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_core.o)
+ .ARM.attributes
+                0x00000540       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_draw.o)
+ .ARM.attributes
+                0x0000056a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(grey_parm.o)
+ .ARM.attributes
+                0x00000594       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)
+ .ARM.attributes
+                0x000005ae       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a(fixedpoint.o)
+ .ARM.attributes
+                0x000005d8       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x000005f4       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x00000610       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_frame    0x00000000       0x40
+ .debug_frame   0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_frame   0x00000020       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+
+.debug_line     0x00000000      0x124
+ .debug_line    0x00000000       0x67 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_line    0x00000067       0x73 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_line    0x000000da       0x4a /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_line_str
+                0x00000000       0x93
+ .debug_line_str
+                0x00000000       0x93 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_line_str
+                0x00000093        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x00000093        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0x93 (size before relaxing)
+
+.debug_info     0x00000000       0xb8
+ .debug_info    0x00000000       0x3e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_info    0x0000003e       0x3e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_info    0x0000007c       0x3c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_abbrev   0x00000000       0x76
+ .debug_abbrev  0x00000000       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_abbrev  0x00000028       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_abbrev  0x00000050       0x26 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_aranges  0x00000000       0x60
+ .debug_aranges
+                0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_aranges
+                0x00000020       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_aranges
+                0x00000040       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_str      0x00000000       0xf1
+ .debug_str     0x00000000       0xf1 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                                 0xbc (size before relaxing)
+ .debug_str     0x000000f1        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                                 0xba (size before relaxing)
+ .debug_str     0x000000f1        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0xbd (size before relaxing)

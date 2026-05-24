@@ -1,0 +1,279 @@
+Archive member included to satisfy reference by file (symbol)
+
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/calendar.o (configfile_save)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/calendar.o (playback_control)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o (setjmp)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .text.configfile_get_value
+                0x00000000      0x10c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .text.configfile_update_entry
+                0x00000000      0x160 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .text.playback_control_init
+                0x00000000       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PLUGIN_RAM       0x01f80000         0x00080000
+PLUGIN_IRAM      0x4000c000         0x0000c000
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/calendar.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a
+LOAD /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a
+
+.header         0x01f80000       0x18
+                0x01f80000                        _plugin_start_addr = .
+                0x01f80000                        plugin_start_addr = .
+ *(.header)
+ .header        0x01f80000       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+                0x01f80000                __header
+
+.text           0x01f80018     0x21f4
+ *(.text*)
+ .text          0x01f80018     0x1818 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/calendar.o
+                0x01f813f4                plugin_start
+ .text          0x01f81830      0x23c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+                0x01f81858                plugin__start
+                0x01f819a4                rb_atexit
+                0x01f819c8                exit
+                0x01f819f0                _exit
+                0x01f81a10                exit_on_usb
+ .text.get_cfg_filename
+                0x01f81a6c       0xac /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .text.configfile_save
+                0x01f81b18      0x1a0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                0x01f81b18                configfile_save
+ .text.configfile_load
+                0x01f81cb8      0x268 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                0x01f81cb8                configfile_load
+ .text.prevtrack
+                0x01f81f20       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .text.play     0x01f81f48       0xc0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .text.stop     0x01f82008       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .text.nexttrack
+                0x01f82030       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .text.volume   0x01f82058       0x54 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .text.shuffle  0x01f820ac       0x5c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .text.repeat_mode
+                0x01f82108       0x98 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .text.playback_control
+                0x01f821a0       0x50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f821a0                playback_control
+ .text          0x01f821f0       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)
+                0x01f821f0                setjmp
+                0x01f821fc                longjmp
+ *(.glue_7)
+ .glue_7        0x01f8220c        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x01f8220c        0x0 linker stubs
+
+.vfp11_veneer   0x01f8220c        0x0
+ .vfp11_veneer  0x01f8220c        0x0 linker stubs
+
+.v4_bx          0x01f8220c        0x0
+ .v4_bx         0x01f8220c        0x0 linker stubs
+
+.iplt           0x01f8220c        0x0
+ .iplt          0x01f8220c        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/calendar.o
+
+.rodata         0x01f8220c      0x4cc
+ *(.rodata*)
+ .rodata.str1.4
+                0x01f8220c      0x277 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/calendar.o
+                                0x19f (size before relaxing)
+ *fill*         0x01f82483        0x1 
+ .rodata        0x01f82484      0x154 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/calendar.o
+ .rodata.get_cfg_filename.str1.4
+                0x01f825d8        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                                 0x13 (size before relaxing)
+ .rodata.configfile_save.str1.4
+                0x01f825d8        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                                 0x28 (size before relaxing)
+ .rodata.configfile_save
+                0x01f825d8        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .rodata.configfile_load.str1.4
+                0x01f825dc        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                                  0xd (size before relaxing)
+ .rodata.configfile_load
+                0x01f825dc        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .rodata.volume.str1.4
+                0x01f825e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                                  0x7 (size before relaxing)
+ .rodata.shuffle.str1.4
+                0x01f825e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                                  0x8 (size before relaxing)
+ .rodata.repeat_mode.str1.4
+                0x01f825e0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                                  0x7 (size before relaxing)
+ .rodata.playback_control_menu
+                0x01f825e0        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f825e0                playback_control_menu
+ .rodata.str1.4
+                0x01f825ec        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                                 0x8b (size before relaxing)
+ .rodata.playback_control_menu__
+                0x01f825ec        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.repeat_mode_item
+                0x01f825f8        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f825f8                repeat_mode_item
+ .rodata.repeat_mode_item__
+                0x01f82604        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.repeat_mode_item_
+                0x01f8260c        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.shuffle_item
+                0x01f82618        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f82618                shuffle_item
+ .rodata.shuffle_item__
+                0x01f82624        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.shuffle_item_
+                0x01f8262c        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.volume_item
+                0x01f82638        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f82638                volume_item
+ .rodata.volume_item__
+                0x01f82644        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.volume_item_
+                0x01f8264c        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.nexttrack_item
+                0x01f82658        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f82658                nexttrack_item
+ .rodata.nexttrack_item__
+                0x01f82664        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.nexttrack_item_
+                0x01f8266c        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.stop_item
+                0x01f82678        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f82678                stop_item
+ .rodata.stop_item__
+                0x01f82684        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.stop_item_
+                0x01f8268c        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.playpause_item
+                0x01f82698        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f82698                playpause_item
+ .rodata.playpause_item__
+                0x01f826a4        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.playpause_item_
+                0x01f826ac        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.prevtrack_item
+                0x01f826b8        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f826b8                prevtrack_item
+ .rodata.prevtrack_item__
+                0x01f826c4        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.prevtrack_item_
+                0x01f826cc        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+
+.rel.dyn        0x01f826d8        0x0
+ .rel.iplt      0x01f826d8        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/calendar.o
+
+.data           0x01f826d8       0x90
+ *(.data*)
+ .data          0x01f826d8       0x70 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/calendar.o
+ .data          0x01f82748        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+                0x01f82748                rb
+ .data.playback_control_menu_
+                0x01f8274c       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+
+.igot.plt       0x01f82768        0x0
+ .igot.plt      0x01f82768        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/calendar.o
+
+.ncdata         0x29f82768        0x8 load address 0x01f82768
+                0x29f82770                        . = ALIGN (0x10)
+ *fill*         0x29f82768        0x8 
+ *(.ncdata*)
+                0x29f82770                        . = ALIGN (0x10)
+                0x01f82770                        bssaddr = (. - 0x28000000)
+                0x01f82770                        iramcopy = (. - 0x28000000)
+
+/DISCARD/
+ *(.eh_frame)
+
+.bss            0x01f82770     0x30a8
+                0x01f82770                        plugin_bss_start = .
+                0x01f82770                        _plugin_bss_start = .
+ *(.bss*)
+ .bss           0x01f82770     0x3044 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/calendar.o
+                0x01f829b4                memos
+ .bss           0x01f857b4       0x60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+ .bss.parentvp  0x01f85814        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f85814                parentvp
+ *(COMMON)
+                0x01f85818                        . = ALIGN (0x4)
+
+.ncbss          0x29f85818        0x8 load address 0x01f85818
+                0x29f85820                        . = ALIGN (0x10)
+ *fill*         0x29f85818        0x8 
+ *(.ncbss*)
+                0x29f85820                        . = ALIGN (0x10)
+                0x01f85820                        pluginendaddr = (. - 0x28000000)
+
+.pluginend      0x01f85820        0x0
+                0x01f85820                        _plugin_end_addr = .
+                0x01f85820                        plugin_end_addr = .
+
+.iram           0x4000c000        0x0 load address 0x01f82770
+                0x4000c000                        iramstart = .
+ *(.icode)
+ *(.irodata)
+ *(.idata)
+                0x4000c000                        iramend = .
+
+.ibss           0x4000c000        0x0
+                0x4000c000                        iedata = .
+ *(.ibss)
+                0x4000c000                        . = ALIGN (0x4)
+                0x4000c000                        iend = .
+                0x01f85820                        loadendaddr = MAX (plugin_end_addr, (LOADADDR (.iram) + SIZEOF (.iram)))
+
+.pluginloadend  0x01f85820        0x0
+                0x01f85820                        _plugin_load_end_addr = .
+                0x01f85820                        plugin_load_end_addr = .
+
+.comment        0x00000000       0x12
+ *(.comment)
+ .comment       0x00000000       0x12 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/calendar.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                                 0x13 (size before relaxing)
+OUTPUT(/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/calendar.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x28
+ .ARM.attributes
+                0x00000000       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/calendar.o
+ .ARM.attributes
+                0x0000002a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+ .ARM.attributes
+                0x00000054       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .ARM.attributes
+                0x0000007e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .ARM.attributes
+                0x000000a8       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)

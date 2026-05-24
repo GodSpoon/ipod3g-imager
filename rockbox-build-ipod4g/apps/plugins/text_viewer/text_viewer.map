@@ -1,0 +1,522 @@
+Archive member included to satisfy reference by file (symbol)
+
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_menu.o (playback_control)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o (setjmp)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_display.o (__aeabi_idiv)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o) (__aeabi_idiv0)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/text_viewer.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/text_viewer.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_action.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_bookmark.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_pager.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_preferences.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_screen_pos.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_settings.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_text_processor.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_text_reader.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_window.o
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .text.playback_control_init
+                0x00000000       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PLUGIN_RAM       0x01f80000         0x00080000
+PLUGIN_IRAM      0x4000c000         0x0000c000
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/text_viewer.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_action.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_bookmark.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_display.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_menu.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_pager.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_preferences.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_reader.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_screen_pos.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_settings.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_text_processor.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_text_reader.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_window.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a
+LOAD /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a
+
+.header         0x01f80000       0x18
+                0x01f80000                        _plugin_start_addr = .
+                0x01f80000                        plugin_start_addr = .
+ *(.header)
+ .header        0x01f80000       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                0x01f80000                __header
+
+.text           0x01f80018     0x5da8
+ *(.text*)
+ .text          0x01f80018      0x354 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/text_viewer.o
+                0x01f80018                plugin_start
+ .text          0x01f8036c      0x3fc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_action.o
+                0x01f8036c                tv_init_action
+                0x01f803a4                tv_exit
+                0x01f80410                tv_load_file
+                0x01f80438                tv_draw
+                0x01f8047c                tv_scroll_up
+                0x01f804e4                tv_scroll_down
+                0x01f80550                tv_scroll_left
+                0x01f805b8                tv_scroll_right
+                0x01f80620                tv_top
+                0x01f8063c                tv_bottom
+                0x01f806c0                tv_menu
+                0x01f80748                tv_add_or_remove_bookmark
+ .text          0x01f80768      0x778 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_bookmark.o
+                0x01f8098c                tv_init_bookmark
+                0x01f809a8                tv_finalize_bookmark
+                0x01f809ac                tv_get_bookmark_positions
+                0x01f809f8                tv_toggle_bookmark
+                0x01f80abc                tv_create_system_bookmark
+                0x01f80b28                tv_select_bookmark
+                0x01f80d20                tv_deserialize_bookmarks
+                0x01f80e30                tv_serialize_bookmarks
+ .text          0x01f80ee0      0x9bc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_display.o
+                0x01f8119c                tv_init_scrollbar
+                0x01f811e4                tv_show_bookmarks
+                0x01f812a4                tv_update_extra
+                0x01f81488                tv_draw_text
+                0x01f81584                tv_start_display
+                0x01f815ec                tv_end_display
+                0x01f81624                tv_set_layout
+                0x01f817b4                tv_get_drawarea_info
+                0x01f817d8                tv_init_display
+                0x01f8181c                tv_finalize_display
+                0x01f81894                tv_exist_scrollbar
+ .text          0x01f8189c      0x744 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_menu.o
+                0x01f81ef0                tv_display_menu
+ .text          0x01f81fe0      0x820 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_pager.o
+                0x01f8210c                tv_init_pager
+                0x01f8215c                tv_finalize_pager
+                0x01f8216c                tv_reset_line_positions
+                0x01f82190                tv_move_next_line
+                0x01f821f8                tv_get_line_positions
+                0x01f82244                tv_new_page
+                0x01f82368                tv_convert_fpos
+                0x01f824d8                tv_move_screen
+ .text          0x01f82800      0x344 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_preferences.o
+                0x01f82800                tv_copy_preferences
+                0x01f82830                tv_set_preferences
+                0x01f82a30                tv_compare_preferences
+                0x01f82a68                tv_set_default_preferences
+                0x01f82b0c                tv_add_preferences_change_listner
+                0x01f82b34                tv_change_fontid
+ .text          0x01f82b44      0x4a0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_reader.o
+                0x01f82b9c                tv_get_file_size
+                0x01f82bac                tv_is_eof
+                0x01f82bd4                tv_get_current_file_pos
+                0x01f82bec                tv_get_buffer
+                0x01f82c10                tv_seek
+                0x01f82f48                tv_init_reader
+                0x01f82fac                tv_finalize_reader
+ .text          0x01f82fe4       0x3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_screen_pos.o
+                0x01f82fe4                tv_get_screen_pos
+                0x01f82ff4                tv_set_screen_pos
+                0x01f83004                tv_copy_screen_pos
+ .text          0x01f83020     0x1394 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_settings.o
+                0x01f837d4                tv_load_global_settings
+                0x01f838e0                tv_save_global_settings
+                0x01f83a24                tv_load_settings
+                0x01f83cc0                tv_save_settings
+ .text          0x01f843b4      0xec0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_text_processor.o
+                0x01f846a4                tv_create_formed_text
+                0x01f85240                tv_init_text_processor
+                0x01f85260                tv_set_creation_conditions
+ .text          0x01f85274      0x10c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_text_reader.o
+                0x01f85274                tv_init_text_reader
+                0x01f852ac                tv_finalize_text_reader
+                0x01f852bc                tv_set_read_conditions
+                0x01f852cc                tv_get_total_text_size
+                0x01f852dc                tv_get_next_line
+                0x01f85330                tv_read_start
+                0x01f85350                tv_read_end
+                0x01f85364                tv_seek_top
+ .text          0x01f85380      0x3c8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_window.o
+                0x01f8540c                tv_draw_window
+                0x01f854c4                tv_traverse_lines
+                0x01f85614                tv_init_window
+                0x01f85660                tv_finalize_window
+                0x01f85674                tv_move_window
+ .text          0x01f85748      0x23c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                0x01f85770                plugin__start
+                0x01f858bc                rb_atexit
+                0x01f858e0                exit
+                0x01f85908                _exit
+                0x01f85928                exit_on_usb
+ .text.prevtrack
+                0x01f85984       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .text.play     0x01f859ac       0xc0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .text.stop     0x01f85a6c       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .text.nexttrack
+                0x01f85a94       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .text.volume   0x01f85abc       0x54 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .text.shuffle  0x01f85b10       0x5c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .text.repeat_mode
+                0x01f85b6c       0x9c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .text.playback_control
+                0x01f85c08       0x50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f85c08                playback_control
+ .text          0x01f85c58       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+                0x01f85c58                setjmp
+                0x01f85c64                longjmp
+ .text          0x01f85c74      0x148 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                0x01f85c74                __aeabi_idiv
+                0x01f85c74                __divsi3
+                0x01f85d9c                __aeabi_idivmod
+ .text          0x01f85dbc        0x4 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                0x01f85dbc                __aeabi_ldiv0
+                0x01f85dbc                __aeabi_idiv0
+ *(.glue_7)
+ .glue_7        0x01f85dc0        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x01f85dc0        0x0 linker stubs
+
+.vfp11_veneer   0x01f85dc0        0x0
+ .vfp11_veneer  0x01f85dc0        0x0 linker stubs
+
+.v4_bx          0x01f85dc0        0x0
+ .v4_bx         0x01f85dc0        0x0 linker stubs
+
+.iplt           0x01f85dc0        0x0
+ .iplt          0x01f85dc0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/text_viewer.o
+
+.rodata         0x01f85dc0      0x9f0
+ *(.rodata*)
+ .rodata.str1.4
+                0x01f85dc0      0x54f /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/text_viewer.o
+                                 0x27 (size before relaxing)
+ .rodata        0x01f8630f       0x5d /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/text_viewer.o
+ .rodata.str1.4
+                0x01f8636c        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_action.o
+                                 0x25 (size before relaxing)
+ .rodata.str1.4
+                0x01f8636c        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_bookmark.o
+                                 0x93 (size before relaxing)
+ .rodata.str1.4
+                0x01f8636c        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_display.o
+                                 0x3c (size before relaxing)
+ .rodata.str1.4
+                0x01f8636c        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_menu.o
+                                0x29b (size before relaxing)
+ .rodata        0x01f8636c      0x310 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_menu.o
+                0x01f863e4                option_menu
+                0x01f86414                indent_spaces_item
+                0x01f86434                font_item
+                0x01f86454                statusbar_item
+                0x01f86474                footer_item
+                0x01f86494                header_item
+                0x01f864b4                alignment_item
+                0x01f864d4                windows_item
+                0x01f864f4                line_mode_item
+                0x01f86514                word_wrap_item
+                0x01f86534                encoding_item
+                0x01f86554                scroll_menu
+                0x01f8656c                vertical_scroll_menu
+                0x01f86584                narrow_mode_item
+                0x01f865a4                autoscroll_speed_item
+                0x01f865c4                overlap_page_mode_item
+                0x01f865e4                vertical_scroll_mode_item
+                0x01f86604                vertical_scrollbar_item
+                0x01f86624                horizontal_scroll_menu
+                0x01f8663c                horizontal_scroll_mode_item
+                0x01f8665c                horizontal_scrollbar_item
+ .rodata.str1.4
+                0x01f8667c        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_pager.o
+                                 0x38 (size before relaxing)
+ .rodata        0x01f8667c        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_preferences.o
+                0x01f8667c                preferences
+ .rodata.str1.4
+                0x01f86680        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_reader.o
+                                  0x4 (size before relaxing)
+ .rodata.str1.4
+                0x01f86680        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_settings.o
+                                 0xc8 (size before relaxing)
+ .rodata        0x01f86680       0x36 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_text_processor.o
+ .rodata.volume.str1.4
+                0x01f866b6        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                                  0x7 (size before relaxing)
+ .rodata.shuffle.str1.4
+                0x01f866b6        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                                  0x8 (size before relaxing)
+ .rodata.repeat_mode.str1.4
+                0x01f866b6        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                                  0x7 (size before relaxing)
+ *fill*         0x01f866b6        0x2 
+ .rodata.playback_control_menu
+                0x01f866b8        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f866b8                playback_control_menu
+ .rodata.str1.4
+                0x01f866c4        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                                 0x8b (size before relaxing)
+ .rodata.playback_control_menu__
+                0x01f866c4        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.repeat_mode_item
+                0x01f866d0        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f866d0                repeat_mode_item
+ .rodata.repeat_mode_item__
+                0x01f866dc        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.repeat_mode_item_
+                0x01f866e4        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.shuffle_item
+                0x01f866f0        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f866f0                shuffle_item
+ .rodata.shuffle_item__
+                0x01f866fc        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.shuffle_item_
+                0x01f86704        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.volume_item
+                0x01f86710        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f86710                volume_item
+ .rodata.volume_item__
+                0x01f8671c        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.volume_item_
+                0x01f86724        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.nexttrack_item
+                0x01f86730        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f86730                nexttrack_item
+ .rodata.nexttrack_item__
+                0x01f8673c        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.nexttrack_item_
+                0x01f86744        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.stop_item
+                0x01f86750        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f86750                stop_item
+ .rodata.stop_item__
+                0x01f8675c        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.stop_item_
+                0x01f86764        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.playpause_item
+                0x01f86770        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f86770                playpause_item
+ .rodata.playpause_item__
+                0x01f8677c        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.playpause_item_
+                0x01f86784        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.prevtrack_item
+                0x01f86790        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f86790                prevtrack_item
+ .rodata.prevtrack_item__
+                0x01f8679c        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.prevtrack_item_
+                0x01f867a4        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+
+.rel.dyn        0x01f867b0        0x0
+ .rel.iplt      0x01f867b0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/text_viewer.o
+
+.data           0x01f867b0       0x94
+ *(.data*)
+ .data          0x01f867b0        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_display.o
+ .data          0x01f867b8       0x68 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_menu.o
+ .data          0x01f86820        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_reader.o
+ .data          0x01f86824        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                0x01f86824                rb
+ .data.playback_control_menu_
+                0x01f86828       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+
+.igot.plt       0x01f86844        0x0
+ .igot.plt      0x01f86844        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/text_viewer.o
+
+.ncdata         0x11f86844        0xc load address 0x01f86844
+                0x11f86850                        . = ALIGN (0x10)
+ *fill*         0x11f86844        0xc 
+ *(.ncdata*)
+                0x11f86850                        . = ALIGN (0x10)
+                0x01f86850                        bssaddr = (. - 0x10000000)
+                0x01f86850                        iramcopy = (. - 0x10000000)
+
+/DISCARD/
+ *(.eh_frame)
+
+.bss            0x01f86850     0xac48
+                0x01f86850                        plugin_bss_start = .
+                0x01f86850                        _plugin_bss_start = .
+ *(.bss*)
+ .bss           0x01f86850        0x2 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_action.o
+                0x01f86850                bookmarks_changed
+                0x01f86851                scrolled
+ *fill*         0x01f86852        0x2 
+ .bss           0x01f86854      0x114 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_bookmark.o
+                0x01f86858                bookmarks
+ .bss           0x01f86968       0xa4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_display.o
+ .bss           0x01f86a0c      0x2b8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_menu.o
+ .bss           0x01f86cc4     0x9d60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_pager.o
+ .bss           0x01f90a24      0x49d /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_preferences.o
+                0x01f90ec0                preferences_changed
+ *fill*         0x01f90ec1        0x3 
+ .bss           0x01f90ec4       0x20 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_reader.o
+ .bss           0x01f90ee4        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_screen_pos.o
+ .bss           0x01f90ee8        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_settings.o
+ .bss           0x01f90ef0      0x528 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_text_processor.o
+ .bss           0x01f91418        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_text_reader.o
+ .bss           0x01f91420       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_window.o
+ .bss           0x01f91434       0x60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+ .bss.parentvp  0x01f91494        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                0x01f91494                parentvp
+ *(COMMON)
+                0x01f91498                        . = ALIGN (0x4)
+
+.ncbss          0x11f91498        0x8 load address 0x01f91498
+                0x11f914a0                        . = ALIGN (0x10)
+ *fill*         0x11f91498        0x8 
+ *(.ncbss*)
+                0x11f914a0                        . = ALIGN (0x10)
+                0x01f914a0                        pluginendaddr = (. - 0x10000000)
+
+.pluginend      0x01f914a0        0x0
+                0x01f914a0                        _plugin_end_addr = .
+                0x01f914a0                        plugin_end_addr = .
+
+.iram           0x4000c000        0x0 load address 0x01f86850
+                0x4000c000                        iramstart = .
+ *(.icode)
+ *(.irodata)
+ *(.idata)
+                0x4000c000                        iramend = .
+
+.ibss           0x4000c000        0x0
+                0x4000c000                        iedata = .
+ *(.ibss)
+                0x4000c000                        . = ALIGN (0x4)
+                0x4000c000                        iend = .
+                0x01f914a0                        loadendaddr = MAX (plugin_end_addr, (LOADADDR (.iram) + SIZEOF (.iram)))
+
+.pluginloadend  0x01f914a0        0x0
+                0x01f914a0                        _plugin_load_end_addr = .
+                0x01f914a0                        plugin_load_end_addr = .
+
+.comment        0x00000000       0x12
+ *(.comment)
+ .comment       0x00000000       0x12 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/text_viewer.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_action.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_bookmark.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_display.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_menu.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_pager.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_preferences.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_reader.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_screen_pos.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_settings.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_text_processor.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_text_reader.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_window.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+                                 0x13 (size before relaxing)
+OUTPUT(/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/text_viewer.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x28
+ .ARM.attributes
+                0x00000000       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/text_viewer.o
+ .ARM.attributes
+                0x0000002a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_action.o
+ .ARM.attributes
+                0x00000054       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_bookmark.o
+ .ARM.attributes
+                0x0000007e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_display.o
+ .ARM.attributes
+                0x000000a8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_menu.o
+ .ARM.attributes
+                0x000000d2       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_pager.o
+ .ARM.attributes
+                0x000000fc       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_preferences.o
+ .ARM.attributes
+                0x00000126       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_reader.o
+ .ARM.attributes
+                0x00000150       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_screen_pos.o
+ .ARM.attributes
+                0x0000017a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_settings.o
+ .ARM.attributes
+                0x000001a4       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_text_processor.o
+ .ARM.attributes
+                0x000001ce       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_text_reader.o
+ .ARM.attributes
+                0x000001f8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/text_viewer/tv_window.o
+ .ARM.attributes
+                0x00000222       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+ .ARM.attributes
+                0x0000024c       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(playback_control.o)
+ .ARM.attributes
+                0x00000276       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+ .ARM.attributes
+                0x00000290       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x000002ac       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_frame    0x00000000       0x20
+ .debug_frame   0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+
+.debug_line     0x00000000       0xbd
+ .debug_line    0x00000000       0x73 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_line    0x00000073       0x4a /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_line_str
+                0x00000000       0x93
+ .debug_line_str
+                0x00000000       0x93 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_line_str
+                0x00000093        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0x93 (size before relaxing)
+
+.debug_info     0x00000000       0x7a
+ .debug_info    0x00000000       0x3e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_info    0x0000003e       0x3c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_abbrev   0x00000000       0x4e
+ .debug_abbrev  0x00000000       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_abbrev  0x00000028       0x26 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_aranges  0x00000000       0x40
+ .debug_aranges
+                0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_aranges
+                0x00000020       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_str      0x00000000       0xd6
+ .debug_str     0x00000000       0xd6 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                                 0xba (size before relaxing)
+ .debug_str     0x000000d6        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0xbd (size before relaxing)

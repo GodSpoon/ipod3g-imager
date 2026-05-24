@@ -1,0 +1,489 @@
+Archive member included to satisfy reference by file (symbol)
+
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(helper.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o (backlight_ignore_timeout)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o (configfile_save)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o (playback_control)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(highscore.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o (highscore_save)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(display_text.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o (display_text)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_gameover.86x43x2.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o (brickmania_gameover)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_pads.160x128x2.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o (brickmania_pads)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_short_pads.160x128x2.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o (brickmania_short_pads)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_long_pads.160x128x2.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o (brickmania_long_pads)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_powerups.160x128x2.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o (brickmania_powerups)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_ball.5x5x2.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o (brickmania_ball)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_bricks.160x128x2.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o (brickmania_bricks)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o (setjmp)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o (__aeabi_idiv)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o) (__aeabi_idiv0)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(helper.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(helper.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(helper.o)
+ .text.backlight_force_on
+                0x00000000       0x3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(helper.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .text.configfile_get_value
+                0x00000000      0x10c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .text.configfile_update_entry
+                0x00000000      0x160 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .text.playback_control_init
+                0x00000000       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(highscore.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(highscore.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(highscore.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(display_text.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(display_text.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(display_text.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_gameover.86x43x2.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_gameover.86x43x2.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_gameover.86x43x2.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_pads.160x128x2.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_pads.160x128x2.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_pads.160x128x2.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_short_pads.160x128x2.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_short_pads.160x128x2.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_short_pads.160x128x2.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_long_pads.160x128x2.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_long_pads.160x128x2.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_long_pads.160x128x2.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_powerups.160x128x2.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_powerups.160x128x2.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_powerups.160x128x2.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_ball.5x5x2.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_ball.5x5x2.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_ball.5x5x2.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_bricks.160x128x2.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_bricks.160x128x2.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_bricks.160x128x2.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PLUGIN_RAM       0x01f80000         0x00080000
+PLUGIN_IRAM      0x4000c000         0x0000c000
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a
+LOAD /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a
+
+.header         0x01f80000       0x18
+                0x01f80000                        _plugin_start_addr = .
+                0x01f80000                        plugin_start_addr = .
+ *(.header)
+ .header        0x01f80000       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+                0x01f80000                __header
+
+.text           0x01f80018     0x3e98
+ *(.text*)
+ .text          0x01f80018     0x28b8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o
+                0x01f806dc                plugin_start
+ .text          0x01f828d0      0x23c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+                0x01f828f8                plugin__start
+                0x01f82a44                rb_atexit
+                0x01f82a68                exit
+                0x01f82a90                _exit
+                0x01f82ab0                exit_on_usb
+ .text.backlight_ignore_timeout
+                0x01f82b0c       0x58 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(helper.o)
+                0x01f82b0c                backlight_ignore_timeout
+ .text.backlight_use_settings
+                0x01f82b64       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(helper.o)
+                0x01f82b64                backlight_use_settings
+ .text.get_cfg_filename
+                0x01f82ba8       0xac /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .text.configfile_save
+                0x01f82c54      0x1a0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                0x01f82c54                configfile_save
+ .text.configfile_load
+                0x01f82df4      0x268 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                0x01f82df4                configfile_load
+ .text.prevtrack
+                0x01f8305c       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .text.play     0x01f83084       0xc0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .text.stop     0x01f83144       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .text.nexttrack
+                0x01f8316c       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .text.volume   0x01f83194       0x54 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .text.shuffle  0x01f831e8       0x5c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .text.repeat_mode
+                0x01f83244       0x98 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .text.playback_control
+                0x01f832dc       0x50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f832dc                playback_control
+ .text.highscore_save
+                0x01f8332c      0x140 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(highscore.o)
+                0x01f8332c                highscore_save
+ .text.highscore_load
+                0x01f8346c      0x17c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(highscore.o)
+                0x01f8346c                highscore_load
+ .text.highscore_would_update
+                0x01f835e8       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(highscore.o)
+                0x01f835e8                highscore_would_update
+ .text.highscore_update
+                0x01f83618       0xd4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(highscore.o)
+                0x01f83618                highscore_update
+ .text.highscore_show
+                0x01f836ec      0x2d4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(highscore.o)
+                0x01f836ec                highscore_show
+ .text.wait_key_press
+                0x01f839c0       0x64 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(display_text.o)
+ .text.display_text
+                0x01f83a24      0x324 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(display_text.o)
+                0x01f83a24                display_text
+ .text          0x01f83d48       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)
+                0x01f83d48                setjmp
+                0x01f83d54                longjmp
+ .text          0x01f83d64      0x148 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                0x01f83d64                __aeabi_idiv
+                0x01f83d64                __divsi3
+                0x01f83e8c                __aeabi_idivmod
+ .text          0x01f83eac        0x4 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                0x01f83eac                __aeabi_ldiv0
+                0x01f83eac                __aeabi_idiv0
+ *(.glue_7)
+ .glue_7        0x01f83eb0        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x01f83eb0        0x0 linker stubs
+
+.vfp11_veneer   0x01f83eb0        0x0
+ .vfp11_veneer  0x01f83eb0        0x0 linker stubs
+
+.v4_bx          0x01f83eb0        0x0
+ .v4_bx         0x01f83eb0        0x0 linker stubs
+
+.iplt           0x01f83eb0        0x0
+ .iplt          0x01f83eb0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o
+
+.rodata         0x01f83eb0     0x1990
+ *(.rodata*)
+ .rodata        0x01f83eb0      0xce0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o
+ .rodata.str1.4
+                0x01f84b90      0x48e /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o
+                                0x397 (size before relaxing)
+ .rodata.get_cfg_filename.str1.4
+                0x01f8501e        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                                 0x13 (size before relaxing)
+ .rodata.configfile_save.str1.4
+                0x01f8501e        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                                 0x28 (size before relaxing)
+ .rodata.configfile_save
+                0x01f8501e        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .rodata.configfile_load.str1.4
+                0x01f85022        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                                  0xd (size before relaxing)
+ .rodata.configfile_load
+                0x01f85022        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .rodata.volume.str1.4
+                0x01f85026        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                                  0x7 (size before relaxing)
+ .rodata.shuffle.str1.4
+                0x01f85026        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                                  0x8 (size before relaxing)
+ .rodata.repeat_mode.str1.4
+                0x01f85026        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                                  0x7 (size before relaxing)
+ *fill*         0x01f85026        0x2 
+ .rodata.playback_control_menu
+                0x01f85028        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f85028                playback_control_menu
+ .rodata.str1.4
+                0x01f85034        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                                 0x8b (size before relaxing)
+ .rodata.playback_control_menu__
+                0x01f85034        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.repeat_mode_item
+                0x01f85040        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f85040                repeat_mode_item
+ .rodata.repeat_mode_item__
+                0x01f8504c        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.repeat_mode_item_
+                0x01f85054        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.shuffle_item
+                0x01f85060        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f85060                shuffle_item
+ .rodata.shuffle_item__
+                0x01f8506c        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.shuffle_item_
+                0x01f85074        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.volume_item
+                0x01f85080        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f85080                volume_item
+ .rodata.volume_item__
+                0x01f8508c        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.volume_item_
+                0x01f85094        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.nexttrack_item
+                0x01f850a0        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f850a0                nexttrack_item
+ .rodata.nexttrack_item__
+                0x01f850ac        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.nexttrack_item_
+                0x01f850b4        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.stop_item
+                0x01f850c0        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f850c0                stop_item
+ .rodata.stop_item__
+                0x01f850cc        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.stop_item_
+                0x01f850d4        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.playpause_item
+                0x01f850e0        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f850e0                playpause_item
+ .rodata.playpause_item__
+                0x01f850ec        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.playpause_item_
+                0x01f850f4        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.prevtrack_item
+                0x01f85100        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f85100                prevtrack_item
+ .rodata.prevtrack_item__
+                0x01f8510c        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.prevtrack_item_
+                0x01f85114        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .rodata.highscore_save.str1.4
+                0x01f85120        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(highscore.o)
+                                  0xa (size before relaxing)
+ .rodata.highscore_show.str1.4
+                0x01f85120        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(highscore.o)
+                                 0x23 (size before relaxing)
+ .rodata.display_text.str1.4
+                0x01f85120        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(display_text.o)
+                                  0x5 (size before relaxing)
+ .rodata        0x01f85120      0x3c6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_gameover.86x43x2.o)
+                0x01f85120                bm_brickmania_gameover
+                0x01f85134                brickmania_gameover
+ *fill*         0x01f854e6        0x2 
+ .rodata        0x01f854e8       0x8c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_pads.160x128x2.o)
+                0x01f854e8                bm_brickmania_pads
+                0x01f854fc                brickmania_pads
+ .rodata        0x01f85574       0x5f /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_short_pads.160x128x2.o)
+                0x01f85574                bm_brickmania_short_pads
+                0x01f85588                brickmania_short_pads
+ *fill*         0x01f855d3        0x1 
+ .rodata        0x01f855d4       0xb9 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_long_pads.160x128x2.o)
+                0x01f855d4                bm_brickmania_long_pads
+                0x01f855e8                brickmania_long_pads
+ *fill*         0x01f8568d        0x3 
+ .rodata        0x01f85690       0xb6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_powerups.160x128x2.o)
+                0x01f85690                bm_brickmania_powerups
+                0x01f856a4                brickmania_powerups
+ *fill*         0x01f85746        0x2 
+ .rodata        0x01f85748       0x1e /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_ball.5x5x2.o)
+                0x01f85748                bm_brickmania_ball
+                0x01f8575c                brickmania_ball
+ *fill*         0x01f85766        0x2 
+ .rodata        0x01f85768       0xd8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_bricks.160x128x2.o)
+                0x01f85768                bm_brickmania_bricks
+                0x01f8577c                brickmania_bricks
+
+.rel.dyn        0x01f85840        0x0
+ .rel.iplt      0x01f85840        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o
+
+.data           0x01f85840      0x22c
+ *(.data*)
+ .data          0x01f85840      0x20c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o
+ .data          0x01f85a4c        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+                0x01f85a4c                rb
+ .data.playback_control_menu_
+                0x01f85a50       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+
+.igot.plt       0x01f85a6c        0x0
+ .igot.plt      0x01f85a6c        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o
+
+.ncdata         0x29f85a6c        0x4 load address 0x01f85a6c
+                0x29f85a70                        . = ALIGN (0x10)
+ *fill*         0x29f85a6c        0x4 
+ *(.ncdata*)
+                0x29f85a70                        . = ALIGN (0x10)
+                0x01f85a70                        bssaddr = (. - 0x28000000)
+                0x01f85a70                        iramcopy = (. - 0x28000000)
+
+/DISCARD/
+ *(.eh_frame)
+
+.bss            0x01f85a70      0x8ec
+                0x01f85a70                        plugin_bss_start = .
+                0x01f85a70                        _plugin_bss_start = .
+ *(.bss*)
+ .bss           0x01f85a70      0x881 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o
+ *fill*         0x01f862f1        0x3 
+ .bss           0x01f862f4       0x60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+ .bss.parentvp  0x01f86354        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                0x01f86354                parentvp
+ .bss.highscore_updated
+                0x01f86358        0x1 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(highscore.o)
+ *(COMMON)
+                0x01f8635c                        . = ALIGN (0x4)
+ *fill*         0x01f86359        0x3 
+
+.ncbss          0x29f8635c        0x4 load address 0x01f8635c
+                0x29f86360                        . = ALIGN (0x10)
+ *fill*         0x29f8635c        0x4 
+ *(.ncbss*)
+                0x29f86360                        . = ALIGN (0x10)
+                0x01f86360                        pluginendaddr = (. - 0x28000000)
+
+.pluginend      0x01f86360        0x0
+                0x01f86360                        _plugin_end_addr = .
+                0x01f86360                        plugin_end_addr = .
+
+.iram           0x4000c000        0x0 load address 0x01f85a70
+                0x4000c000                        iramstart = .
+ *(.icode)
+ *(.irodata)
+ *(.idata)
+                0x4000c000                        iramend = .
+
+.ibss           0x4000c000        0x0
+                0x4000c000                        iedata = .
+ *(.ibss)
+                0x4000c000                        . = ALIGN (0x4)
+                0x4000c000                        iend = .
+                0x01f86360                        loadendaddr = MAX (plugin_end_addr, (LOADADDR (.iram) + SIZEOF (.iram)))
+
+.pluginloadend  0x01f86360        0x0
+                0x01f86360                        _plugin_load_end_addr = .
+                0x01f86360                        plugin_load_end_addr = .
+
+.comment        0x00000000       0x12
+ *(.comment)
+ .comment       0x00000000       0x12 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(helper.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(highscore.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(display_text.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_gameover.86x43x2.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_pads.160x128x2.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_short_pads.160x128x2.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_long_pads.160x128x2.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_powerups.160x128x2.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_ball.5x5x2.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_bricks.160x128x2.o)
+                                 0x13 (size before relaxing)
+OUTPUT(/Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x28
+ .ARM.attributes
+                0x00000000       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/brickmania.o
+ .ARM.attributes
+                0x0000002a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/plugin_crt0.o
+ .ARM.attributes
+                0x00000054       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(helper.o)
+ .ARM.attributes
+                0x0000007e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(configfile.o)
+ .ARM.attributes
+                0x000000a8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(playback_control.o)
+ .ARM.attributes
+                0x000000d2       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(highscore.o)
+ .ARM.attributes
+                0x000000fc       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/libplugin.a(display_text.o)
+ .ARM.attributes
+                0x00000126       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_gameover.86x43x2.o)
+ .ARM.attributes
+                0x00000150       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_pads.160x128x2.o)
+ .ARM.attributes
+                0x0000017a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_short_pads.160x128x2.o)
+ .ARM.attributes
+                0x000001a4       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_long_pads.160x128x2.o)
+ .ARM.attributes
+                0x000001ce       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_powerups.160x128x2.o)
+ .ARM.attributes
+                0x000001f8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_ball.5x5x2.o)
+ .ARM.attributes
+                0x00000222       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/apps/plugins/bitmaps/libpluginbitmaps.a(brickmania_bricks.160x128x2.o)
+ .ARM.attributes
+                0x0000024c       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libsetjmp.a(setjmp.o)
+ .ARM.attributes
+                0x00000266       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x00000282       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_frame    0x00000000       0x20
+ .debug_frame   0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+
+.debug_line     0x00000000       0xbd
+ .debug_line    0x00000000       0x73 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_line    0x00000073       0x4a /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_line_str
+                0x00000000       0x93
+ .debug_line_str
+                0x00000000       0x93 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_line_str
+                0x00000093        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0x93 (size before relaxing)
+
+.debug_info     0x00000000       0x7a
+ .debug_info    0x00000000       0x3e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_info    0x0000003e       0x3c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_abbrev   0x00000000       0x4e
+ .debug_abbrev  0x00000000       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_abbrev  0x00000028       0x26 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_aranges  0x00000000       0x40
+ .debug_aranges
+                0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_aranges
+                0x00000020       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+
+.debug_str      0x00000000       0xd6
+ .debug_str     0x00000000       0xd6 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                                 0xba (size before relaxing)
+ .debug_str     0x000000d6        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0xbd (size before relaxing)

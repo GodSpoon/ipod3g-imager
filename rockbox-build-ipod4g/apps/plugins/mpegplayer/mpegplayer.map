@@ -1,0 +1,1147 @@
+Archive member included to satisfy reference by file (symbol)
+
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(frame.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/audio_thread.o (mad_header_init)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer12.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(frame.o) (mad_layer_I)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(frame.o) (mad_layer_III)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(stream.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/audio_thread.o (mad_stream_init)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(synth.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/audio_thread.o (mad_synth_init)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(imdct_l_arm.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer3.o) (III_imdct_l)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(synth_full_arm.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(synth.o) (synth_full_odd_sbsample)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(bit.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(frame.o) (mad_bit_init)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(huffman.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer3.o) (mad_huff_pair_table)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer3.o) (memcpy)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpegplayer.o (backlight_ignore_timeout)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(configfile.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_settings.o (configfile_save)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_core.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/stream_mgr.o (grey_init)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_settings.o (grey_clear_display)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_settings.o (grey_set_drawmode)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_8x8x1.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpegplayer.o (mpegplayer_status_icons_8x8x1)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_12x12x1.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpegplayer.o (mpegplayer_status_icons_12x12x1)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_16x16x1.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpegplayer.o (mpegplayer_status_icons_16x16x1)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o (setjmp)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_core.o) (fp16_log)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/header.o (__aeabi_uidiv)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_out_rockbox.o (__aeabi_idiv)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o) (__clzsi2)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o) (__aeabi_ldivmod)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_thread.o (__aeabi_uldivmod)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o) (__udivmoddi4)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o) (__clzdi2)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/decode.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/decode.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/header.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/header.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/idct.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/idct.o
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/motion_comp.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/motion_comp.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/motion_comp.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/slice.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/slice.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/idct_arm.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/idct_arm.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/motion_comp_arm_c.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/motion_comp_arm_c.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/motion_comp_arm_s.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/motion_comp_arm_s.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/alloc.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_out_rockbox.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_thread.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_thread.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/pcm_output.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/audio_thread.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/disk_buf.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/stream_mgr.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpegplayer.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_parser.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_parser.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_misc.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(frame.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(frame.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer12.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer12.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer3.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer3.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(stream.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(stream.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(synth.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(synth.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(imdct_l_arm.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(imdct_l_arm.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(synth_full_arm.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(synth_full_arm.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(bit.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(bit.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(huffman.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(huffman.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(huffman.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .text.__div0   0x00000000       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .text.memcmp   0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+ .text.backlight_force_on
+                0x00000000       0x3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(configfile.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(configfile.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(configfile.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_core.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_core.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_core.o)
+ .text.grey_deferred_lcd_update
+                0x00000000       0x48 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_core.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .text.output_row_grey_8
+                0x00000000       0x38 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .text.output_row_grey_32
+                0x00000000       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .text.get_size_grey
+                0x00000000       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_drawpixel
+                0x00000000       0xa0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_drawline
+                0x00000000      0x1ac /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_filltriangle
+                0x00000000      0x21c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_clear_viewport
+                0x00000000       0x3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_mono_bitmap
+                0x00000000       0x34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_gray_bitmap_part
+                0x00000000      0x11c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_gray_bitmap
+                0x00000000       0x34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_ub_clear_display
+                0x00000000       0x60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_ub_gray_bitmap
+                0x00000000       0x34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .rodata.format_grey
+                0x00000000        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+ .text.grey_set_position
+                0x00000000       0x38 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+ .text.grey_set_drawinfo
+                0x00000000       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+ .text.grey_viewport_set_pos
+                0x00000000       0x58 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_8x8x1.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_8x8x1.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_8x8x1.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_12x12x1.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_12x12x1.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_12x12x1.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_16x16x1.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_16x16x1.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_16x16x1.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+ .text.fp_sincos
+                0x00000000       0x8c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+ .text.fp_sqrt  0x00000000       0x90 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+ .text.isqrt    0x00000000       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+ .text.fp14_sin
+                0x00000000       0x74 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+ .text.fp14_cos
+                0x00000000       0xa0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+ .text.fp_exp10
+                0x00000000      0x298 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+ .text.fp_log10
+                0x00000000       0xfc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+ .text.fp_decibels
+                0x00000000       0x4c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+ .text.fp_factor
+                0x00000000       0x48 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+ .rodata.sin_table
+                0x00000000       0xb6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+ .rodata.atan_table
+                0x00000000       0x80 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .text          0x00000000       0xd4 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_line    0x00000000       0x6c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_line_str
+                0x00000000       0x8f /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_info    0x00000000       0x25 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_abbrev  0x00000000       0x14 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_aranges
+                0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_str     0x00000000       0x9d /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_frame   0x00000000       0x44 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .ARM.attributes
+                0x00000000       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .ARM.extab     0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PLUGIN_RAM       0x01f80000         0x00080000
+PLUGIN_IRAM      0x4000c000         0x0000c000
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/decode.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/header.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/idct.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/motion_comp.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/slice.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/idct_arm.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/motion_comp_arm_c.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/motion_comp_arm_s.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/alloc.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_out_rockbox.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_thread.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/pcm_output.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/audio_thread.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/disk_buf.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_settings.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/stream_mgr.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpegplayer.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_parser.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_misc.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a
+LOAD /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a
+
+.header         0x01f80000       0x18
+                0x01f80000                        _plugin_start_addr = .
+                0x01f80000                        plugin_start_addr = .
+ *(.header)
+ .header        0x01f80000       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                0x01f80000                __header
+
+.text           0x01f80018    0x218b0
+ *(.text*)
+ .text          0x01f80018      0xaa4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/decode.o
+                0x01f800b8                mpeg2_parse_header
+                0x01f803a8                mpeg2_seek_header
+                0x01f804bc                mpeg2_info
+                0x01f804c8                mpeg2_buffer
+                0x01f804d8                mpeg2_getpos
+                0x01f804ec                mpeg2_parse
+                0x01f80788                mpeg2_convert
+                0x01f807f4                mpeg2_stride
+                0x01f80870                mpeg2_set_buf
+                0x01f80904                mpeg2_custom_fbuf
+                0x01f80910                mpeg2_skip
+                0x01f80934                mpeg2_slice_region
+                0x01f80970                mpeg2_tag_picture
+                0x01f809a4                mpeg2_reset
+                0x01f80a28                mpeg2_init
+                0x01f80aac                mpeg2_close
+ .text          0x01f80abc     0x1b8c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/header.o
+                0x01f812bc                mpeg2_header_state_init
+                0x01f81354                mpeg2_reset_info
+                0x01f81434                mpeg2_header_sequence
+                0x01f8166c                mpeg2_guess_aspect
+                0x01f818a8                mpeg2_header_gop
+                0x01f81948                mpeg2_header_gop_finalize
+                0x01f8198c                mpeg2_set_fbuf
+                0x01f81a34                mpeg2_header_picture
+                0x01f81bdc                mpeg2_header_picture_finalize
+                0x01f81f7c                mpeg2_header_extension
+                0x01f81fd8                mpeg2_header_user_data
+                0x01f82004                mpeg2_header_slice_start
+                0x01f821e0                mpeg2_header_end
+                0x01f822d8                mpeg2_header_sequence_finalize
+ .text          0x01f82648       0x74 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/idct.o
+                0x01f82648                mpeg2_idct_init
+ .text          0x01f826bc     0xa3cc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/slice.o
+                0x01f8a5d4                mpeg2_init_fbuf
+                0x01f8a8cc                mpeg2_slice
+ .text          0x01f8ca88      0x5bc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/idct_arm.o
+                0x01f8cdb4                mpeg2_idct_copy
+                0x01f8ce68                mpeg2_idct_add
+ .text          0x01f8d044     0x1550 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/motion_comp_arm_c.o
+                0x01f8d044                MC_avg_o_16
+                0x01f8d1e0                MC_avg_o_8
+                0x01f8d2bc                MC_avg_x_16
+                0x01f8d518                MC_avg_x_8
+                0x01f8d654                MC_put_y_16
+                0x01f8d7f4                MC_put_y_8
+                0x01f8d8d4                MC_avg_y_16
+                0x01f8db34                MC_avg_y_8
+                0x01f8dc74                MC_put_xy_16
+                0x01f8df14                MC_put_xy_8
+                0x01f8e074                MC_avg_xy_16
+                0x01f8e3d4                MC_avg_xy_8
+ .text          0x01f8e594      0x6d0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/motion_comp_arm_s.o
+                0x01f8e594                MC_put_o_16
+                0x01f8e69c                MC_put_o_8
+                0x01f8e774                MC_put_x_16
+                0x01f8ea84                MC_put_x_8
+ .text          0x01f8ec64      0x314 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/alloc.o
+                0x01f8ec64                mpeg_malloc
+                0x01f8eca4                mpeg_malloc_all
+                0x01f8ece0                mpeg_alloc_init
+                0x01f8eda0                mpeg2_malloc
+                0x01f8ee14                mpeg2_bufalloc
+                0x01f8ee3c                mpeg2_get_buf
+                0x01f8ee70                mpeg2_mem_reset
+                0x01f8ee88                codec_malloc
+                0x01f8eefc                codec_calloc
+                0x01f8ef74                codec_free
+ .text          0x01f8ef78      0xa44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_out_rockbox.o
+                0x01f8f03c                vo_draw_frame
+                0x01f8f108                vo_rect_clear
+                0x01f8f120                vo_rect_empty
+                0x01f8f158                vo_rect_set_ext
+                0x01f8f178                vo_rects_intersect
+                0x01f8f210                vo_rect_intersect
+                0x01f8f320                vo_rect_union
+                0x01f8f430                vo_rect_offset
+                0x01f8f464                stretch_image_plane
+                0x01f8f58c                vo_draw_frame_thumb
+                0x01f8f6d4                vo_dimensions
+                0x01f8f6f0                vo_init
+                0x01f8f748                vo_show
+                0x01f8f778                vo_is_visible
+                0x01f8f790                vo_cleanup
+                0x01f8f7a4                vo_set_clip_rect
+                0x01f8f850                vo_setup
+                0x01f8f918                vo_get_clip_rect
+                0x01f8f954                vo_set_post_draw_callback
+                0x01f8f964                vo_lock
+                0x01f8f990                vo_unlock
+ .text          0x01f8f9bc     0x1134 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_thread.o
+                0x01f90914                video_thread_init
+                0x01f90a18                video_thread_exit
+                0x01f90a8c                video_thread_get_stats
+ .text          0x01f90af0      0x77c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/pcm_output.o
+                0x01f90d28                pcm_output_get_buffer
+                0x01f90d70                pcm_output_commit_data
+                0x01f90df8                pcm_output_empty
+                0x01f90e18                pcm_output_flush
+                0x01f90ec8                pcm_output_set_clock
+                0x01f90f14                pcm_output_get_clock
+                0x01f90f84                pcm_output_get_ticks
+                0x01f91008                pcm_output_play_pause
+                0x01f910d4                pcm_output_stop
+                0x01f91144                pcm_output_drain
+                0x01f91188                pcm_output_init
+                0x01f91234                pcm_output_exit
+ .text          0x01f9126c      0xd28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/audio_thread.o
+                0x01f91e6c                audio_thread_init
+                0x01f91f2c                audio_thread_exit
+ .text          0x01f91f94     0x1350 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/disk_buf.o
+                0x01f92120                disk_buf_is_data_ready
+                0x01f92170                dbuf_l2_init
+                0x01f9217c                _disk_buf_getbuffer
+                0x01f9225c                _disk_buf_getbuffer_l2
+                0x01f92394                disk_buf_read
+                0x01f924a4                disk_buf_lseek
+                0x01f92574                disk_buf_set_streaming_window
+                0x01f9262c                disk_buf_offset2ptr
+                0x01f9266c                disk_buf_close
+                0x01f92710                disk_buf_open
+                0x01f927e0                disk_buf_send_msg
+                0x01f92818                disk_buf_prepare_streaming
+                0x01f928b4                disk_buf_post_msg
+                0x01f928ec                disk_buf_reply_msg
+                0x01f93080                disk_buf_init
+                0x01f93280                disk_buf_exit
+ .text          0x01f932e4     0x12e4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_settings.o
+                0x01f9383c                mpeg_backlight_update_brightness
+                0x01f93cc0                mpeg_start_menu
+                0x01f94400                mpeg_menu
+                0x01f9446c                init_settings
+                0x01f9453c                save_settings
+ .text          0x01f945c8     0x18b4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/stream_mgr.o
+                0x01f94848                str_next_data_not_ready
+                0x01f948cc                str_data_notify_received
+                0x01f948fc                stream_add_stream
+                0x01f94964                stream_remove_streams
+                0x01f94988                move_strl_to_actl
+                0x01f94a50                stream_generate_event
+                0x01f94aa4                stream_clear_notify
+                0x01f94ac4                stream_show_vo
+                0x01f94b2c                stream_vo_is_visible
+                0x01f94b88                stream_vo_get_size
+                0x01f94c1c                stream_vo_set_clip
+                0x01f94c88                stream_vo_get_clip
+                0x01f94d0c                stream_gray_show
+                0x01f94d5c                stream_display_thumb
+                0x01f94dd4                stream_draw_frame
+                0x01f94e34                stream_set_callback
+                0x01f94eb0                stream_get_resume_time
+                0x01f94f00                stream_get_seek_time
+                0x01f9518c                stream_on_open
+                0x01f957dc                stream_wait_status
+                0x01f95820                stream_get_window
+                0x01f958ac                stream_open
+                0x01f958fc                stream_play
+                0x01f9594c                stream_pause
+                0x01f9599c                stream_resume
+                0x01f959ec                stream_stop
+                0x01f95a3c                stream_seek
+                0x01f95ad0                stream_close
+                0x01f95b20                stream_init
+                0x01f95e00                stream_exit
+ .text          0x01f95e7c     0x1d48 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpegplayer.o
+                0x01f9705c                plugin_start
+ .text          0x01f97bc4     0x14e8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_parser.o
+                0x01f97d10                str_initialize
+                0x01f97d44                str_end_of_stream
+                0x01f983e4                mpeg_parser_scan_start_code
+                0x01f984cc                mpeg_parser_scan_pes
+                0x01f985b0                mpeg_parser_scan_scr
+                0x01f986d8                mpeg_parser_scan_pts
+                0x01f98b14                parser_prepare_image
+                0x01f98cdc                parser_seek_time
+                0x01f98d18                parser_prepare_streaming
+                0x01f98e54                parser_init_stream
+                0x01f99084                parser_close_stream
+                0x01f99098                parser_init
+ .text          0x01f990ac      0x410 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_misc.o
+                0x01f990ac                stream_scan_init
+                0x01f990c0                stream_scan_normalize
+                0x01f990e8                stream_scan_offset
+                0x01f99118                ts_to_hms
+                0x01f991a0                hms_format
+                0x01f99224                muldiv_uint32
+                0x01f9927c                list_is_empty
+                0x01f9928c                list_is_member
+                0x01f992bc                list_remove_item
+                0x01f992e8                list_add_item
+                0x01f99320                list_clear_all
+                0x01f99344                list_enum_items
+                0x01f993a4                mpeg_sysevent_clear
+                0x01f993b8                mpeg_sysevent_set
+                0x01f993cc                mpeg_sysevent
+                0x01f993dc                mpeg_sysevent_callback
+                0x01f993f8                mpeg_sysevent_handle
+                0x01f99430                mpeg_button_get
+ .text          0x01f994bc      0x23c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                0x01f994e4                plugin__start
+                0x01f99630                rb_atexit
+                0x01f99654                exit
+                0x01f9967c                _exit
+                0x01f9969c                exit_on_usb
+ .text          0x01f996f8      0x830 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(frame.o)
+                0x01f99970                mad_header_init
+                0x01f999a0                mad_header_decode
+                0x01f99dec                mad_frame_decode
+                0x01f99ec4                mad_frame_mute
+                0x01f99f04                mad_frame_init
+ .text          0x01f99f28      0xd68 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer12.o)
+                0x01f9a020                mad_layer_I
+                0x01f9a448                mad_layer_II
+ .text          0x01f9ac90     0x27b0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer3.o)
+                0x01f9cc44                mad_layer_III
+ .text          0x01f9d440      0x2b4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(stream.o)
+                0x01f9d440                mad_stream_init
+                0x01f9d494                mad_stream_buffer
+                0x01f9d4c4                mad_stream_sync
+                0x01f9d554                mad_stream_errorstr
+ .text          0x01f9d6f4      0xffc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(synth.o)
+                0x01f9d6f4                mad_synth_mute
+                0x01f9d70c                mad_synth_init
+                0x01f9d738                mad_synth_frame
+ .text          0x01f9e6f0      0x964 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(imdct_l_arm.o)
+                0x01f9e6f0                _III_imdct_l
+                0x01f9e6f0                III_imdct_l
+ .text          0x01f9f054      0x3dc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(synth_full_arm.o)
+                0x01f9f054                synth_full_odd_sbsample
+                0x01f9f1ac                synth_full_even_sbsample
+                0x01f9f304                III_aliasreduce
+                0x01f9f3d8                III_overlap
+ .text          0x01f9f430      0x1f0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(bit.o)
+                0x01f9f430                mad_bit_init
+                0x01f9f448                mad_bit_length
+                0x01f9f458                mad_bit_nextbyte
+                0x01f9f46c                mad_bit_skip
+                0x01f9f47c                mad_bit_crc
+ .text.memcpy   0x01f9f620       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+                0x01f9f620                memcpy
+ .text.memset   0x01f9f644       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+                0x01f9f644                memset
+ .text.memmove  0x01f9f668       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+                0x01f9f668                memmove
+ .text.backlight_ignore_timeout
+                0x01f9f68c       0x58 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+                0x01f9f68c                backlight_ignore_timeout
+ .text.backlight_use_settings
+                0x01f9f6e4       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+                0x01f9f6e4                backlight_use_settings
+ .text.backlight_brightness_set
+                0x01f9f728       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+                0x01f9f728                backlight_brightness_set
+ .text.backlight_brightness_use_setting
+                0x01f9f74c       0x2c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+                0x01f9f74c                backlight_brightness_use_setting
+ .text.get_cfg_filename
+                0x01f9f778       0xac /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(configfile.o)
+ .text.configfile_save
+                0x01f9f824      0x1a0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(configfile.o)
+                0x01f9f824                configfile_save
+ .text.configfile_load
+                0x01f9f9c4      0x268 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(configfile.o)
+                0x01f9f9c4                configfile_load
+ .text.configfile_get_value
+                0x01f9fc2c      0x10c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(configfile.o)
+                0x01f9fc2c                configfile_get_value
+ .text.configfile_update_entry
+                0x01f9fd38      0x160 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(configfile.o)
+                0x01f9fd38                configfile_update_entry
+ .text._timer_isr
+                0x01f9fe98      0x16c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_core.o)
+ .text.grey_screendump_hook
+                0x01fa0004      0x1f8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_core.o)
+ .text.grey_init
+                0x01fa01fc      0x1e4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_core.o)
+                0x01fa01fc                grey_init
+ .text.grey_show
+                0x01fa03e0      0x130 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_core.o)
+                0x01fa03e0                grey_show
+ .text.grey_release
+                0x01fa0510       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_core.o)
+                0x01fa0510                grey_release
+ .text.grey_update_rect
+                0x01fa0524       0x40 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_core.o)
+                0x01fa0524                grey_update_rect
+ .text.grey_update
+                0x01fa0564       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_core.o)
+                0x01fa0564                grey_update
+ .text.setpixel
+                0x01fa05a8       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .text.clearpixel
+                0x01fa05c0       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .text.flippixel
+                0x01fa05d8       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .text.nopixel  0x01fa05e8        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .text.grey_clear_display
+                0x01fa05ec       0x58 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+                0x01fa05ec                grey_clear_display
+ .text.grey_hline
+                0x01fa0644      0x154 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+                0x01fa0644                grey_hline
+ .text.grey_vline
+                0x01fa0798       0xdc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+                0x01fa0798                grey_vline
+ .text.grey_drawrect
+                0x01fa0874       0x70 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+                0x01fa0874                grey_drawrect
+ .text.grey_fillrect
+                0x01fa08e4      0x15c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+                0x01fa08e4                grey_fillrect
+ .text.grey_mono_bitmap_part
+                0x01fa0a40      0x228 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+                0x01fa0a40                grey_mono_bitmap_part
+ .text.grey_putsxyofs
+                0x01fa0c68      0x128 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+                0x01fa0c68                grey_putsxyofs
+ .text.grey_putsxy
+                0x01fa0d90       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+                0x01fa0d90                grey_putsxy
+ .text.grey_ub_gray_bitmap_part
+                0x01fa0da8      0x12c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+                0x01fa0da8                grey_ub_gray_bitmap_part
+ .text.grey_update_clip_rect
+                0x01fa0ed4       0xa4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+ .text.grey_set_drawmode
+                0x01fa0f78       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+                0x01fa0f78                grey_set_drawmode
+ .text.grey_get_drawmode
+                0x01fa0f90       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+                0x01fa0f90                grey_get_drawmode
+ .text.grey_set_foreground
+                0x01fa0fa4       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+                0x01fa0fa4                grey_set_foreground
+ .text.grey_get_foreground
+                0x01fa0fb8       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+                0x01fa0fb8                grey_get_foreground
+ .text.grey_set_background
+                0x01fa0fcc       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+                0x01fa0fcc                grey_set_background
+ .text.grey_get_background
+                0x01fa0fe0       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+                0x01fa0fe0                grey_get_background
+ .text.grey_setfont
+                0x01fa0ff4       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+                0x01fa0ff4                grey_setfont
+ .text.grey_getstringsize
+                0x01fa1008       0x34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+                0x01fa1008                grey_getstringsize
+ .text.grey_set_viewport
+                0x01fa103c       0x3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+                0x01fa103c                grey_set_viewport
+ .text.grey_viewport_set_fullscreen
+                0x01fa1078       0x6c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+                0x01fa1078                grey_viewport_set_fullscreen
+ .text.grey_framebuffer_set_pos
+                0x01fa10e4       0xb4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+                0x01fa10e4                grey_framebuffer_set_pos
+ .text.grey_set_framebuffer
+                0x01fa1198       0x80 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+                0x01fa1198                grey_set_framebuffer
+ .text          0x01fa1218       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+                0x01fa1218                setjmp
+                0x01fa1224                longjmp
+ .text.fp16_log
+                0x01fa1234      0x134 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+                0x01fa1234                fp16_log
+ .text.fp16_exp
+                0x01fa1368      0x108 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+                0x01fa1368                fp16_exp
+ .text          0x01fa1470      0x114 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                0x01fa1470                __udivsi3
+                0x01fa1470                __aeabi_uidiv
+                0x01fa1564                __aeabi_uidivmod
+ .text          0x01fa1584      0x148 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                0x01fa1584                __aeabi_idiv
+                0x01fa1584                __divsi3
+                0x01fa16ac                __aeabi_idivmod
+ .text          0x01fa16cc        0x4 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                0x01fa16cc                __aeabi_ldiv0
+                0x01fa16cc                __aeabi_idiv0
+ .text          0x01fa16d0       0x48 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+                0x01fa16d0                __clzsi2
+ .text          0x01fa1718       0x3c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+                0x01fa1718                __aeabi_uldivmod
+ .text          0x01fa1754      0x140 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+                0x01fa1754                __udivmoddi4
+ .text          0x01fa1894       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+                0x01fa1894                __clzdi2
+ *fill*         0x01fa18bc        0x4 
+ .text.__stub   0x01fa18c0        0x8 linker stubs
+ *(.glue_7)
+ .glue_7        0x01fa18c8        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x01fa18c8        0x0 linker stubs
+
+.vfp11_veneer   0x01fa18c8        0x0
+ .vfp11_veneer  0x01fa18c8        0x0 linker stubs
+
+.v4_bx          0x01fa18c8        0x0
+ .v4_bx         0x01fa18c8        0x0 linker stubs
+
+.iplt           0x01fa18c8        0x0
+ .iplt          0x01fa18c8        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/decode.o
+
+.rodata         0x01fa18c8     0x9908
+ *(.rodata*)
+ .rodata        0x01fa18c8       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/decode.o
+ .rodata        0x01fa18ec      0x250 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/header.o
+                0x01fa1abc                default_mpeg2_scan_alt
+                0x01fa1afc                default_mpeg2_scan_norm
+ .rodata        0x01fa1b3c       0x40 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/motion_comp.o
+                0x01fa1b3c                mpeg2_mc
+ .rodata        0x01fa1b7c       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/slice.o
+ .rodata        0x01fa1b90       0x66 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_thread.o
+ *fill*         0x01fa1bf6        0x2 
+ .rodata.str1.4
+                0x01fa1bf8      0x671 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_thread.o
+                                  0x9 (size before relaxing)
+ *fill*         0x01fa2269        0x1 
+ .rodata        0x01fa226a       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/audio_thread.o
+ .rodata        0x01fa2282       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/disk_buf.o
+ .rodata.str1.4
+                0x01fa229e        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/disk_buf.o
+                                  0xa (size before relaxing)
+ .rodata.str1.4
+                0x01fa229e        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_settings.o
+                                0x252 (size before relaxing)
+ *fill*         0x01fa229e        0x2 
+ .rodata        0x01fa22a0      0x15c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_settings.o
+ .rodata        0x01fa23fc       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/stream_mgr.o
+ .rodata.str1.4
+                0x01fa242c        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/stream_mgr.o
+                                 0xf8 (size before relaxing)
+ .rodata.str1.4
+                0x01fa242c        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpegplayer.o
+                                 0x74 (size before relaxing)
+ .rodata        0x01fa242c       0x54 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpegplayer.o
+ .rodata        0x01fa2480       0x40 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_parser.o
+ .rodata.str1.4
+                0x01fa24c0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_misc.o
+                                 0x18 (size before relaxing)
+ .rodata        0x01fa24c0      0x144 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(frame.o)
+ .rodata        0x01fa2604      0x132 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer12.o)
+ *fill*         0x01fa2736        0x2 
+ .rodata        0x01fa2738     0x846e /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer3.o)
+ .rodata.str1.4
+                0x01faaba6        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(stream.o)
+                                0x237 (size before relaxing)
+ .rodata        0x01faaba6       0x3e /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(stream.o)
+ .rodata        0x01faabe4      0x200 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(bit.o)
+ .rodata        0x01faade4      0x108 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(huffman.o)
+                0x01faade4                mad_huff_pair_table
+                0x01faaee4                mad_huff_quad_table
+ .rodata.get_cfg_filename.str1.4
+                0x01faaeec        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(configfile.o)
+                                 0x13 (size before relaxing)
+ .rodata.configfile_save.str1.4
+                0x01faaeec        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(configfile.o)
+                                 0x28 (size before relaxing)
+ .rodata.configfile_save
+                0x01faaeec        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(configfile.o)
+ .rodata.configfile_load.str1.4
+                0x01faaef0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(configfile.o)
+                                  0xd (size before relaxing)
+ .rodata.configfile_load
+                0x01faaef0        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(configfile.o)
+ .rodata.colorindex
+                0x01faaef4        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_core.o)
+ .rodata.bmpheader
+                0x01faaef8       0x36 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_core.o)
+ *fill*         0x01faaf2e        0x2 
+ .rodata.lcdlinear
+                0x01faaf30      0x100 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_core.o)
+ .rodata.grey_mono_bitmap_part
+                0x01fab030        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .rodata._grey_pixelfuncs
+                0x01fab034       0x20 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+                0x01fab034                _grey_pixelfuncs
+ .rodata        0x01fab054       0x3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_8x8x1.o)
+                0x01fab054                bm_mpegplayer_status_icons_8x8x1
+                0x01fab068                mpegplayer_status_icons_8x8x1
+ .rodata        0x01fab090       0x8c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_12x12x1.o)
+                0x01fab090                bm_mpegplayer_status_icons_12x12x1
+                0x01fab0a4                mpegplayer_status_icons_12x12x1
+ .rodata        0x01fab11c       0xb4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_16x16x1.o)
+                0x01fab11c                bm_mpegplayer_status_icons_16x16x1
+                0x01fab130                mpegplayer_status_icons_16x16x1
+
+.ARM.exidx      0x01fab1d0        0x8
+ .ARM.exidx     0x01fab1d0        0x8 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+
+.rel.dyn        0x01fab1d8        0x0
+ .rel.iplt      0x01fab1d8        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/decode.o
+
+.data           0x01fab1d8      0x17c
+ *(.data*)
+ .data          0x01fab1d8      0x178 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_settings.o
+ .data          0x01fab350        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                0x01fab350                rb
+
+.igot.plt       0x01fab354        0x0
+ .igot.plt      0x01fab354        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/decode.o
+
+.ncdata         0x11fab354        0xc load address 0x01fab354
+                0x11fab360                        . = ALIGN (0x10)
+ *fill*         0x11fab354        0xc 
+ *(.ncdata*)
+                0x11fab360                        . = ALIGN (0x10)
+                0x01fab360                        bssaddr = (. - 0x10000000)
+                0x01fab360                        iramcopy = (. - 0x10000000)
+
+/DISCARD/
+ *(.eh_frame)
+
+.bss            0x01fab360     0x595c
+                0x01fab360                        plugin_bss_start = .
+                0x01fab360                        _plugin_bss_start = .
+ *(.bss*)
+ .bss           0x01fab360        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/alloc.o
+ *fill*         0x01fab36c        0x4 
+ .bss           0x01fab370       0x50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_out_rockbox.o
+ .bss           0x01fab3c0      0x414 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/pcm_output.o
+ .bss           0x01fab7d4     0x4120 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/audio_thread.o
+                0x01fab7d4                audio_queue
+                0x01fad4f4                sbsample
+ .bss           0x01faf8f4      0x814 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/disk_buf.o
+ .bss           0x01fb0108      0x178 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_settings.o
+                0x01fb0108                settings
+ .bss           0x01fb0280      0x800 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/stream_mgr.o
+ .bss           0x01fb0a80      0x1b4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpegplayer.o
+ .bss           0x01fb0c34        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_misc.o
+ .bss           0x01fb0c38       0x60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+ .bss._grey_default_vp
+                0x01fb0c98       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+                0x01fb0c98                _grey_default_vp
+ *(COMMON)
+                0x01fb0cbc                        . = ALIGN (0x4)
+
+.ncbss          0x11fb0cbc      0x5c4 load address 0x01fb0cbc
+                0x11fb0cc0                        . = ALIGN (0x10)
+ *fill*         0x11fb0cbc        0x4 
+ *(.ncbss*)
+ .ncbss         0x11fb0cc0       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/alloc.o
+ .ncbss         0x11fb0cd0       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_out_rockbox.o
+ .ncbss         0x11fb0ce8       0xf8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_thread.o
+ .ncbss         0x11fb0de0       0xf0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/audio_thread.o
+ .ncbss         0x11fb0ed0      0x158 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/disk_buf.o
+                0x11fb0ed0                disk_buf
+ .ncbss         0x11fb1028      0x170 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/stream_mgr.o
+                0x11fb1028                stream_mgr
+ .ncbss         0x11fb1198       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpegplayer.o
+ .ncbss         0x11fb11bc       0xc4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_parser.o
+                0x11fb11bc                str_parser
+                0x11fb1280                        . = ALIGN (0x10)
+                0x01fb1280                        pluginendaddr = (. - 0x10000000)
+
+.pluginend      0x01fb1280        0x0
+                0x01fb1280                        _plugin_end_addr = .
+                0x01fb1280                        plugin_end_addr = .
+
+.iram           0x4000c000     0x27f0 load address 0x01fab360
+                0x4000c000                        iramstart = .
+ *(.icode)
+ .icode         0x4000c000       0x80 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(bit.o)
+                0x4000c000                mad_bit_read
+ *(.irodata)
+ .irodata       0x4000c080      0xa20 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/slice.o
+ .irodata       0x4000caa0      0x204 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer12.o)
+ *fill*         0x4000cca4        0xc 
+ .irodata       0x4000ccb0      0x120 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer3.o)
+                0x4000ccb0                root_table
+                0x4000ccd0                window_s
+                0x4000cd00                imdct_s
+                0x4000cd90                ca
+                0x4000cdb0                cs
+ .irodata       0x4000cdd0      0x880 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(synth.o)
+ .irodata       0x4000d650     0x1120 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(huffman.o)
+ *(.idata)
+ .idata         0x4000e770       0x80 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/header.o
+                0x4000e770                mpeg2_scan_alt
+                0x4000e7b0                mpeg2_scan_norm
+                0x4000e7f0                        iramend = .
+
+.ibss           0x4000e7f0     0x473c load address 0x01fadb50
+                0x4000e7f0                        iedata = .
+ *(.ibss)
+ .ibss          0x4000e7f0       0x80 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/decode.o
+ .ibss          0x4000e870     0x1034 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_thread.o
+                0x4000e870                video_str
+ .ibss          0x4000f8a4       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/pcm_output.o
+ *fill*         0x4000f8c8        0x8 
+ .ibss          0x4000f8d0     0x3500 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/audio_thread.o
+                0x4000f970                audio_str
+ .ibss          0x40012dd0        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/disk_buf.o
+ .ibss          0x40012ddc      0x150 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/stream_mgr.o
+                0x40012ddc                _grey_info
+                0x40012f2c                        . = ALIGN (0x4)
+                0x40012f2c                        iend = .
+                0x01fb1280                        loadendaddr = MAX (plugin_end_addr, (LOADADDR (.iram) + SIZEOF (.iram)))
+
+.pluginloadend  0x01fb1280        0x0
+                0x01fb1280                        _plugin_load_end_addr = .
+                0x01fb1280                        plugin_load_end_addr = .
+
+.comment        0x00000000       0x12
+ *(.comment)
+ .comment       0x00000000       0x12 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/decode.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/header.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/idct.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/motion_comp.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/slice.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/motion_comp_arm_c.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/alloc.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_out_rockbox.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_thread.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/pcm_output.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/audio_thread.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/disk_buf.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_settings.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/stream_mgr.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpegplayer.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_parser.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_misc.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(frame.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer12.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer3.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(stream.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(synth.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(bit.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(huffman.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(configfile.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_core.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_8x8x1.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_12x12x1.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_16x16x1.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+                                 0x13 (size before relaxing)
+OUTPUT(/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpegplayer.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x28
+ .ARM.attributes
+                0x00000000       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/decode.o
+ .ARM.attributes
+                0x0000002a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/header.o
+ .ARM.attributes
+                0x00000054       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/idct.o
+ .ARM.attributes
+                0x0000007e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/motion_comp.o
+ .ARM.attributes
+                0x000000a8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/slice.o
+ .ARM.attributes
+                0x000000d2       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/idct_arm.o
+ .ARM.attributes
+                0x000000ec       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/motion_comp_arm_c.o
+ .ARM.attributes
+                0x00000116       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/libmpeg2/motion_comp_arm_s.o
+ .ARM.attributes
+                0x00000130       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/alloc.o
+ .ARM.attributes
+                0x0000015a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_out_rockbox.o
+ .ARM.attributes
+                0x00000184       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/video_thread.o
+ .ARM.attributes
+                0x000001ae       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/pcm_output.o
+ .ARM.attributes
+                0x000001d8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/audio_thread.o
+ .ARM.attributes
+                0x00000202       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/disk_buf.o
+ .ARM.attributes
+                0x0000022c       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_settings.o
+ .ARM.attributes
+                0x00000256       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/stream_mgr.o
+ .ARM.attributes
+                0x00000280       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpegplayer.o
+ .ARM.attributes
+                0x000002aa       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_parser.o
+ .ARM.attributes
+                0x000002d4       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/mpegplayer/mpeg_misc.o
+ .ARM.attributes
+                0x000002fe       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+ .ARM.attributes
+                0x00000328       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(frame.o)
+ .ARM.attributes
+                0x00000352       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer12.o)
+ .ARM.attributes
+                0x0000037c       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(layer3.o)
+ .ARM.attributes
+                0x000003a6       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(stream.o)
+ .ARM.attributes
+                0x000003d0       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(synth.o)
+ .ARM.attributes
+                0x000003fa       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(imdct_l_arm.o)
+ .ARM.attributes
+                0x00000414       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(synth_full_arm.o)
+ .ARM.attributes
+                0x0000042e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(bit.o)
+ .ARM.attributes
+                0x00000458       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libmad-mpeg.a(huffman.o)
+ .ARM.attributes
+                0x00000482       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .ARM.attributes
+                0x000004ac       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+ .ARM.attributes
+                0x000004d6       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(configfile.o)
+ .ARM.attributes
+                0x00000500       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_core.o)
+ .ARM.attributes
+                0x0000052a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_draw.o)
+ .ARM.attributes
+                0x00000554       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(grey_parm.o)
+ .ARM.attributes
+                0x0000057e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_8x8x1.o)
+ .ARM.attributes
+                0x000005a8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_12x12x1.o)
+ .ARM.attributes
+                0x000005d2       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a(mpegplayer_status_icons_16x16x1.o)
+ .ARM.attributes
+                0x000005fc       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+ .ARM.attributes
+                0x00000616       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a(fixedpoint.o)
+ .ARM.attributes
+                0x00000640       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x0000065c       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x00000678       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x00000694       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .ARM.attributes
+                0x000006b0       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+ .ARM.attributes
+                0x000006cc       0x2a /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x000006f6       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+
+.debug_frame    0x00000000       0xac
+ .debug_frame   0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_frame   0x00000020       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_frame   0x00000040       0x2c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+ .debug_frame   0x0000006c       0x40 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+
+.debug_line     0x00000000      0x38b
+ .debug_line    0x00000000       0x67 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_line    0x00000067       0x73 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_line    0x000000da       0x4a /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_line    0x00000124       0x57 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .debug_line    0x0000017b       0x4e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+ .debug_line    0x000001c9      0x16e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_line    0x00000337       0x54 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+
+.debug_line_str
+                0x00000000       0x9b
+ .debug_line_str
+                0x00000000       0x9b /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x0000009b        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x0000009b        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x0000009b        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x0000009b        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+                                 0x8f (size before relaxing)
+ .debug_line_str
+                0x0000009b        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+                                 0x93 (size before relaxing)
+
+.debug_info     0x00000000      0x4da
+ .debug_info    0x00000000       0x3e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_info    0x0000003e       0x3e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_info    0x0000007c       0x3c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_info    0x000000b8       0x31 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .debug_info    0x000000e9       0x24 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+ .debug_info    0x0000010d      0x39c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_info    0x000004a9       0x31 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+
+.debug_abbrev   0x00000000      0x200
+ .debug_abbrev  0x00000000       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_abbrev  0x00000028       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_abbrev  0x00000050       0x26 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_abbrev  0x00000076       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .debug_abbrev  0x0000009e       0x14 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+ .debug_abbrev  0x000000b2      0x126 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_abbrev  0x000001d8       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+
+.debug_aranges  0x00000000       0xe0
+ .debug_aranges
+                0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_aranges
+                0x00000020       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_aranges
+                0x00000040       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_aranges
+                0x00000060       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .debug_aranges
+                0x00000080       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+ .debug_aranges
+                0x000000a0       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_aranges
+                0x000000c0       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+
+.debug_str      0x00000000      0x6a5
+ .debug_str     0x00000000      0x6a5 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                                 0xbc (size before relaxing)
+ .debug_str     0x000006a5        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                                 0xba (size before relaxing)
+ .debug_str     0x000006a5        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0xbd (size before relaxing)
+ .debug_str     0x000006a5        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+                                 0xaa (size before relaxing)
+ .debug_str     0x000006a5        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_uldivmod.o)
+                                 0x9d (size before relaxing)
+ .debug_str     0x000006a5        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+                                0x61f (size before relaxing)
+ .debug_str     0x000006a5        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+                                 0xaa (size before relaxing)
+
+.debug_loclists
+                0x00000000      0x16d
+ .debug_loclists
+                0x00000000      0x16d /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)

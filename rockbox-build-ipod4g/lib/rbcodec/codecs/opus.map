@@ -1,0 +1,1163 @@
+Archive member included to satisfy reference by file (symbol)
+
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_decoder.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/opus.o (opus_decoder_create)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_header.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/opus.o (opus_header_parse)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(framing.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/opus.o (ogg_page_granulepos)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_decoder.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_decoder.o) (celt_decoder_get_size)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_lpc.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_decoder.o) (_celt_lpc)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entcode.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_decoder.o) (ec_tell_frac)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entdec.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_decoder.o) (ec_dec_init)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(mathops.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_decoder.o) (celt_sqrt)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(mdct.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_decoder.o) (clt_mdct_backward)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(modes.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_decoder.o) (opus_custom_mode_create)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(pitch.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_decoder.o) (pitch_downsample)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(quant_bands.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_decoder.o) (unquant_coarse_energy)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(rate.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_decoder.o) (compute_allocation)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(vq.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_decoder.o) (renormalise_vector)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(dec_API.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_decoder.o) (silk_Get_Decoder_Size)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_frame.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(dec_API.o) (silk_decode_frame)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_indices.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(dec_API.o) (silk_decode_indices)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_parameters.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_frame.o) (silk_decode_parameters)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_pitch.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_parameters.o) (silk_decode_pitch)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_pulses.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(dec_API.o) (silk_decode_pulses)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decoder_set_fs.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(dec_API.o) (silk_decoder_set_fs)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(gain_quant.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_parameters.o) (silk_gains_dequant)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(init_decoder.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(dec_API.o) (silk_init_decoder)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(log2lin.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(gain_quant.o) (silk_log2lin)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF2A.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_parameters.o) (silk_NLSF2A)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_decode.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_parameters.o) (silk_NLSF_decode)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_stabilize.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_decode.o) (silk_NLSF_stabilize)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_unpack.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_indices.o) (silk_NLSF_unpack)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_VQ_weights_laroia.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_decode.o) (silk_NLSF_VQ_weights_laroia)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(pitch_est_tables.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_pitch.o) (silk_CB_lags_stage3)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(PLC.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(init_decoder.o) (silk_PLC_Reset)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decoder_set_fs.o) (silk_resampler_init)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_down_FIR.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler.o) (silk_resampler_private_down_FIR)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_IIR_FIR.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler.o) (silk_resampler_private_IIR_FIR)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_up2_HQ.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_IIR_FIR.o) (silk_resampler_private_up2_HQ)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_rom.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_IIR_FIR.o) (silk_resampler_frac_FIR_12)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(shell_coder.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_pulses.o) (silk_shell_decoder)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(sort.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_stabilize.o) (silk_insertion_sort_increasing_all_values_int16)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(stereo_decode_pred.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(dec_API.o) (silk_stereo_decode_pred)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(stereo_MS_to_LR.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(dec_API.o) (silk_stereo_MS_to_LR)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(sum_sqr_shift.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(PLC.o) (silk_sum_sqr_shift)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(table_LSF_cos.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF2A.o) (silk_LSFCosTab_FIX_Q12)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_gain.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_indices.o) (silk_delta_gain_iCDF)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_LTP.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_parameters.o) (silk_LTP_vq_ptrs_Q7)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_NLSF_CB_NB_MB.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decoder_set_fs.o) (silk_NLSF_CB_NB_MB)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_NLSF_CB_WB.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decoder_set_fs.o) (silk_NLSF_CB_WB)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_other.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_indices.o) (silk_NLSF_EXT_iCDF)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_pitch_lag.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decoder_set_fs.o) (silk_pitch_contour_10_ms_NB_iCDF)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_pulses_per_block.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(shell_coder.o) (silk_shell_code_table_offsets)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_decoder.o) (opus_packet_get_samples_per_frame)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bands.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_decoder.o) (celt_lcg_rand)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_decoder.o) (resampling_factor)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(cwrs.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(vq.o) (encode_pulses)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entenc.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bands.o) (ec_encode)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(kiss_fft.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(mdct.o) (opus_fft_impl)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(laplace.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(quant_bands.o) (ec_laplace_encode)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bwexpander_32.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF2A.o) (silk_bwexpander_32)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bwexpander.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_parameters.o) (silk_bwexpander)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(CNG.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(init_decoder.o) (silk_CNG_Reset)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(code_signs.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_pulses.o) (silk_decode_signs)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_core.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_frame.o) (silk_decode_core)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(LPC_analysis_filter.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(PLC.o) (silk_LPC_analysis_filter)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(LPC_inv_pred_gain.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF2A.o) (silk_LPC_inverse_pred_gain)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_AR2.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_down_FIR.o) (silk_resampler_private_AR2)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/opus.o (destroy_memory_pool)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/opus.o (codec_set_replaygain)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entdec.o) (__aeabi_uidiv)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_decoder.o) (__aeabi_idiv)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_decoder.o) (__clzsi2)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/opus.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/opus.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/codec_crt0.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_decoder.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_decoder.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_header.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_header.o)
+ .rodata        0x00000000      0x100 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_header.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(framing.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(framing.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_decoder.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_decoder.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_lpc.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_lpc.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entcode.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entcode.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entdec.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entdec.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(mathops.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(mathops.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(mdct.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(mdct.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(modes.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(modes.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(pitch.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(pitch.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(quant_bands.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(quant_bands.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(rate.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(rate.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(vq.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(vq.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(dec_API.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(dec_API.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_frame.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_frame.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_indices.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_indices.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_parameters.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_parameters.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_pitch.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_pitch.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_pulses.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_pulses.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decoder_set_fs.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decoder_set_fs.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(gain_quant.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(gain_quant.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(init_decoder.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(init_decoder.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(log2lin.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(log2lin.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF2A.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF2A.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_decode.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_decode.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_stabilize.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_stabilize.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_unpack.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_unpack.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_VQ_weights_laroia.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_VQ_weights_laroia.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(pitch_est_tables.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(pitch_est_tables.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(pitch_est_tables.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(PLC.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(PLC.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_down_FIR.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_down_FIR.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_IIR_FIR.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_IIR_FIR.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_up2_HQ.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_up2_HQ.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_rom.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_rom.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_rom.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(shell_coder.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(shell_coder.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(sort.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(sort.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(stereo_decode_pred.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(stereo_decode_pred.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(stereo_MS_to_LR.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(stereo_MS_to_LR.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(sum_sqr_shift.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(sum_sqr_shift.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(table_LSF_cos.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(table_LSF_cos.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(table_LSF_cos.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_gain.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_gain.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_gain.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_LTP.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_LTP.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_LTP.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_NLSF_CB_NB_MB.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_NLSF_CB_NB_MB.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_NLSF_CB_NB_MB.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_NLSF_CB_WB.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_NLSF_CB_WB.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_NLSF_CB_WB.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_other.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_other.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_other.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_pitch_lag.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_pitch_lag.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_pitch_lag.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_pulses_per_block.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_pulses_per_block.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_pulses_per_block.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bands.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bands.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(cwrs.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(cwrs.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entenc.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entenc.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(kiss_fft.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(kiss_fft.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(laplace.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(laplace.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bwexpander_32.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bwexpander_32.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bwexpander.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bwexpander.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(CNG.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(CNG.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(code_signs.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(code_signs.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_core.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_core.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(LPC_analysis_filter.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(LPC_analysis_filter.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(LPC_inv_pred_gain.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(LPC_inv_pred_gain.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_AR2.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_AR2.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ .text.get_used_size
+                0x00000000        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ .text.get_max_size
+                0x00000000        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ .text.calloc_ex
+                0x00000000       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ .text.tlsf_calloc
+                0x00000000       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .bss           0x00000000        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.codec_init
+                0x00000000       0x40 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.codec_malloc
+                0x00000000       0x40 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.codec_calloc
+                0x00000000       0x48 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.codec_free
+                0x00000000        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.codec_realloc
+                0x00000000       0x50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.codec_strlen
+                0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.strcpy   0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.strcat   0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.strcmp   0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.qsort    0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .irodata       0x00000000      0x200 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PLUGIN_RAM       0x01e80000         0x00100000
+PLUGIN_IRAM      0x4000c000         0x0000c000
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/opus.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/codec_crt0.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a
+LOAD /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a
+
+.header         0x01e80000       0x1c
+                0x01e80000                        _plugin_start_addr = .
+                0x01e80000                        plugin_start_addr = .
+ *(.header)
+ .header        0x01e80000       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/opus.o
+                0x01e80000                __header
+
+.text           0x01e8001c    0x18684
+ *(.text*)
+ .text          0x01e8001c      0xa14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/opus.o
+                0x01e80118                codec_run
+                0x01e80a28                codec_main
+ .text          0x01e80a30       0xf8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/codec_crt0.o
+                0x01e80a30                _start
+                0x01e80a38                codec_start
+                0x01e80b14                __div0
+ .text          0x01e80b28     0x1ba0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_decoder.o)
+                0x01e81be4                opus_decoder_get_size
+                0x01e81c48                opus_decoder_init
+                0x01e81dc0                opus_decoder_create
+                0x01e81f40                opus_decode_native
+                0x01e822d0                opus_decode
+                0x01e82318                opus_decoder_ctl
+                0x01e824d0                opus_decoder_destroy
+                0x01e824e0                opus_packet_get_bandwidth
+                0x01e8253c                opus_packet_get_nb_channels
+                0x01e82550                opus_packet_get_nb_frames
+                0x01e825a0                opus_packet_get_nb_samples
+                0x01e82630                opus_decoder_get_nb_samples
+ .text          0x01e826c8      0x2e4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_header.o)
+                0x01e826c8                opus_header_parse
+                0x01e82878                opus_header_to_packet
+ .text          0x01e829ac     0x1520 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(framing.o)
+                0x01e82af8                ogg_page_version
+                0x01e82b04                ogg_page_continued
+                0x01e82b14                ogg_page_bos
+                0x01e82b24                ogg_page_eos
+                0x01e82b34                ogg_page_granulepos
+                0x01e82b7c                ogg_page_serialno
+                0x01e82ba0                ogg_page_pageno
+                0x01e82bc4                ogg_page_packets
+                0x01e82c00                ogg_stream_check
+                0x01e82c24                ogg_stream_clear
+                0x01e82c70                ogg_stream_init
+                0x01e82db4                ogg_stream_destroy
+                0x01e82dec                ogg_page_checksum_set
+                0x01e831e8                ogg_stream_iovecin
+                0x01e8344c                ogg_stream_packetin
+                0x01e83490                ogg_stream_flush
+                0x01e8349c                ogg_stream_flush_fill
+                0x01e834a8                ogg_stream_pageout
+                0x01e83500                ogg_stream_pageout_fill
+                0x01e83560                ogg_stream_eos
+                0x01e83584                ogg_sync_init
+                0x01e835b8                ogg_sync_clear
+                0x01e83608                ogg_sync_destroy
+                0x01e83664                ogg_sync_check
+                0x01e83670                ogg_sync_buffer
+                0x01e83780                ogg_sync_wrote
+                0x01e837b4                ogg_sync_pageseek
+                0x01e83918                ogg_sync_pageout
+                0x01e83980                ogg_stream_pagein
+                0x01e83d60                ogg_sync_reset
+                0x01e83d90                ogg_stream_reset
+                0x01e83df8                ogg_stream_reset_serialno
+                0x01e83e64                ogg_stream_packetout
+                0x01e83e84                ogg_stream_packetpeek
+                0x01e83ea4                ogg_packet_clear
+ .text          0x01e83ecc     0x2740 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_decoder.o)
+                0x01e850b0                celt_decoder_get_size
+                0x01e850f8                celt_decode_with_ec
+                0x01e862b8                opus_custom_decoder_ctl
+                0x01e8652c                celt_decoder_init
+ .text          0x01e8660c      0xe94 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_lpc.o)
+                0x01e86810                _celt_lpc
+                0x01e869fc                celt_fir
+                0x01e86d30                celt_iir
+                0x01e87018                _celt_autocorr
+ .text          0x01e874a0       0x50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entcode.o)
+                0x01e874a0                ec_tell_frac
+ .text          0x01e874f0      0x438 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entdec.o)
+                0x01e87574                ec_dec_init
+                0x01e875d0                ec_decode
+                0x01e8766c                ec_decode_bin
+                0x01e876b0                ec_dec_update
+                0x01e876ec                ec_dec_bit_logp
+                0x01e87728                ec_dec_icdf
+                0x01e87784                ec_dec_bits
+                0x01e87818                ec_dec_uint
+ .text          0x01e87928      0x4cc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(mathops.o)
+                0x01e87928                isqrt32
+                0x01e87974                celt_rsqrt_norm
+                0x01e87a08                celt_sqrt
+                0x01e87afc                celt_cos_norm
+                0x01e87c80                celt_rcp
+                0x01e87d60                frac_div32
+ .text          0x01e87df4      0x2e0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(mdct.o)
+                0x01e87df4                clt_mdct_backward
+ .text          0x01e880d4       0x70 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(modes.o)
+                0x01e880d4                opus_custom_mode_create
+ .text          0x01e88144      0xd28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(pitch.o)
+                0x01e882f8                pitch_downsample
+                0x01e886a8                celt_pitch_xcorr_c
+                0x01e88a08                pitch_search
+ .text          0x01e88e6c     0x1268 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(quant_bands.o)
+                0x01e89298                quant_coarse_energy
+                0x01e89800                quant_fine_energy
+                0x01e89914                quant_energy_finalise
+                0x01e89abc                unquant_coarse_energy
+                0x01e89cc4                unquant_fine_energy
+                0x01e89d58                unquant_energy_finalise
+                0x01e89ed0                amp2Log2
+ .text          0x01e8a0d4      0xf70 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(rate.o)
+                0x01e8a0d4                compute_allocation
+ .text          0x01e8b044      0xba0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(vq.o)
+                0x01e8b43c                alg_quant
+                0x01e8b7d0                alg_unquant
+                0x01e8b8ec                renormalise_vector
+                0x01e8b9c8                stereo_itheta
+ .text          0x01e8bbe4      0xc5c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(dec_API.o)
+                0x01e8bbe4                silk_Get_Decoder_Size
+                0x01e8bbfc                silk_InitDecoder
+                0x01e8bc44                silk_Decode
+ .text          0x01e8c840      0x1ac /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_frame.o)
+                0x01e8c840                silk_decode_frame
+ .text          0x01e8c9ec      0x3f8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_indices.o)
+                0x01e8c9ec                silk_decode_indices
+ .text          0x01e8cde4      0x240 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_parameters.o)
+                0x01e8cde4                silk_decode_parameters
+ .text          0x01e8d024      0x104 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_pitch.o)
+                0x01e8d024                silk_decode_pitch
+ .text          0x01e8d128      0x21c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_pulses.o)
+                0x01e8d128                silk_decode_pulses
+ .text          0x01e8d344      0x224 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decoder_set_fs.o)
+                0x01e8d344                silk_decoder_set_fs
+ .text          0x01e8d568       0xd0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(gain_quant.o)
+                0x01e8d568                silk_gains_dequant
+ .text          0x01e8d638       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(init_decoder.o)
+                0x01e8d638                silk_init_decoder
+ .text          0x01e8d67c       0x90 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(log2lin.o)
+                0x01e8d67c                silk_log2lin
+ .text          0x01e8d70c      0x49c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF2A.o)
+                0x01e8d70c                silk_NLSF2A
+ .text          0x01e8dba8      0x1a0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_decode.o)
+                0x01e8dba8                silk_NLSF_decode
+ .text          0x01e8dd48      0x2dc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_stabilize.o)
+                0x01e8dd48                silk_NLSF_stabilize
+ .text          0x01e8e024       0xb4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_unpack.o)
+                0x01e8e024                silk_NLSF_unpack
+ .text          0x01e8e0d8      0x124 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_VQ_weights_laroia.o)
+                0x01e8e0d8                silk_NLSF_VQ_weights_laroia
+ .text          0x01e8e1fc      0xe48 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(PLC.o)
+                0x01e8e1fc                silk_PLC_Reset
+                0x01e8e22c                silk_PLC
+                0x01e8ee48                silk_PLC_glue_frames
+ .text          0x01e8f044      0x48c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler.o)
+                0x01e8f044                silk_resampler_init
+                0x01e8f390                silk_resampler
+ .text          0x01e8f4d0      0x754 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_down_FIR.o)
+                0x01e8f4d0                silk_resampler_private_down_FIR
+ .text          0x01e8fc24      0x1c0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_IIR_FIR.o)
+                0x01e8fc24                silk_resampler_private_IIR_FIR
+ .text          0x01e8fde4      0x184 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_up2_HQ.o)
+                0x01e8fde4                silk_resampler_private_up2_HQ
+                0x01e8ff64                silk_resampler_private_up2_HQ_wrapper
+ .text          0x01e8ff68      0x430 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(shell_coder.o)
+                0x01e8ff68                silk_shell_decoder
+ .text          0x01e90398      0x1ac /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(sort.o)
+                0x01e90398                silk_insertion_sort_decreasing_int16
+                0x01e904ec                silk_insertion_sort_increasing_all_values_int16
+ .text          0x01e90544      0x140 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(stereo_decode_pred.o)
+                0x01e90544                silk_stereo_decode_pred
+                0x01e90660                silk_stereo_decode_mid_only
+ .text          0x01e90684      0x280 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(stereo_MS_to_LR.o)
+                0x01e90684                silk_stereo_MS_to_LR
+ .text          0x01e90904      0x124 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(sum_sqr_shift.o)
+                0x01e90904                silk_sum_sqr_shift
+ .text          0x01e90a28      0x52c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus.o)
+                0x01e90a28                opus_packet_get_samples_per_frame
+                0x01e90acc                opus_packet_parse_impl
+ .text          0x01e90f54     0x2f50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bands.o)
+                0x01e921e8                hysteresis_decision
+                0x01e92270                celt_lcg_rand
+                0x01e92288                denormalise_bands
+                0x01e92510                anti_collapse
+                0x01e929a0                haar1
+                0x01e930bc                quant_all_bands
+ .text          0x01e93ea4      0x5e8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt.o)
+                0x01e93ea4                resampling_factor
+                0x01e93f14                comb_filter
+                0x01e943e0                init_caps
+                0x01e9445c                opus_strerror
+                0x01e94480                opus_get_version_string
+ .text          0x01e9448c      0x35c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(cwrs.o)
+                0x01e9448c                encode_pulses
+                0x01e9458c                decode_pulses
+ .text          0x01e947e8      0x6dc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entenc.o)
+                0x01e94904                ec_enc_init
+                0x01e94950                ec_encode
+                0x01e94a24                ec_encode_bin
+                0x01e94a84                ec_enc_bit_logp
+                0x01e94aac                ec_enc_icdf
+                0x01e94b0c                ec_enc_bits
+                0x01e94bb0                ec_enc_uint
+                0x01e94c20                ec_enc_patch_initial_bits
+                0x01e94cac                ec_enc_shrink
+                0x01e94ce0                ec_enc_done
+ .text          0x01e94ec4      0xb3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(kiss_fft.o)
+                0x01e94ec4                opus_fft_impl
+ .text          0x01e95a00      0x1e8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(laplace.o)
+                0x01e95a00                ec_laplace_encode
+                0x01e95b10                ec_laplace_decode
+ .text          0x01e95be8       0x70 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bwexpander_32.o)
+                0x01e95be8                silk_bwexpander_32
+ .text          0x01e95c58       0x7c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bwexpander.o)
+                0x01e95c58                silk_bwexpander
+ .text          0x01e95cd4      0x6e0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(CNG.o)
+                0x01e95cd4                silk_CNG_Reset
+                0x01e95d40                silk_CNG
+ .text          0x01e963b4       0xd8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(code_signs.o)
+                0x01e963b4                silk_decode_signs
+ .text          0x01e9648c      0x914 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_core.o)
+                0x01e9648c                silk_decode_core
+ .text          0x01e96da0       0xbc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(LPC_analysis_filter.o)
+                0x01e96da0                silk_LPC_analysis_filter
+ .text          0x01e96e5c      0x23c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(LPC_inv_pred_gain.o)
+                0x01e96e5c                silk_LPC_inverse_pred_gain
+ .text          0x01e97098       0x68 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_AR2.o)
+                0x01e97098                silk_resampler_private_AR2
+ .text.get_new_area
+                0x01e97100        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                0x01e97100                get_new_area
+ .text.destroy_memory_pool
+                0x01e97108        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                0x01e97108                destroy_memory_pool
+ .text.free_ex  0x01e97114      0x370 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                0x01e97114                free_ex
+ .text.init_memory_pool
+                0x01e97484      0x10c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                0x01e97484                init_memory_pool
+ .text.add_new_area
+                0x01e97590      0x180 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                0x01e97590                add_new_area
+ .text.malloc_ex
+                0x01e97710      0x594 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                0x01e97710                malloc_ex
+ .text.tlsf_malloc
+                0x01e97ca4       0x6c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                0x01e97ca4                tlsf_malloc
+ .text.tlsf_free
+                0x01e97d10       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                0x01e97d10                tlsf_free
+ .text.realloc_ex
+                0x01e97d2c      0x594 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                0x01e97d2c                realloc_ex
+ .text.tlsf_realloc
+                0x01e982c0       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                0x01e982c0                tlsf_realloc
+ .text.codec_set_replaygain
+                0x01e982f0       0x54 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                0x01e982f0                codec_set_replaygain
+ .text.memcpy   0x01e98344       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                0x01e98344                memcpy
+ .text.memset   0x01e98368       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                0x01e98368                memset
+ .text.memcmp   0x01e9838c       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                0x01e9838c                memcmp
+ .text.memchr   0x01e983b0       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                0x01e983b0                memchr
+ .text.memmove  0x01e983d4       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                0x01e983d4                memmove
+ .text          0x01e983f8      0x114 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                0x01e983f8                __udivsi3
+                0x01e983f8                __aeabi_uidiv
+                0x01e984ec                __aeabi_uidivmod
+ .text          0x01e9850c      0x148 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                0x01e9850c                __aeabi_idiv
+                0x01e9850c                __divsi3
+                0x01e98634                __aeabi_idivmod
+ .text          0x01e98654        0x4 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                0x01e98654                __aeabi_ldiv0
+                0x01e98654                __aeabi_idiv0
+ .text          0x01e98658       0x48 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+                0x01e98658                __clzsi2
+ *(.glue_7)
+ .glue_7        0x01e986a0        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x01e986a0        0x0 linker stubs
+
+.vfp11_veneer   0x01e986a0        0x0
+ .vfp11_veneer  0x01e986a0        0x0 linker stubs
+
+.v4_bx          0x01e986a0        0x0
+ .v4_bx         0x01e986a0        0x0 linker stubs
+
+.iplt           0x01e986a0        0x0
+ .iplt          0x01e986a0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/opus.o
+
+.rodata         0x01e986a0     0x26cc
+ *(.rodata*)
+ .rodata        0x01e986a0       0x25 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_decoder.o)
+ *fill*         0x01e986c5        0x3 
+ .rodata.cst16  0x01e986c8       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_decoder.o)
+ .rodata.str1.4
+                0x01e986d8       0xd1 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_header.o)
+                                  0x9 (size before relaxing)
+ .rodata.str1.4
+                0x01e987a9        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(framing.o)
+                                  0x5 (size before relaxing)
+ *fill*         0x01e987a9        0x3 
+ .rodata        0x01e987ac      0x400 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(framing.o)
+ .rodata        0x01e98bac       0x27 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_decoder.o)
+ *fill*         0x01e98bd3        0x1 
+ .rodata        0x01e98bd4       0x20 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entcode.o)
+ .rodata        0x01e98bf4      0x81c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(modes.o)
+ .rodata        0x01e99410      0x17d /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(quant_bands.o)
+                0x01e99574                eMeans
+ *fill*         0x01e9958d        0x3 
+ .rodata        0x01e99590       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(rate.o)
+ .rodata        0x01e995a8        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(vq.o)
+ .rodata        0x01e995b4        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(dec_API.o)
+ .rodata        0x01e995c0       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF2A.o)
+ .rodata        0x01e995dc       0xf2 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(pitch_est_tables.o)
+                0x01e995dc                silk_nb_cbk_searchs_stage3
+                0x01e995e0                silk_Lag_range_stage3
+                0x01e995f8                silk_CB_lags_stage3
+                0x01e99680                silk_CB_lags_stage2
+                0x01e996ac                silk_Lag_range_stage3_10_ms
+                0x01e996b0                silk_CB_lags_stage3_10_ms
+                0x01e996c8                silk_CB_lags_stage2_10_ms
+ *fill*         0x01e996ce        0x2 
+ .rodata        0x01e996d0        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(PLC.o)
+ .rodata        0x01e996dc       0x1f /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler.o)
+ *fill*         0x01e996fb        0x1 
+ .rodata        0x01e996fc      0x162 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_rom.o)
+                0x01e996fc                silk_resampler_frac_FIR_12
+                0x01e9975c                silk_Resampler_2_3_COEFS_LQ
+                0x01e99768                silk_Resampler_1_6_COEFS
+                0x01e99790                silk_Resampler_1_4_COEFS
+                0x01e997b8                silk_Resampler_1_3_COEFS
+                0x01e997e0                silk_Resampler_1_2_COEFS
+                0x01e997fc                silk_Resampler_2_3_COEFS
+                0x01e99824                silk_Resampler_3_4_COEFS
+ *fill*         0x01e9985e        0x2 
+ .rodata        0x01e99860      0x102 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(table_LSF_cos.o)
+                0x01e99860                silk_LSFCosTab_FIX_Q12
+ *fill*         0x01e99962        0x2 
+ .rodata        0x01e99964       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_gain.o)
+                0x01e99964                silk_delta_gain_iCDF
+                0x01e99990                silk_gain_iCDF
+ .rodata        0x01e999a8      0x16b /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_LTP.o)
+                0x01e999a8                silk_LTP_vq_ptrs_Q7
+                0x01e99acc                silk_LTP_gain_iCDF_ptrs
+                0x01e99b10                silk_LTP_per_index_iCDF
+ *fill*         0x01e99b13        0x1 
+ .rodata        0x01e99b14      0x300 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_NLSF_CB_NB_MB.o)
+                0x01e99b14                silk_NLSF_CB_NB_MB
+ .rodata        0x01e99e14      0x438 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_NLSF_CB_WB.o)
+                0x01e99e14                silk_NLSF_CB_WB
+ .rodata        0x01e9a24c      0x178 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_other.o)
+                0x01e9a24c                silk_Transition_LP_A_Q28
+                0x01e9a274                silk_Transition_LP_B_Q28
+                0x01e9a2b0                silk_NLSF_EXT_iCDF
+                0x01e9a2b8                silk_uniform8_iCDF
+                0x01e9a2c0                silk_uniform6_iCDF
+                0x01e9a2c8                silk_uniform5_iCDF
+                0x01e9a2d0                silk_uniform4_iCDF
+                0x01e9a2d4                silk_uniform3_iCDF
+                0x01e9a2d8                silk_LTPScales_table_Q14
+                0x01e9a2e0                silk_Quantization_Offsets_Q10
+                0x01e9a2e8                silk_NLSF_interpolation_factor_iCDF
+                0x01e9a2f0                silk_type_offset_no_VAD_iCDF
+                0x01e9a2f4                silk_type_offset_VAD_iCDF
+                0x01e9a2f8                silk_LTPscale_iCDF
+                0x01e9a2fc                silk_lsb_iCDF
+                0x01e9a300                silk_LBRR_flags_iCDF_ptr
+                0x01e9a314                silk_stereo_only_code_mid_iCDF
+                0x01e9a318                silk_stereo_pred_joint_iCDF
+                0x01e9a334                silk_stereo_pred_quant_Q13
+                0x01e9a354                silk_SNR_table_Q1
+                0x01e9a364                silk_TargetRate_table_WB
+                0x01e9a384                silk_TargetRate_table_MB
+                0x01e9a3a4                silk_TargetRate_table_NB
+ .rodata        0x01e9a3c4       0x78 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_pitch_lag.o)
+                0x01e9a3c4                silk_pitch_contour_10_ms_NB_iCDF
+                0x01e9a3c8                silk_pitch_contour_10_ms_iCDF
+                0x01e9a3d4                silk_pitch_contour_NB_iCDF
+                0x01e9a3e0                silk_pitch_contour_iCDF
+                0x01e9a404                silk_pitch_delta_iCDF
+                0x01e9a41c                silk_pitch_lag_iCDF
+ .rodata        0x01e9a43c      0x424 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_pulses_per_block.o)
+                0x01e9a43c                silk_sign_iCDF
+                0x01e9a468                silk_shell_code_table_offsets
+                0x01e9a47c                silk_shell_code_table3
+                0x01e9a514                silk_shell_code_table2
+                0x01e9a5ac                silk_shell_code_table1
+                0x01e9a644                silk_shell_code_table0
+                0x01e9a6dc                silk_rate_levels_BITS_Q5
+                0x01e9a6f0                silk_rate_levels_iCDF
+                0x01e9a704                silk_pulses_per_block_BITS_Q5
+                0x01e9a7a8                silk_pulses_per_block_iCDF
+                0x01e9a85c                silk_max_pulses_table
+ .rodata        0x01e9a860       0xa8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bands.o)
+ .rodata.str1.4
+                0x01e9a908        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt.o)
+                                 0xbd (size before relaxing)
+ .rodata        0x01e9a908       0x54 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt.o)
+                0x01e9a93c                tf_select_table
+ .rodata        0x01e9a95c       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(kiss_fft.o)
+ .rodata        0x01e9a96c      0x400 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+
+.data           0x01e9ad6c        0x4
+ *(.data*)
+ .data          0x01e9ad6c        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/codec_crt0.o
+                0x01e9ad6c                ci
+
+.igot.plt       0x01e9ad70        0x0
+ .igot.plt      0x01e9ad70        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/opus.o
+
+.ncdata         0x11e9ad70        0x0 load address 0x01e9ad70
+                0x11e9ad70                        . = ALIGN (0x10)
+ *(.ncdata*)
+                0x11e9ad70                        . = ALIGN (0x10)
+                0x01e9ad70                        bssaddr = (. - 0x10000000)
+                0x01e9ad70                        iramcopy = (. - 0x10000000)
+
+/DISCARD/
+ *(.eh_frame)
+
+.bss            0x01e9ad70        0x4
+                0x01e9ad70                        plugin_bss_start = .
+                0x01e9ad70                        _plugin_bss_start = .
+ *(.bss*)
+ .bss           0x01e9ad70        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ *(COMMON)
+                0x01e9ad74                        . = ALIGN (0x4)
+
+.ncbss          0x11e9ad74        0xc load address 0x01e9ad74
+                0x11e9ad80                        . = ALIGN (0x10)
+ *fill*         0x11e9ad74        0xc 
+ *(.ncbss*)
+                0x11e9ad80                        . = ALIGN (0x10)
+                0x01e9ad80                        pluginendaddr = (. - 0x10000000)
+
+.pluginend      0x01e9ad80        0x0
+                0x01e9ad80                        _plugin_end_addr = .
+                0x01e9ad80                        plugin_end_addr = .
+
+.iram           0x4000c000     0x3114 load address 0x01e9ad70
+                0x4000c000                        iramstart = .
+ *(.icode)
+ *(.irodata)
+ .irodata       0x4000c000      0x204 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entcode.o)
+                0x4000c000                SMALL_DIV_TABLE
+ .irodata       0x4000c204     0x1af4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(modes.o)
+ .irodata       0x4000dcf8     0x141c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(cwrs.o)
+ *(.idata)
+                0x4000f114                        iramend = .
+
+.rel.dyn        0x4000f114        0x0 load address 0x01e9de84
+ .rel.iplt      0x4000f114        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/opus.o
+
+.ibss           0x4000f120     0x67ac load address 0x01e9de90
+                0x4000f120                        iedata = .
+ *(.ibss)
+ .ibss          0x4000f120     0x67ac /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_decoder.o)
+                0x400158cc                        . = ALIGN (0x4)
+                0x400158cc                        iend = .
+                0x01e9de84                        loadendaddr = MAX (plugin_end_addr, (LOADADDR (.iram) + SIZEOF (.iram)))
+
+.pluginloadend  0x01e9de84        0x0
+                0x01e9de84                        _plugin_load_end_addr = .
+                0x01e9de84                        plugin_load_end_addr = .
+
+.comment        0x00000000       0x12
+ *(.comment)
+ .comment       0x00000000       0x12 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/opus.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/codec_crt0.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_decoder.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_header.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(framing.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_decoder.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_lpc.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entcode.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entdec.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(mathops.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(mdct.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(modes.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(pitch.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(quant_bands.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(rate.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(vq.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(dec_API.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_frame.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_indices.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_parameters.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_pitch.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_pulses.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decoder_set_fs.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(gain_quant.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(init_decoder.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(log2lin.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF2A.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_decode.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_stabilize.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_unpack.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_VQ_weights_laroia.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(pitch_est_tables.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(PLC.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_down_FIR.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_IIR_FIR.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_up2_HQ.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_rom.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(shell_coder.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(sort.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(stereo_decode_pred.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(stereo_MS_to_LR.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(sum_sqr_shift.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(table_LSF_cos.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_gain.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_LTP.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_NLSF_CB_NB_MB.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_NLSF_CB_WB.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_other.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_pitch_lag.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_pulses_per_block.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bands.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(cwrs.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entenc.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(kiss_fft.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(laplace.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bwexpander_32.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bwexpander.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(CNG.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(code_signs.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_core.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(LPC_analysis_filter.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(LPC_inv_pred_gain.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_AR2.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                                 0x13 (size before relaxing)
+OUTPUT(/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/opus.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2a
+ .ARM.attributes
+                0x00000000       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/opus.o
+ .ARM.attributes
+                0x0000002a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/codec_crt0.o
+ .ARM.attributes
+                0x00000054       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_decoder.o)
+ .ARM.attributes
+                0x0000007e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus_header.o)
+ .ARM.attributes
+                0x000000a8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(framing.o)
+ .ARM.attributes
+                0x000000d2       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_decoder.o)
+ .ARM.attributes
+                0x000000fc       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt_lpc.o)
+ .ARM.attributes
+                0x00000126       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entcode.o)
+ .ARM.attributes
+                0x00000150       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entdec.o)
+ .ARM.attributes
+                0x0000017a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(mathops.o)
+ .ARM.attributes
+                0x000001a4       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(mdct.o)
+ .ARM.attributes
+                0x000001ce       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(modes.o)
+ .ARM.attributes
+                0x000001f8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(pitch.o)
+ .ARM.attributes
+                0x00000222       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(quant_bands.o)
+ .ARM.attributes
+                0x0000024c       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(rate.o)
+ .ARM.attributes
+                0x00000276       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(vq.o)
+ .ARM.attributes
+                0x000002a0       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(dec_API.o)
+ .ARM.attributes
+                0x000002ca       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_frame.o)
+ .ARM.attributes
+                0x000002f4       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_indices.o)
+ .ARM.attributes
+                0x0000031e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_parameters.o)
+ .ARM.attributes
+                0x00000348       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_pitch.o)
+ .ARM.attributes
+                0x00000372       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_pulses.o)
+ .ARM.attributes
+                0x0000039c       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decoder_set_fs.o)
+ .ARM.attributes
+                0x000003c6       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(gain_quant.o)
+ .ARM.attributes
+                0x000003f0       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(init_decoder.o)
+ .ARM.attributes
+                0x0000041a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(log2lin.o)
+ .ARM.attributes
+                0x00000444       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF2A.o)
+ .ARM.attributes
+                0x0000046e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_decode.o)
+ .ARM.attributes
+                0x00000498       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_stabilize.o)
+ .ARM.attributes
+                0x000004c2       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_unpack.o)
+ .ARM.attributes
+                0x000004ec       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(NLSF_VQ_weights_laroia.o)
+ .ARM.attributes
+                0x00000516       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(pitch_est_tables.o)
+ .ARM.attributes
+                0x00000540       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(PLC.o)
+ .ARM.attributes
+                0x0000056a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler.o)
+ .ARM.attributes
+                0x00000594       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_down_FIR.o)
+ .ARM.attributes
+                0x000005be       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_IIR_FIR.o)
+ .ARM.attributes
+                0x000005e8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_up2_HQ.o)
+ .ARM.attributes
+                0x00000612       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_rom.o)
+ .ARM.attributes
+                0x0000063c       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(shell_coder.o)
+ .ARM.attributes
+                0x00000666       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(sort.o)
+ .ARM.attributes
+                0x00000690       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(stereo_decode_pred.o)
+ .ARM.attributes
+                0x000006ba       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(stereo_MS_to_LR.o)
+ .ARM.attributes
+                0x000006e4       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(sum_sqr_shift.o)
+ .ARM.attributes
+                0x0000070e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(table_LSF_cos.o)
+ .ARM.attributes
+                0x00000738       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_gain.o)
+ .ARM.attributes
+                0x00000762       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_LTP.o)
+ .ARM.attributes
+                0x0000078c       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_NLSF_CB_NB_MB.o)
+ .ARM.attributes
+                0x000007b6       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_NLSF_CB_WB.o)
+ .ARM.attributes
+                0x000007e0       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_other.o)
+ .ARM.attributes
+                0x0000080a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_pitch_lag.o)
+ .ARM.attributes
+                0x00000834       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(tables_pulses_per_block.o)
+ .ARM.attributes
+                0x0000085e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(opus.o)
+ .ARM.attributes
+                0x00000888       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bands.o)
+ .ARM.attributes
+                0x000008b2       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(celt.o)
+ .ARM.attributes
+                0x000008dc       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(cwrs.o)
+ .ARM.attributes
+                0x00000906       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(entenc.o)
+ .ARM.attributes
+                0x00000930       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(kiss_fft.o)
+ .ARM.attributes
+                0x0000095a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(laplace.o)
+ .ARM.attributes
+                0x00000984       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bwexpander_32.o)
+ .ARM.attributes
+                0x000009ae       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(bwexpander.o)
+ .ARM.attributes
+                0x000009d8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(CNG.o)
+ .ARM.attributes
+                0x00000a02       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(code_signs.o)
+ .ARM.attributes
+                0x00000a2c       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(decode_core.o)
+ .ARM.attributes
+                0x00000a56       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(LPC_analysis_filter.o)
+ .ARM.attributes
+                0x00000a80       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(LPC_inv_pred_gain.o)
+ .ARM.attributes
+                0x00000aaa       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libopus.a(resampler_private_AR2.o)
+ .ARM.attributes
+                0x00000ad4       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ .ARM.attributes
+                0x00000afe       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .ARM.attributes
+                0x00000b28       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x00000b44       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x00000b60       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x00000b7c       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+
+.debug_frame    0x00000000       0x40
+ .debug_frame   0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_frame   0x00000020       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+
+.debug_line     0x00000000      0x17b
+ .debug_line    0x00000000       0x67 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_line    0x00000067       0x73 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_line    0x000000da       0x4a /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_line    0x00000124       0x57 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+
+.debug_line_str
+                0x00000000       0x93
+ .debug_line_str
+                0x00000000       0x93 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_line_str
+                0x00000093        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x00000093        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x00000093        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+                                 0x93 (size before relaxing)
+
+.debug_info     0x00000000       0xe9
+ .debug_info    0x00000000       0x3e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_info    0x0000003e       0x3e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_info    0x0000007c       0x3c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_info    0x000000b8       0x31 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+
+.debug_abbrev   0x00000000       0x9e
+ .debug_abbrev  0x00000000       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_abbrev  0x00000028       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_abbrev  0x00000050       0x26 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_abbrev  0x00000076       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+
+.debug_aranges  0x00000000       0x80
+ .debug_aranges
+                0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_aranges
+                0x00000020       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_aranges
+                0x00000040       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_aranges
+                0x00000060       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+
+.debug_str      0x00000000       0xfa
+ .debug_str     0x00000000       0xfa /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                                 0xbc (size before relaxing)
+ .debug_str     0x000000fa        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                                 0xba (size before relaxing)
+ .debug_str     0x000000fa        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0xbd (size before relaxing)
+ .debug_str     0x000000fa        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+                                 0xaa (size before relaxing)

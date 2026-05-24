@@ -1,0 +1,1164 @@
+Archive member included to satisfy reference by file (symbol)
+
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib.o (tlsf_malloc)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lauxlib.o (memcpy)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(pluginlib_actions.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib.o (pluginlib_getaction)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib.o (backlight_force_on)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(strncpy.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lobject.o (strncpy)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldo.o (setjmp)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldf3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmathlib.o (__aeabi_dmul)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmem.o (__aeabi_uidiv)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lcode.o (__aeabi_idiv)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_addsubdf3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmathlib.o (__aeabi_i2d)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldivdf3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmathlib.o (__aeabi_ddiv)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_fixdfsi.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmathlib.o (__aeabi_d2iz)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lauxlib.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lauxlib.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lapi.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lapi.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lbaselib.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lbaselib.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lbitlib.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lbitlib.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lcode.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lcode.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldebug.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldebug.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldo.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldo.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldump.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldump.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lfunc.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lfunc.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lgc.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lgc.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/liolib.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/liolib.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/llex.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/llex.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmathlib.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmathlib.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmem.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmem.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/loadlib.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/loadlib.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lobject.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lobject.o
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lopcodes.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lopcodes.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lopcodes.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/loslib.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/loslib.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lparser.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lparser.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstate.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstate.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstring.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstring.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstrlib.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstrlib.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltable.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltable.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltablib.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltablib.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltm.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltm.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lundump.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lundump.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lvm.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lvm.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lzio.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lzio.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rockaux.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/tlsf_helper.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/fscanf.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/fscanf.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/gmtime.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strcspn.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strcspn.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strftime.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strftime.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strncat.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strncat.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strpbrk.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strpbrk.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strtoul.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strtoul.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strtol.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strtol.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strstr.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strstr.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklua.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklua.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/luadir.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/luadir.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib_aux.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib_aux.o
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ .text.get_new_area
+                0x00000000        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ .text.get_used_size
+                0x00000000        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ .text.get_max_size
+                0x00000000        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ .text.destroy_memory_pool
+                0x00000000        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ .text.calloc_ex
+                0x00000000       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ .text.tlsf_calloc
+                0x00000000       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .text.__div0   0x00000000       0x14 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .text.memmove  0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(pluginlib_actions.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(pluginlib_actions.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(pluginlib_actions.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+ .text.backlight_ignore_timeout
+                0x00000000       0x58 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(strncpy.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(strncpy.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(strncpy.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+ .text          0x00000000      0x290 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldf3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldf3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldf3.o)
+ .debug_line    0x00000000       0xe4 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldf3.o)
+ .debug_line_str
+                0x00000000       0x94 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldf3.o)
+ .debug_info    0x00000000       0x3f /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldf3.o)
+ .debug_abbrev  0x00000000       0x26 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldf3.o)
+ .debug_aranges
+                0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldf3.o)
+ .debug_str     0x00000000       0xb8 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldf3.o)
+ .debug_frame   0x00000000       0x30 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldf3.o)
+ .ARM.attributes
+                0x00000000       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldf3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_addsubdf3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_addsubdf3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldivdf3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldivdf3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_fixdfsi.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_fixdfsi.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PLUGIN_RAM       0x01f80000         0x00080000
+PLUGIN_IRAM      0x4000c000         0x0000c000
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lauxlib.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lapi.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lbaselib.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lbitlib.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lcode.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldebug.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldo.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldump.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lfunc.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lgc.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/liolib.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/llex.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmathlib.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmem.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/loadlib.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lobject.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lopcodes.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/loslib.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lparser.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstate.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstring.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstrlib.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltable.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltablib.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltm.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lundump.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lvm.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lzio.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rockaux.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/tlsf_helper.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/fscanf.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/gmtime.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strcspn.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strftime.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strncat.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strpbrk.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strtoul.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strtol.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strstr.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklua.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/luadir.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib_aux.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a
+LOAD /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a
+
+.header         0x01f80000       0x18
+                0x01f80000                        _plugin_start_addr = .
+                0x01f80000                        plugin_start_addr = .
+ *(.header)
+ .header        0x01f80000       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                0x01f80000                __header
+
+.text           0x01f80018    0x1dc64
+ *(.text*)
+ .text          0x01f80018     0x1204 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lauxlib.o
+                0x01f801f4                luaL_where
+                0x01f80268                luaL_error
+                0x01f802bc                luaL_argerror
+                0x01f803a4                luaL_typerror
+                0x01f80420                luaL_newmetatable
+                0x01f8049c                luaL_checkudata
+                0x01f80528                luaL_checkstack
+                0x01f80560                luaL_checktype
+                0x01f80598                luaL_checkany
+                0x01f805d0                luaL_checklstring
+                0x01f8060c                luaL_optlstring
+                0x01f8067c                luaL_checkoption
+                0x01f80728                luaL_checknumber
+                0x01f80778                luaL_optnumber
+                0x01f807b4                luaL_checkinteger
+                0x01f80804                luaL_optinteger
+                0x01f80840                luaL_checkboolean
+                0x01f80890                luaL_optboolean
+                0x01f808cc                luaL_getmetafield
+                0x01f80940                luaL_callmeta
+                0x01f809bc                luaL_findtable
+                0x01f80af4                luaI_openlib
+                0x01f80c70                luaL_register
+                0x01f80c84                luaL_prepbuffer
+                0x01f80cb0                luaL_addlstring
+                0x01f80d10                luaL_addstring
+                0x01f80d50                luaL_pushresult
+                0x01f80d78                luaL_gsub
+                0x01f80e34                luaL_addvalue
+                0x01f80ed8                luaL_buffinit
+                0x01f80ef0                luaL_ref
+                0x01f80fd0                luaL_unref
+                0x01f81050                luaL_loadfile
+                0x01f81178                luaL_loadbuffer
+                0x01f811a4                luaL_loadstring
+                0x01f811e8                luaL_newstate
+ .text          0x01f8121c     0x18a0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lapi.o
+                0x01f81444                luaA_pushobject
+                0x01f81468                lua_checkstack
+                0x01f814e8                lua_xmove
+                0x01f8154c                lua_setlevel
+                0x01f81558                lua_atpanic
+                0x01f81568                lua_newthread
+                0x01f815b8                lua_gettop
+                0x01f815cc                lua_settop
+                0x01f81628                lua_remove
+                0x01f81674                lua_insert
+                0x01f816c4                lua_replace
+                0x01f817dc                lua_pushvalue
+                0x01f81810                lua_type
+                0x01f81834                lua_typename
+                0x01f81850                lua_iscfunction
+                0x01f81884                lua_isnumber
+                0x01f818c0                lua_isstring
+                0x01f818e0                lua_isuserdata
+                0x01f81904                lua_rawequal
+                0x01f81954                lua_equal
+                0x01f819c0                lua_lessthan
+                0x01f81a14                lua_tonumber
+                0x01f81a50                lua_tointeger
+                0x01f81a8c                lua_toboolean
+                0x01f81ac8                lua_tolstring
+                0x01f81b5c                lua_objlen
+                0x01f81be0                lua_tocfunction
+                0x01f81c14                lua_touserdata
+                0x01f81c48                lua_tothread
+                0x01f81c68                lua_topointer
+                0x01f81cd0                lua_pushnil
+                0x01f81cec                lua_pushnumber
+                0x01f81d0c                lua_pushinteger
+                0x01f81d2c                lua_pushlstring
+                0x01f81d8c                lua_pushstring
+                0x01f81dd8                lua_pushvfstring
+                0x01f81e1c                lua_pushfstring
+                0x01f81e6c                lua_pushcclosure
+                0x01f81f1c                lua_pushboolean
+                0x01f81f44                lua_pushlightuserdata
+                0x01f81f64                lua_pushthread
+                0x01f81f98                lua_gettable
+                0x01f81fc4                lua_getfield
+                0x01f82040                lua_rawget
+                0x01f82078                lua_rawgeti
+                0x01f820bc                lua_createtable
+                0x01f8211c                lua_getmetatable
+                0x01f82190                lua_getfenv
+                0x01f8222c                lua_settable
+                0x01f82264                lua_setfield
+                0x01f822e4                lua_rawset
+                0x01f82368                lua_rawseti
+                0x01f823f0                lua_setmetatable
+                0x01f824f4                lua_setfenv
+                0x01f825a8                lua_call
+                0x01f825ec                lua_pcall
+                0x01f82678                lua_cpcall
+                0x01f826b8                lua_load
+                0x01f8270c                lua_dump
+                0x01f82764                lua_status
+                0x01f8276c                lua_gc
+                0x01f82840                lua_error
+                0x01f82854                lua_next
+                0x01f82890                lua_concat
+                0x01f82930                lua_getallocf
+                0x01f8294c                lua_setallocf
+                0x01f82960                lua_newuserdata
+                0x01f829c8                lua_getupvalue
+                0x01f82a20                lua_setupvalue
+ .text          0x01f82abc     0x146c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lbaselib.o
+                0x01f83da8                luaopen_base
+ .text          0x01f83f28      0x2cc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lbitlib.o
+                0x01f841ac                luaopen_bit
+ .text          0x01f841f4     0x1854 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lcode.o
+                0x01f846e8                luaK_getlabel
+                0x01f846f8                luaK_concat
+                0x01f84750                luaK_patchtohere
+                0x01f84770                luaK_patchlist
+                0x01f847a4                luaK_checkstack
+                0x01f847f0                luaK_reserveregs
+                0x01f84814                luaK_stringK
+                0x01f84840                luaK_numberK
+                0x01f8486c                luaK_setreturns
+                0x01f84914                luaK_setoneret
+                0x01f8497c                luaK_fixline
+                0x01f84994                luaK_codeABC
+                0x01f849c4                luaK_nil
+                0x01f84a78                luaK_ret
+                0x01f84aa4                luaK_codeABx
+                0x01f84ac4                luaK_jump
+                0x01f84b14                luaK_dischargevars
+                0x01f84e58                luaK_exp2nextreg
+                0x01f84e9c                luaK_exp2anyreg
+                0x01f84f08                luaK_exp2val
+                0x01f84f30                luaK_exp2RK
+                0x01f85030                luaK_indexed
+                0x01f8525c                luaK_posfix
+                0x01f85484                luaK_self
+                0x01f855f4                luaK_goiftrue
+                0x01f85690                luaK_infix
+                0x01f85784                luaK_prefix
+                0x01f858e0                luaK_storevar
+                0x01f859b4                luaK_setlist
+ .text          0x01f85a48     0x1234 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldebug.o
+                0x01f85c20                lua_sethook
+                0x01f85c54                lua_gethook
+                0x01f85c5c                lua_gethookmask
+                0x01f85c64                lua_gethookcount
+                0x01f85c6c                lua_getstack
+                0x01f85d0c                lua_getlocal
+                0x01f85d5c                lua_setlocal
+                0x01f85dbc                luaG_checkopenop
+                0x01f864c8                lua_getinfo
+                0x01f86958                luaG_checkcode
+                0x01f86978                luaG_errormsg
+                0x01f86a2c                luaG_runerror
+                0x01f86af4                luaG_typeerror
+                0x01f86bb4                luaG_concaterror
+                0x01f86bdc                luaG_aritherror
+                0x01f86c24                luaG_ordererror
+ .text          0x01f86c7c      0xea8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldo.o
+                0x01f86c7c                luaD_seterrorobj
+                0x01f86d0c                luaD_rawrunprotected
+                0x01f86d74                luaD_reallocstack
+                0x01f86e78                luaD_reallocCI
+                0x01f86f34                luaD_throw
+                0x01f87044                luaD_growstack
+                0x01f871ec                luaD_callhook
+                0x01f872dc                luaD_poscall
+                0x01f87408                luaD_precall
+                0x01f87824                luaD_call
+                0x01f878d8                lua_resume
+                0x01f879bc                lua_yield
+                0x01f87a08                luaD_pcall
+                0x01f87ab8                luaD_protectedparser
+ .text          0x01f87b24      0x3dc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldump.o
+                0x01f87e9c                luaU_dump
+ .text          0x01f87f00      0x470 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lfunc.o
+                0x01f87f00                luaF_newCclosure
+                0x01f87f54                luaF_newLclosure
+                0x01f87fd0                luaF_newupval
+                0x01f88018                luaF_findupval
+                0x01f880c8                luaF_freeupval
+                0x01f88100                luaF_close
+                0x01f881a0                luaF_newproto
+                0x01f88228                luaF_freeproto
+                0x01f882e0                luaF_freeclosure
+                0x01f8830c                luaF_getlocalname
+ .text          0x01f88370     0x133c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lgc.o
+                0x01f88f18                luaC_separateudata
+                0x01f893c8                luaC_callGCTM
+                0x01f89400                luaC_freeall
+                0x01f89460                luaC_step
+                0x01f89500                luaC_fullgc
+                0x01f895b0                luaC_barrierf
+                0x01f895f0                luaC_barrierback
+                0x01f89610                luaC_link
+                0x01f89634                luaC_linkupval
+ .text          0x01f896ac      0xe34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/liolib.o
+                0x01f8a458                luaopen_io
+ .text          0x01f8a4e0     0x141c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/llex.o
+                0x01f8a510                luaX_init
+                0x01f8a578                luaX_token2str
+                0x01f8a5e0                luaX_lexerror
+                0x01f8aa80                luaX_syntaxerror
+                0x01f8ab70                luaX_newstring
+                0x01f8b7ec                luaX_setinput
+                0x01f8b88c                luaX_next
+                0x01f8b8e0                luaX_lookahead
+ *fill*         0x01f8b8fc        0x4 
+ .text          0x01f8b900      0x398 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmathlib.o
+                0x01f8bc74                luaopen_math
+ .text          0x01f8bc98      0x124 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmem.o
+                0x01f8bc98                luaM_toobig
+                0x01f8bcb4                luaM_realloc_
+                0x01f8bd20                luaM_growaux_
+ .text          0x01f8bdbc      0x9fc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/loadlib.o
+                0x01f8c628                luaopen_package
+ .text          0x01f8c7b8      0x6a8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lobject.o
+                0x01f8c838                luaO_int2fb
+                0x01f8c874                luaO_fb2int
+                0x01f8c890                luaO_log2
+                0x01f8c8c8                luaO_rawequalObj
+                0x01f8c964                luaO_str2d
+                0x01f8ca20                luaO_pushvfstring
+                0x01f8cca8                luaO_pushfstring
+                0x01f8ccd4                luaO_chunkid
+ .text          0x01f8ce60      0x644 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/loslib.o
+                0x01f8d480                luaopen_os
+ .text          0x01f8d4a4     0x281c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lparser.o
+                0x01f8fc00                luaY_parser
+ .text          0x01f8fcc0      0x50c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstate.o
+                0x01f8fedc                luaE_newthread
+                0x01f8ffa8                luaE_freethread
+                0x01f8ffe8                lua_newstate
+                0x01f90150                lua_close
+ .text          0x01f901cc      0x330 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstring.o
+                0x01f901cc                luaS_resize
+                0x01f902b8                luaS_newlstr
+                0x01f9047c                luaS_newudata
+ .text          0x01f904fc     0x1df0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstrlib.o
+                0x01f92250                luaopen_string
+ .text          0x01f922ec      0xd9c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltable.o
+                0x01f925d0                luaH_next
+                0x01f9279c                luaH_new
+                0x01f92824                luaH_free
+                0x01f92890                luaH_getnum
+                0x01f928f8                luaH_getstr
+                0x01f9294c                luaH_get
+                0x01f929cc                luaH_setnum
+                0x01f92b94                luaH_resizearray
+                0x01f92ea0                luaH_set
+                0x01f92f10                luaH_setstr
+                0x01f92f6c                luaH_getn
+ .text          0x01f93088      0x9c8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltablib.o
+                0x01f93a2c                luaopen_table
+ .text          0x01f93a50      0x124 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltm.o
+                0x01f93a50                luaT_init
+                0x01f93ac8                luaT_gettm
+                0x01f93b08                luaT_gettmbyobj
+ .text          0x01f93b74      0x72c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lundump.o
+                0x01f9419c                luaU_header
+                0x01f941ec                luaU_undump
+ .text          0x01f942a0     0x1ec4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lvm.o
+                0x01f945c0                luaV_tonumber
+                0x01f94758                luaV_tostring
+                0x01f947ec                luaV_gettable
+                0x01f94910                luaV_settable
+                0x01f94adc                luaV_lessthan
+                0x01f94b70                luaV_equalval
+                0x01f94ca8                luaV_concat
+                0x01f94eb4                luaV_execute
+ .text          0x01f96164      0x1a4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lzio.o
+                0x01f96164                luaZ_fill
+                0x01f961c4                luaZ_lookahead
+                0x01f96210                luaZ_init
+                0x01f9622c                luaZ_read
+                0x01f962ac                luaZ_openspace
+ .text          0x01f96308      0x154 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rockaux.o
+                0x01f96308                strerror
+                0x01f96310                rb_pow
+                0x01f96374                strcoll
+                0x01f96398                get_current_path
+ .text          0x01f9645c     0x14ec /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib.o
+                0x01f97600                luaopen_rock
+ .text          0x01f97948       0x8c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/tlsf_helper.o
+                0x01f97948                get_new_area
+ .text          0x01f979d4      0x698 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/fscanf.o
+                0x01f97ca4                fscanf
+ .text          0x01f9806c      0x20c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/gmtime.o
+                0x01f9806c                gmtime
+ .text          0x01f98278       0x8c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strcspn.o
+                0x01f98278                strcspn
+ .text          0x01f98304      0x4b8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strftime.o
+                0x01f98304                strftime
+ .text          0x01f987bc       0xf4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strncat.o
+                0x01f987bc                strncat
+ .text          0x01f988b0       0x78 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strpbrk.o
+                0x01f988b0                strpbrk
+ .text          0x01f98928      0x208 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strtoul.o
+                0x01f98928                strtoul
+ .text          0x01f98b30      0x108 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strtol.o
+                0x01f98b30                strtol
+ .text          0x01f98c38       0xd8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strstr.o
+                0x01f98c38                strstr
+ .text          0x01f98d10      0x464 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklua.o
+                0x01f98ffc                plugin_start
+ .text          0x01f99174      0x374 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/luadir.o
+                0x01f993f4                luaopen_luadir
+ .text          0x01f994e8     0x2538 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib_aux.o
+ .text          0x01f9ba20      0x23c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                0x01f9ba48                plugin__start
+                0x01f9bb94                rb_atexit
+                0x01f9bbb8                exit
+                0x01f9bbe0                _exit
+                0x01f9bc00                exit_on_usb
+ .text.free_ex  0x01f9bc5c      0x370 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                0x01f9bc5c                free_ex
+ .text.init_memory_pool
+                0x01f9bfcc      0x10c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                0x01f9bfcc                init_memory_pool
+ .text.add_new_area
+                0x01f9c0d8      0x180 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                0x01f9c0d8                add_new_area
+ .text.malloc_ex
+                0x01f9c258      0x594 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                0x01f9c258                malloc_ex
+ .text.tlsf_malloc
+                0x01f9c7ec       0x6c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                0x01f9c7ec                tlsf_malloc
+ .text.tlsf_free
+                0x01f9c858       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                0x01f9c858                tlsf_free
+ .text.realloc_ex
+                0x01f9c874      0x594 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                0x01f9c874                realloc_ex
+ .text.tlsf_realloc
+                0x01f9ce08       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                0x01f9ce08                tlsf_realloc
+ .text.memcpy   0x01f9ce38       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+                0x01f9ce38                memcpy
+ .text.memset   0x01f9ce5c       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+                0x01f9ce5c                memset
+ .text.memcmp   0x01f9ce80       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+                0x01f9ce80                memcmp
+ .text.get_context_map
+                0x01f9cea4       0x40 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(pluginlib_actions.o)
+ .text.pluginlib_getaction
+                0x01f9cee4       0x5c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(pluginlib_actions.o)
+                0x01f9cee4                pluginlib_getaction
+ .text.backlight_force_on
+                0x01f9cf40       0x3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+                0x01f9cf40                backlight_force_on
+ .text.backlight_use_settings
+                0x01f9cf7c       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+                0x01f9cf7c                backlight_use_settings
+ .text.backlight_brightness_set
+                0x01f9cfc0       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+                0x01f9cfc0                backlight_brightness_set
+ .text.backlight_brightness_use_setting
+                0x01f9cfe4       0x2c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+                0x01f9cfe4                backlight_brightness_use_setting
+ .text.strncpy  0x01f9d010       0xd4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(strncpy.o)
+                0x01f9d010                strncpy
+ .text          0x01f9d0e4       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+                0x01f9d0e4                setjmp
+                0x01f9d0f0                longjmp
+ .text          0x01f9d100      0x114 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                0x01f9d100                __udivsi3
+                0x01f9d100                __aeabi_uidiv
+                0x01f9d1f4                __aeabi_uidivmod
+ .text          0x01f9d214      0x148 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                0x01f9d214                __aeabi_idiv
+                0x01f9d214                __divsi3
+                0x01f9d33c                __aeabi_idivmod
+ .text          0x01f9d35c        0x4 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                0x01f9d35c                __aeabi_ldiv0
+                0x01f9d35c                __aeabi_idiv0
+ .text          0x01f9d360      0x424 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_addsubdf3.o)
+                0x01f9d360                __aeabi_drsub
+                0x01f9d368                __subdf3
+                0x01f9d368                __aeabi_dsub
+                0x01f9d36c                __aeabi_dadd
+                0x01f9d36c                __adddf3
+                0x01f9d67c                __aeabi_ui2d
+                0x01f9d67c                __floatunsidf
+                0x01f9d6a0                __floatsidf
+                0x01f9d6a0                __aeabi_i2d
+                0x01f9d6c8                __extendsfdf2
+                0x01f9d6c8                __aeabi_f2d
+                0x01f9d710                __aeabi_ul2d
+                0x01f9d710                __floatundidf
+                0x01f9d724                __aeabi_l2d
+                0x01f9d724                __floatdidf
+ .text          0x01f9d784      0x49c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldivdf3.o)
+                0x01f9d784                __aeabi_dmul
+                0x01f9d784                __muldf3
+                0x01f9da14                __aeabi_ddiv
+                0x01f9da14                __divdf3
+ .text          0x01f9dc20       0x5c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_fixdfsi.o)
+                0x01f9dc20                __fixdfsi
+                0x01f9dc20                __aeabi_d2iz
+ *(.glue_7)
+ .glue_7        0x01f9dc7c        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x01f9dc7c        0x0 linker stubs
+
+.vfp11_veneer   0x01f9dc7c        0x0
+ .vfp11_veneer  0x01f9dc7c        0x0 linker stubs
+
+.v4_bx          0x01f9dc7c        0x0
+ .v4_bx         0x01f9dc7c        0x0 linker stubs
+
+.iplt           0x01f9dc7c        0x0
+ .iplt          0x01f9dc7c        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lauxlib.o
+
+.rodata         0x01f9dc7c     0x3c54
+ *(.rodata*)
+ .rodata.str1.4
+                0x01f9dc7c     0x257a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lauxlib.o
+                                0x141 (size before relaxing)
+ .rodata.str1.4
+                0x01fa01f6        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lapi.o
+                                 0x2a (size before relaxing)
+ *fill*         0x01fa01f6        0x2 
+ .rodata        0x01fa01f8       0xa1 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lapi.o
+                0x01fa020c                lua_ident
+ .rodata.str1.4
+                0x01fa0299        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lbaselib.o
+                                0x40b (size before relaxing)
+ *fill*         0x01fa0299        0x3 
+ .rodata        0x01fa029c      0x14c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lbaselib.o
+ .rodata.str1.4
+                0x01fa03e8        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lbitlib.o
+                                 0x40 (size before relaxing)
+ .rodata        0x01fa03e8       0x40 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lbitlib.o
+ .rodata.str1.4
+                0x01fa0428        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lcode.o
+                                 0x6b (size before relaxing)
+ .rodata        0x01fa0428       0x5f /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lcode.o
+ .rodata.str1.4
+                0x01fa0487        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldebug.o
+                                0x122 (size before relaxing)
+ .rodata        0x01fa0487       0x5a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldebug.o
+ .rodata.str1.4
+                0x01fa04e1        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldo.o
+                                 0xb3 (size before relaxing)
+ *fill*         0x01fa04e1        0x1 
+ .rodata        0x01fa04e2       0x1d /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lgc.o
+ .rodata.str1.4
+                0x01fa04ff        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/liolib.o
+                                0x145 (size before relaxing)
+ *fill*         0x01fa04ff        0x1 
+ .rodata        0x01fa0500       0xac /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/liolib.o
+ .rodata.str1.4
+                0x01fa05ac        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/llex.o
+                                0x1ca (size before relaxing)
+ .rodata        0x01fa05ac      0x138 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/llex.o
+                0x01fa0664                luaX_tokens
+ .rodata.str1.4
+                0x01fa06e4        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmathlib.o
+                                 0x77 (size before relaxing)
+ .rodata        0x01fa06e4       0x58 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmathlib.o
+ .rodata.str1.4
+                0x01fa073c        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmem.o
+                                 0x27 (size before relaxing)
+ .rodata.str1.4
+                0x01fa073c        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/loadlib.o
+                                0x25b (size before relaxing)
+ .rodata        0x01fa073c       0x38 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/loadlib.o
+ .rodata        0x01fa0774      0x120 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lobject.o
+                0x01fa088c                luaO_nilobject_
+ .rodata.str1.4
+                0x01fa0894        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lobject.o
+                                 0x2b (size before relaxing)
+ .rodata.str1.4
+                0x01fa0894        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lopcodes.o
+                                0x123 (size before relaxing)
+ .rodata        0x01fa0894       0xc4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lopcodes.o
+                0x01fa0894                luaP_opmodes
+                0x01fa08bc                luaP_opnames
+ .rodata.str1.4
+                0x01fa0958        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/loslib.o
+                                 0x99 (size before relaxing)
+ .rodata        0x01fa0958       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/loslib.o
+ .rodata.str1.4
+                0x01fa0988        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lparser.o
+                                0x270 (size before relaxing)
+ .rodata        0x01fa0988       0xb6 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lparser.o
+ .rodata.str1.4
+                0x01fa0a3e        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstate.o
+                                 0x12 (size before relaxing)
+ *fill*         0x01fa0a3e        0x2 
+ .rodata        0x01fa0a40      0x100 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstrlib.o
+ .rodata.str1.4
+                0x01fa0b40        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstrlib.o
+                                0x2a6 (size before relaxing)
+ .rodata        0x01fa0b40       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltable.o
+ .rodata.str1.4
+                0x01fa0b58        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltable.o
+                                 0x3b (size before relaxing)
+ .rodata.str1.4
+                0x01fa0b58        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltablib.o
+                                 0xed (size before relaxing)
+ .rodata        0x01fa0b58       0x50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltablib.o
+ .rodata.str1.4
+                0x01fa0ba8        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltm.o
+                                 0xe2 (size before relaxing)
+ .rodata        0x01fa0ba8       0x70 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltm.o
+                0x01fa0bec                luaT_typenames
+ .rodata.str1.4
+                0x01fa0c18        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lundump.o
+                                 0x8b (size before relaxing)
+ .rodata        0x01fa0c18        0x5 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lundump.o
+ *fill*         0x01fa0c1d        0x1 
+ .rodata        0x01fa0c1e       0x5c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lvm.o
+ .rodata.str1.4
+                0x01fa0c7a        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lvm.o
+                                 0xc0 (size before relaxing)
+ .rodata.str1.4
+                0x01fa0c7a        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rockaux.o
+                                  0x2 (size before relaxing)
+ .rodata.str1.4
+                0x01fa0c7a        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib.o
+                                0x478 (size before relaxing)
+ *fill*         0x01fa0c7a        0x2 
+ .rodata        0x01fa0c7c      0x100 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib.o
+ .rodata        0x01fa0d7c       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/fscanf.o
+ *fill*         0x01fa0da6        0x2 
+ .rodata        0x01fa0da8       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/gmtime.o
+ .rodata.str1.4
+                0x01fa0dc2        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strftime.o
+                                 0xd5 (size before relaxing)
+ *fill*         0x01fa0dc2        0x2 
+ .rodata        0x01fa0dc4      0x144 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strftime.o
+ .rodata.str1.4
+                0x01fa0f08        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklua.o
+                                 0xc3 (size before relaxing)
+ .rodata        0x01fa0f08       0x58 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklua.o
+ .rodata.str1.4
+                0x01fa0f60        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/luadir.o
+                                 0x76 (size before relaxing)
+ .rodata        0x01fa0f60       0x20 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/luadir.o
+ .rodata.str1.4
+                0x01fa0f80        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib_aux.o
+                                0x906 (size before relaxing)
+ .rodata        0x01fa0f80      0x478 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib_aux.o
+                0x01fa0f80                rocklib_aux
+ .rodata        0x01fa13f8      0x400 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ .rodata.pla_main_ctx
+                0x01fa17f8       0xd8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(pluginlib_actions.o)
+                0x01fa17f8                pla_main_ctx
+
+.rel.dyn        0x01fa18d0        0x0
+ .rel.iplt      0x01fa18d0        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lauxlib.o
+
+.data           0x01fa18d0        0x8
+ *(.data*)
+ .data          0x01fa18d0        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib.o
+ .data          0x01fa18d4        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                0x01fa18d4                rb
+
+.igot.plt       0x01fa18d8        0x0
+ .igot.plt      0x01fa18d8        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lauxlib.o
+
+.ncdata         0x11fa18d8        0x8 load address 0x01fa18d8
+                0x11fa18e0                        . = ALIGN (0x10)
+ *fill*         0x11fa18d8        0x8 
+ *(.ncdata*)
+                0x11fa18e0                        . = ALIGN (0x10)
+                0x01fa18e0                        bssaddr = (. - 0x10000000)
+                0x01fa18e0                        iramcopy = (. - 0x10000000)
+
+/DISCARD/
+ *(.eh_frame)
+
+.bss            0x01fa18e0      0x1a4
+                0x01fa18e0                        plugin_bss_start = .
+                0x01fa18e0                        _plugin_bss_start = .
+ *(.bss*)
+ .bss           0x01fa18e0      0x108 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rockaux.o
+                0x01fa19e4                errno
+ .bss           0x01fa19e8        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/tlsf_helper.o
+ .bss           0x01fa19f0       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/gmtime.o
+ .bss           0x01fa1a14       0x60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+ .bss           0x01fa1a74        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ .bss.last_context
+                0x01fa1a78        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(pluginlib_actions.o)
+ .bss.plugin_context_count
+                0x01fa1a7c        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(pluginlib_actions.o)
+ .bss.plugin_context_order
+                0x01fa1a80        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(pluginlib_actions.o)
+ *(COMMON)
+                0x01fa1a84                        . = ALIGN (0x4)
+
+.ncbss          0x11fa1a84        0xc load address 0x01fa1a84
+                0x11fa1a90                        . = ALIGN (0x10)
+ *fill*         0x11fa1a84        0xc 
+ *(.ncbss*)
+                0x11fa1a90                        . = ALIGN (0x10)
+                0x01fa1a90                        pluginendaddr = (. - 0x10000000)
+
+.pluginend      0x01fa1a90        0x0
+                0x01fa1a90                        _plugin_end_addr = .
+                0x01fa1a90                        plugin_end_addr = .
+
+.iram           0x4000c000        0x0 load address 0x01fa18e0
+                0x4000c000                        iramstart = .
+ *(.icode)
+ *(.irodata)
+ *(.idata)
+                0x4000c000                        iramend = .
+
+.ibss           0x4000c000        0x0
+                0x4000c000                        iedata = .
+ *(.ibss)
+                0x4000c000                        . = ALIGN (0x4)
+                0x4000c000                        iend = .
+                0x01fa1a90                        loadendaddr = MAX (plugin_end_addr, (LOADADDR (.iram) + SIZEOF (.iram)))
+
+.pluginloadend  0x01fa1a90        0x0
+                0x01fa1a90                        _plugin_load_end_addr = .
+                0x01fa1a90                        plugin_load_end_addr = .
+
+.comment        0x00000000       0x12
+ *(.comment)
+ .comment       0x00000000       0x12 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lauxlib.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lapi.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lbaselib.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lbitlib.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lcode.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldebug.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldo.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldump.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lfunc.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lgc.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/liolib.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/llex.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmathlib.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmem.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/loadlib.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lobject.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lopcodes.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/loslib.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lparser.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstate.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstring.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstrlib.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltable.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltablib.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltm.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lundump.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lvm.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lzio.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rockaux.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/tlsf_helper.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/fscanf.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/gmtime.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strcspn.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strftime.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strncat.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strpbrk.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strtoul.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strtol.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strstr.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklua.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/luadir.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib_aux.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(pluginlib_actions.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(strncpy.o)
+                                 0x13 (size before relaxing)
+OUTPUT(/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lua.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x28
+ .ARM.attributes
+                0x00000000       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lauxlib.o
+ .ARM.attributes
+                0x0000002a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lapi.o
+ .ARM.attributes
+                0x00000054       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lbaselib.o
+ .ARM.attributes
+                0x0000007e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lbitlib.o
+ .ARM.attributes
+                0x000000a8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lcode.o
+ .ARM.attributes
+                0x000000d2       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldebug.o
+ .ARM.attributes
+                0x000000fc       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldo.o
+ .ARM.attributes
+                0x00000126       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ldump.o
+ .ARM.attributes
+                0x00000150       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lfunc.o
+ .ARM.attributes
+                0x0000017a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lgc.o
+ .ARM.attributes
+                0x000001a4       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/liolib.o
+ .ARM.attributes
+                0x000001ce       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/llex.o
+ .ARM.attributes
+                0x000001f8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmathlib.o
+ .ARM.attributes
+                0x00000222       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lmem.o
+ .ARM.attributes
+                0x0000024c       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/loadlib.o
+ .ARM.attributes
+                0x00000276       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lobject.o
+ .ARM.attributes
+                0x000002a0       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lopcodes.o
+ .ARM.attributes
+                0x000002ca       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/loslib.o
+ .ARM.attributes
+                0x000002f4       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lparser.o
+ .ARM.attributes
+                0x0000031e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstate.o
+ .ARM.attributes
+                0x00000348       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstring.o
+ .ARM.attributes
+                0x00000372       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lstrlib.o
+ .ARM.attributes
+                0x0000039c       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltable.o
+ .ARM.attributes
+                0x000003c6       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltablib.o
+ .ARM.attributes
+                0x000003f0       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/ltm.o
+ .ARM.attributes
+                0x0000041a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lundump.o
+ .ARM.attributes
+                0x00000444       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lvm.o
+ .ARM.attributes
+                0x0000046e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/lzio.o
+ .ARM.attributes
+                0x00000498       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rockaux.o
+ .ARM.attributes
+                0x000004c2       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib.o
+ .ARM.attributes
+                0x000004ec       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/tlsf_helper.o
+ .ARM.attributes
+                0x00000516       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/fscanf.o
+ .ARM.attributes
+                0x00000540       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/gmtime.o
+ .ARM.attributes
+                0x0000056a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strcspn.o
+ .ARM.attributes
+                0x00000594       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strftime.o
+ .ARM.attributes
+                0x000005be       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strncat.o
+ .ARM.attributes
+                0x000005e8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strpbrk.o
+ .ARM.attributes
+                0x00000612       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strtoul.o
+ .ARM.attributes
+                0x0000063c       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strtol.o
+ .ARM.attributes
+                0x00000666       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/strstr.o
+ .ARM.attributes
+                0x00000690       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklua.o
+ .ARM.attributes
+                0x000006ba       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/luadir.o
+ .ARM.attributes
+                0x000006e4       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/lua/rocklib_aux.o
+ .ARM.attributes
+                0x0000070e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+ .ARM.attributes
+                0x00000738       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libtlsf.a(tlsf.o)
+ .ARM.attributes
+                0x00000762       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(gcc-support.o)
+ .ARM.attributes
+                0x0000078c       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(pluginlib_actions.o)
+ .ARM.attributes
+                0x000007b6       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+ .ARM.attributes
+                0x000007e0       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(strncpy.o)
+ .ARM.attributes
+                0x0000080a       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+ .ARM.attributes
+                0x00000824       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x00000840       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x0000085c       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x00000878       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_addsubdf3.o)
+ .ARM.attributes
+                0x00000894       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldivdf3.o)
+ .ARM.attributes
+                0x000008b0       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_fixdfsi.o)
+
+.debug_frame    0x00000000      0x160
+ .debug_frame   0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_frame   0x00000020       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_frame   0x00000040       0xac /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_addsubdf3.o)
+ .debug_frame   0x000000ec       0x50 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldivdf3.o)
+ .debug_frame   0x0000013c       0x24 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_fixdfsi.o)
+
+.debug_line     0x00000000      0x443
+ .debug_line    0x00000000       0x67 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_line    0x00000067       0x73 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_line    0x000000da       0x4a /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_line    0x00000124      0x158 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_addsubdf3.o)
+ .debug_line    0x0000027c      0x167 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldivdf3.o)
+ .debug_line    0x000003e3       0x60 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_fixdfsi.o)
+
+.debug_line_str
+                0x00000000       0xa0
+ .debug_line_str
+                0x00000000       0xa0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x000000a0        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x000000a0        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x000000a0        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_addsubdf3.o)
+                                 0x94 (size before relaxing)
+ .debug_line_str
+                0x000000a0        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldivdf3.o)
+                                 0x94 (size before relaxing)
+ .debug_line_str
+                0x000000a0        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_fixdfsi.o)
+                                 0x94 (size before relaxing)
+
+.debug_info     0x00000000      0x21e
+ .debug_info    0x00000000       0x3e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_info    0x0000003e       0x3e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_info    0x0000007c       0x3c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_info    0x000000b8       0xd3 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_addsubdf3.o)
+ .debug_info    0x0000018b       0x57 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldivdf3.o)
+ .debug_info    0x000001e2       0x3c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_fixdfsi.o)
+
+.debug_abbrev   0x00000000       0xee
+ .debug_abbrev  0x00000000       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_abbrev  0x00000028       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_abbrev  0x00000050       0x26 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_abbrev  0x00000076       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_addsubdf3.o)
+ .debug_abbrev  0x0000009e       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldivdf3.o)
+ .debug_abbrev  0x000000c6       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_fixdfsi.o)
+
+.debug_aranges  0x00000000       0xc0
+ .debug_aranges
+                0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_aranges
+                0x00000020       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_aranges
+                0x00000040       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_aranges
+                0x00000060       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_addsubdf3.o)
+ .debug_aranges
+                0x00000080       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldivdf3.o)
+ .debug_aranges
+                0x000000a0       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_fixdfsi.o)
+
+.debug_str      0x00000000      0x208
+ .debug_str     0x00000000      0x208 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                                 0xbc (size before relaxing)
+ .debug_str     0x00000208        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                                 0xba (size before relaxing)
+ .debug_str     0x00000208        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0xbd (size before relaxing)
+ .debug_str     0x00000208        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_addsubdf3.o)
+                                0x14e (size before relaxing)
+ .debug_str     0x00000208        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_muldivdf3.o)
+                                 0xce (size before relaxing)
+ .debug_str     0x00000208        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_arm_fixdfsi.o)
+                                 0xb9 (size before relaxing)

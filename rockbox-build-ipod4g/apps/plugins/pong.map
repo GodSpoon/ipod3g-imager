@@ -1,0 +1,167 @@
+Archive member included to satisfy reference by file (symbol)
+
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/pong.o (backlight_ignore_timeout)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o (setjmp)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/pong.o
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+ .text.backlight_force_on
+                0x00000000       0x3c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+ .text.backlight_brightness_set
+                0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+ .text.backlight_brightness_use_setting
+                0x00000000       0x2c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PLUGIN_RAM       0x01f80000         0x00080000
+PLUGIN_IRAM      0x4000c000         0x0000c000
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/pong.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/bitmaps/libpluginbitmaps.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a
+LOAD /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a
+
+.header         0x01f80000       0x18
+                0x01f80000                        _plugin_start_addr = .
+                0x01f80000                        plugin_start_addr = .
+ *(.header)
+ .header        0x01f80000       0x18 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                0x01f80000                __header
+
+.text           0x01f80018      0xcf0
+ *(.text*)
+ .text          0x01f80018      0x9fc /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/pong.o
+                0x01f80428                plugin_start
+ .text          0x01f80a14      0x23c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                0x01f80a3c                plugin__start
+                0x01f80b88                rb_atexit
+                0x01f80bac                exit
+                0x01f80bd4                _exit
+                0x01f80bf4                exit_on_usb
+ .text.backlight_ignore_timeout
+                0x01f80c50       0x58 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+                0x01f80c50                backlight_ignore_timeout
+ .text.backlight_use_settings
+                0x01f80ca8       0x44 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+                0x01f80ca8                backlight_use_settings
+ .text          0x01f80cec       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)
+                0x01f80cec                setjmp
+                0x01f80cf8                longjmp
+ *(.glue_7)
+ .glue_7        0x01f80d08        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x01f80d08        0x0 linker stubs
+
+.vfp11_veneer   0x01f80d08        0x0
+ .vfp11_veneer  0x01f80d08        0x0 linker stubs
+
+.v4_bx          0x01f80d08        0x0
+ .v4_bx         0x01f80d08        0x0 linker stubs
+
+.iplt           0x01f80d08        0x0
+ .iplt          0x01f80d08        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/pong.o
+
+.rodata         0x01f80d08       0x43
+ *(.rodata*)
+ .rodata.str1.4
+                0x01f80d08       0x43 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/pong.o
+
+.rel.dyn        0x01f80d4c        0x0
+ .rel.iplt      0x01f80d4c        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/pong.o
+
+.data           0x01f80d4c        0x4
+ *(.data*)
+ .data          0x01f80d4c        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                0x01f80d4c                rb
+
+.igot.plt       0x01f80d50        0x0
+ .igot.plt      0x01f80d50        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/pong.o
+
+.ncdata         0x11f80d50        0x0 load address 0x01f80d50
+                0x11f80d50                        . = ALIGN (0x10)
+ *(.ncdata*)
+                0x11f80d50                        . = ALIGN (0x10)
+                0x01f80d50                        bssaddr = (. - 0x10000000)
+                0x01f80d50                        iramcopy = (. - 0x10000000)
+
+/DISCARD/
+ *(.eh_frame)
+
+.bss            0x01f80d50       0x94
+                0x01f80d50                        plugin_bss_start = .
+                0x01f80d50                        _plugin_bss_start = .
+ *(.bss*)
+ .bss           0x01f80d50       0x34 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/pong.o
+ .bss           0x01f80d84       0x60 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+ *(COMMON)
+                0x01f80de4                        . = ALIGN (0x4)
+
+.ncbss          0x11f80de4        0xc load address 0x01f80de4
+                0x11f80df0                        . = ALIGN (0x10)
+ *fill*         0x11f80de4        0xc 
+ *(.ncbss*)
+                0x11f80df0                        . = ALIGN (0x10)
+                0x01f80df0                        pluginendaddr = (. - 0x10000000)
+
+.pluginend      0x01f80df0        0x0
+                0x01f80df0                        _plugin_end_addr = .
+                0x01f80df0                        plugin_end_addr = .
+
+.iram           0x4000c000        0x0 load address 0x01f80d50
+                0x4000c000                        iramstart = .
+ *(.icode)
+ *(.irodata)
+ *(.idata)
+                0x4000c000                        iramend = .
+
+.ibss           0x4000c000        0x0
+                0x4000c000                        iedata = .
+ *(.ibss)
+                0x4000c000                        . = ALIGN (0x4)
+                0x4000c000                        iend = .
+                0x01f80df0                        loadendaddr = MAX (plugin_end_addr, (LOADADDR (.iram) + SIZEOF (.iram)))
+
+.pluginloadend  0x01f80df0        0x0
+                0x01f80df0                        _plugin_load_end_addr = .
+                0x01f80df0                        plugin_load_end_addr = .
+
+.comment        0x00000000       0x12
+ *(.comment)
+ .comment       0x00000000       0x12 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/pong.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+                                 0x13 (size before relaxing)
+OUTPUT(/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/pong.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x28
+ .ARM.attributes
+                0x00000000       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/pong.o
+ .ARM.attributes
+                0x0000002a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/plugin_crt0.o
+ .ARM.attributes
+                0x00000054       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/apps/plugins/libplugin.a(helper.o)
+ .ARM.attributes
+                0x0000007e       0x1a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libsetjmp.a(setjmp.o)

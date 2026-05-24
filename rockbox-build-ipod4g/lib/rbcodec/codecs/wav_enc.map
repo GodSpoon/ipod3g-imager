@@ -1,0 +1,132 @@
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/wav_enc.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/codec_crt0.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PLUGIN_RAM       0x01e80000         0x00100000
+PLUGIN_IRAM      0x4000c000         0x0000c000
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/wav_enc.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/codec_crt0.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/libcodec.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/libfixedpoint.a
+LOAD /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a
+
+.header         0x01e80000       0x20
+                0x01e80000                        _plugin_start_addr = .
+                0x01e80000                        plugin_start_addr = .
+ *(.header)
+ .header        0x01e80000       0x20 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/wav_enc.o
+                0x01e80000                __header
+
+.text           0x01e80020      0x100
+ *(.text*)
+ .text          0x01e80020        0x8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/wav_enc.o
+                0x01e80020                codec_main
+ .text          0x01e80028       0xf8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/codec_crt0.o
+                0x01e80028                _start
+                0x01e80030                codec_start
+                0x01e8010c                __div0
+ *(.glue_7)
+ .glue_7        0x01e80120        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x01e80120        0x0 linker stubs
+
+.vfp11_veneer   0x01e80120        0x0
+ .vfp11_veneer  0x01e80120        0x0 linker stubs
+
+.v4_bx          0x01e80120        0x0
+ .v4_bx         0x01e80120        0x0 linker stubs
+
+.iplt           0x01e80120        0x0
+ .iplt          0x01e80120        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/wav_enc.o
+
+.rodata         0x01e80120       0x2c
+ *(.rodata*)
+ .rodata        0x01e80120       0x2c /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/wav_enc.o
+
+.data           0x01e8014c        0x4
+ *(.data*)
+ .data          0x01e8014c        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/codec_crt0.o
+                0x01e8014c                ci
+
+.igot.plt       0x01e80150        0x0
+ .igot.plt      0x01e80150        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/wav_enc.o
+
+.ncdata         0x11e80150        0x0 load address 0x01e80150
+                0x11e80150                        . = ALIGN (0x10)
+ *(.ncdata*)
+                0x11e80150                        . = ALIGN (0x10)
+                0x01e80150                        bssaddr = (. - 0x10000000)
+                0x01e80150                        iramcopy = (. - 0x10000000)
+
+/DISCARD/
+ *(.eh_frame)
+
+.bss            0x01e80150       0x10
+                0x01e80150                        plugin_bss_start = .
+                0x01e80150                        _plugin_bss_start = .
+ *(.bss*)
+ .bss           0x01e80150       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/wav_enc.o
+ *(COMMON)
+                0x01e80160                        . = ALIGN (0x4)
+
+.ncbss          0x11e80160        0x0 load address 0x01e80160
+                0x11e80160                        . = ALIGN (0x10)
+ *(.ncbss*)
+                0x11e80160                        . = ALIGN (0x10)
+                0x01e80160                        pluginendaddr = (. - 0x10000000)
+
+.pluginend      0x01e80160        0x0
+                0x01e80160                        _plugin_end_addr = .
+                0x01e80160                        plugin_end_addr = .
+
+.iram           0x4000c000      0x2e4 load address 0x01e80150
+                0x4000c000                        iramstart = .
+ *(.icode)
+ .icode         0x4000c000      0x2e4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/wav_enc.o
+                0x4000c000                codec_run
+                0x4000c0d8                enc_callback
+ *(.irodata)
+ *(.idata)
+                0x4000c2e4                        iramend = .
+
+.rel.dyn        0x4000c2e4        0x0 load address 0x01e80434
+ .rel.iplt      0x4000c2e4        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/wav_enc.o
+
+.ibss           0x4000c2e4        0x0
+                0x4000c2e4                        iedata = .
+ *(.ibss)
+                0x4000c2e4                        . = ALIGN (0x4)
+                0x4000c2e4                        iend = .
+                0x01e80434                        loadendaddr = MAX (plugin_end_addr, (LOADADDR (.iram) + SIZEOF (.iram)))
+
+.pluginloadend  0x01e80434        0x0
+                0x01e80434                        _plugin_load_end_addr = .
+                0x01e80434                        plugin_load_end_addr = .
+
+.comment        0x00000000       0x12
+ *(.comment)
+ .comment       0x00000000       0x12 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/wav_enc.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/codec_crt0.o
+                                 0x13 (size before relaxing)
+OUTPUT(/Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/wav_enc.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2a
+ .ARM.attributes
+                0x00000000       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/wav_enc.o
+ .ARM.attributes
+                0x0000002a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build-ipod4g/lib/rbcodec/codecs/codec_crt0.o

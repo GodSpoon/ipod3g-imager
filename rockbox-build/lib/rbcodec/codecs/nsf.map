@@ -1,0 +1,661 @@
+Archive member included to satisfy reference by file (symbol)
+
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/nsf.o (Nsf_init)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsfe_info.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o) (Info_init)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(blip_buffer.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o) (volume_unit)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(multi_buffer.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o) (Buffer_end_frame)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(rom_data.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o) (Rom_load)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(track_filter.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o) (track_init)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_apu.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o) (Apu_volume)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_cpu.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o) (Cpu_map_code)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_fds_apu.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o) (Fds_write_)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_fme7_apu.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o) (Fme7_reset)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_namco_apu.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o) (Namco_reset)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_oscs.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_apu.o) (Osc_clock_length)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_vrc6_apu.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o) (Vrc6_reset)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_vrc7_apu.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o) (Vrc7_reset)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_cpu.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o) (run_cpu_until)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libemu2413.a(emu2413.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_vrc7_apu.o) (OPLL_reset_patch)
+/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/nsf.o (codec_init)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(blip_buffer.o) (__aeabi_uidiv)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o) (__aeabi_idiv)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+                              /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o) (__aeabi_ldivmod)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o) (__udivmoddi4)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o) (__clzdi2)
+/opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+                              /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o) (__clzsi2)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/nsf.o
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/codec_crt0.o
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsfe_info.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsfe_info.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(blip_buffer.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(blip_buffer.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(multi_buffer.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(multi_buffer.o)
+ .rodata        0x00000000        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(multi_buffer.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(rom_data.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(rom_data.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(track_filter.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(track_filter.o)
+ .rodata        0x00000000        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(track_filter.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_apu.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_apu.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_cpu.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_cpu.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_fds_apu.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_fds_apu.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_fme7_apu.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_fme7_apu.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_namco_apu.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_namco_apu.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_oscs.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_oscs.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_vrc6_apu.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_vrc6_apu.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_vrc7_apu.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_vrc7_apu.o)
+ .rodata        0x00000000        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_vrc7_apu.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_cpu.o)
+ .bss           0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_cpu.o)
+ .text          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .data          0x00000000        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.codec_malloc
+                0x00000000       0x40 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.codec_calloc
+                0x00000000       0x48 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.codec_free
+                0x00000000        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.codec_realloc
+                0x00000000       0x50 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.codec_strlen
+                0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.strcpy   0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.strcat   0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.strcmp   0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.memchr   0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .text.qsort    0x00000000       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .irodata       0x00000000      0x200 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .ARM.extab     0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PLUGIN_RAM       0x01e80000         0x00100000
+PLUGIN_IRAM      0x4000c000         0x0000c000
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/nsf.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/codec_crt0.o
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libemu2413.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a
+LOAD /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/libfixedpoint.a
+LOAD /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a
+
+.header         0x01e80000       0x1c
+                0x01e80000                        _plugin_start_addr = .
+                0x01e80000                        plugin_start_addr = .
+ *(.header)
+ .header        0x01e80000       0x1c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/nsf.o
+                0x01e80000                __header
+
+.text           0x01e80020     0xe498
+ *(.text*)
+ .text          0x01e80020      0x3ac /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/nsf.o
+                0x01e80020                codec_run
+                0x01e8033c                codec_main
+ .text          0x01e803cc       0xf8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/codec_crt0.o
+                0x01e803cc                _start
+                0x01e803d4                codec_start
+                0x01e804b0                __div0
+ .text          0x01e804c4     0x19e8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o)
+                0x01e806dc                Nsf_init
+                0x01e807c4                get_addr
+                0x01e807d8                Nsf_disable_playlist
+                0x01e80800                Nsf_clear_playlist
+                0x01e80814                write_bank
+                0x01e808e8                Nsf_set_sample_rate
+                0x01e80960                Sound_mute_voices
+                0x01e80a04                Sound_mute_voice
+                0x01e80a2c                Sound_set_tempo
+                0x01e80abc                Nsf_post_load
+                0x01e80ff4                Nsf_load_mem
+                0x01e810d8                cpu_read
+                0x01e811fc                cpu_write
+                0x01e81498                Nsf_start_track
+                0x01e818a8                run_once
+                0x01e81a24                run_until
+                0x01e81bec                Track_tell
+                0x01e81c44                Track_seek
+                0x01e81cd4                Track_skip
+                0x01e81cec                skip_
+                0x01e81d5c                Track_set_fade
+                0x01e81dc4                Nsf_play
+                0x01e81ddc                play_
+                0x01e81e94                run_clocks
+ .text          0x01e81eac      0x58c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsfe_info.o)
+                0x01e81eac                Info_init
+                0x01e81eb8                Info_unload
+                0x01e81ef4                Info_disable_playlist
+                0x01e81f14                Info_remap_track
+                0x01e81f40                Info_load
+                0x01e82348                Track_length
+ .text          0x01e82438      0x1d0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(blip_buffer.o)
+                0x01e82438                Blip_clear
+                0x01e82468                Blip_init
+                0x01e824a4                Blip_clock_rate_factor
+                0x01e824d0                Blip_bass_freq
+                0x01e82528                Blip_set_sample_rate
+                0x01e825e8                volume_unit
+                0x01e825f4                Synth_init
+ .text          0x01e82608      0x498 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(multi_buffer.o)
+                0x01e82608                Tracked_init
+                0x01e82628                Tracked_clear
+                0x01e82644                Tracked_end_frame
+                0x01e8267c                Tracked_non_silent
+                0x01e82690                Tracked_remove_silence
+                0x01e826b4                Tracked_remove_samples
+                0x01e826d8                Tracked_remove_all_samples
+                0x01e82708                Tracked_read_samples
+                0x01e82734                Mixer_init
+                0x01e82740                Mixer_read_pairs
+                0x01e828d4                Buffer_init
+                0x01e82958                Buffer_set_sample_rate
+                0x01e829b8                Buffer_clock_rate
+                0x01e829fc                Buffer_bass_freq
+                0x01e82a38                Buffer_set_channel_count
+                0x01e82a48                Buffer_channel
+                0x01e82a64                Buffer_clear
+ .text          0x01e82aa0      0x128 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(rom_data.o)
+                0x01e82aa0                Rom_load
+                0x01e82b44                Rom_set_addr
+ .text          0x01e82bc8      0x5fc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(track_filter.o)
+                0x01e82c24                track_init
+                0x01e82c30                track_stop
+                0x01e82c68                track_create
+                0x01e82c94                track_skip
+                0x01e82d50                skippy_
+                0x01e82da8                track_set_fade
+                0x01e82dd4                fill_buf
+                0x01e82e64                track_start
+                0x01e82ed4                track_play
+ .text          0x01e831c4      0x9f8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_apu.o)
+                0x01e8339c                Apu_volume
+                0x01e835cc                Apu_output
+                0x01e835f8                Apu_set_tempo
+                0x01e8364c                Apu_irq_changed
+                0x01e836a4                Apu_run_until
+                0x01e836f8                Apu_end_frame
+                0x01e83798                Apu_write_register
+                0x01e8396c                Apu_reset
+                0x01e83a88                Apu_init
+                0x01e83b30                Apu_read_status
+ .text          0x01e83bbc       0xc0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_cpu.o)
+                0x01e83bbc                Cpu_map_code
+                0x01e83c0c                Cpu_reset
+ .text          0x01e83c7c      0x634 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_fds_apu.o)
+                0x01e83c7c                Fds_write_
+                0x01e83d58                Fds_reset
+                0x01e83df8                Fds_init
+                0x01e83e38                Fds_set_tempo
+                0x01e83e74                Fds_run_until
+ .text          0x01e842b0      0x2ec /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_fme7_apu.o)
+                0x01e842b0                Fme7_reset
+                0x01e84304                Fme7_init
+                0x01e84348                Fme7_run_until
+ .text          0x01e8459c      0x2e0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_namco_apu.o)
+                0x01e8459c                Namco_reset
+                0x01e845e8                Namco_output
+                0x01e8460c                Namco_init
+                0x01e8464c                Namco_run_until
+                0x01e84848                Namco_end_frame
+ .text          0x01e8487c      0xea8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_oscs.o)
+                0x01e8487c                Osc_clock_length
+                0x01e8489c                Square_clock_envelope
+                0x01e848fc                Square_volume
+                0x01e84920                Square_clock_sweep
+                0x01e849d0                Square_run
+                0x01e84ce8                Triangle_clock_linear_counter
+                0x01e84d28                Triangle_run
+                0x01e84f48                Dmc_reset
+                0x01e84f90                Dmc_recalc_irq
+                0x01e84ffc                Dmc_count_reads
+                0x01e8509c                Dmc_write_register
+                0x01e85104                Dmc_fill_buffer
+                0x01e851c8                Dmc_start
+                0x01e85204                Dmc_run
+                0x01e8547c                Noise_clock_envelope
+                0x01e854dc                Noise_volume
+                0x01e85500                Noise_run
+ .text          0x01e85724      0x560 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_vrc6_apu.o)
+                0x01e85724                Vrc6_reset
+                0x01e85768                Vrc6_output
+                0x01e85778                Vrc6_init
+                0x01e857d4                run_square
+                0x01e85a38                run_saw
+                0x01e85c24                Vrc6_write_osc
+                0x01e85c50                Vrc6_end_frame
+ .text          0x01e85c84      0x220 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_vrc7_apu.o)
+                0x01e85c84                Vrc7_reset
+                0x01e85cb8                Vrc7_init
+                0x01e85d28                Vrc7_set_rate
+                0x01e85d4c                Vrc7_write_reg
+                0x01e85d58                Vrc7_run_until
+                0x01e85e08                Vrc7_write_data
+                0x01e85e58                Vrc7_end_frame
+ .text          0x01e85ea4     0x1730 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_cpu.o)
+                0x01e85ea4                read_mem
+                0x01e85f28                write_mem
+                0x01e85ff4                run_cpu_until
+ .text          0x01e875d4     0x68b4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libemu2413.a(emu2413.o)
+                0x01e8915c                OPLL_dump2patch
+                0x01e892a0                OPLL_getDefaultPatch
+                0x01e89400                OPLL_setPatch
+                0x01e89554                OPLL_patch2dump
+                0x01e89648                OPLL_copyPatch
+                0x01e89678                OPLL_delete
+                0x01e8967c                OPLL_reset_patch
+                0x01e896e4                OPLL_forceRefresh
+                0x01e89cf0                OPLL_set_rate
+                0x01e89d44                OPLL_set_quality
+                0x01e89d4c                OPLL_set_internal_mute
+                0x01e89d54                OPLL_is_internal_muted
+                0x01e89d5c                OPLL_update_buffer
+                0x01e89ec4                OPLL_calc
+                0x01e89ec8                OPLL_setMask
+                0x01e89edc                OPLL_toggleMask
+                0x01e89ef4                OPLL_writeReg
+                0x01e8da28                OPLL_new
+                0x01e8de30                OPLL_reset
+                0x01e8de60                OPLL_writeIO
+                0x01e8de78                OPLL_read
+ .text.codec_init
+                0x01e8de88       0x40 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                0x01e8de88                codec_init
+ .text.codec_set_replaygain
+                0x01e8dec8       0x54 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                0x01e8dec8                codec_set_replaygain
+ .text.memcpy   0x01e8df1c       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                0x01e8df1c                memcpy
+ .text.memset   0x01e8df40       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                0x01e8df40                memset
+ .text.memcmp   0x01e8df64       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                0x01e8df64                memcmp
+ .text.memmove  0x01e8df88       0x24 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                0x01e8df88                memmove
+ .text          0x01e8dfac      0x114 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                0x01e8dfac                __udivsi3
+                0x01e8dfac                __aeabi_uidiv
+                0x01e8e0a0                __aeabi_uidivmod
+ .text          0x01e8e0c0      0x148 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                0x01e8e0c0                __aeabi_idiv
+                0x01e8e0c0                __divsi3
+                0x01e8e1e8                __aeabi_idivmod
+ .text          0x01e8e208        0x4 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                0x01e8e208                __aeabi_ldiv0
+                0x01e8e208                __aeabi_idiv0
+ .text          0x01e8e20c       0xd4 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+                0x01e8e20c                __aeabi_ldivmod
+ .text          0x01e8e2e0      0x140 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+                0x01e8e2e0                __udivmoddi4
+ .text          0x01e8e420       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+                0x01e8e420                __clzdi2
+ .text          0x01e8e448       0x48 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+                0x01e8e448                __clzsi2
+ .text.__stub   0x01e8e490       0x28 linker stubs
+ *(.glue_7)
+ .glue_7        0x01e8e4b8        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x01e8e4b8        0x0 linker stubs
+
+.vfp11_veneer   0x01e8e4b8        0x0
+ .vfp11_veneer  0x01e8e4b8        0x0 linker stubs
+
+.v4_bx          0x01e8e4b8        0x0
+ .v4_bx         0x01e8e4b8        0x0 linker stubs
+
+.iplt           0x01e8e4b8        0x0
+ .iplt          0x01e8e4b8        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/nsf.o
+
+.rodata         0x01e8e4b8     0x126c
+ *(.rodata*)
+ .rodata.str1.4
+                0x01e8e4b8       0x1d /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o)
+                                  0x6 (size before relaxing)
+ *fill*         0x01e8e4d5        0x3 
+ .rodata        0x01e8e4d8       0xac /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o)
+                0x01e8e4d8                gme_wrong_file_type
+                0x01e8e578                rom_addr
+                0x01e8e57c                bank_size
+                0x01e8e580                initial_play_delay
+ .rodata.str1.4
+                0x01e8e584        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsfe_info.o)
+                                 0x15 (size before relaxing)
+ .rodata        0x01e8e584       0x98 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsfe_info.o)
+                0x01e8e584                eof_error
+ .rodata        0x01e8e61c       0x28 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_apu.o)
+                0x01e8e640                amp_range
+ .rodata        0x01e8e644       0x30 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_fds_apu.o)
+                0x01e8e670                fract_range
+ .rodata        0x01e8e674       0x10 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_fme7_apu.o)
+ .rodata        0x01e8e684      0x260 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_oscs.o)
+ .rodata        0x01e8e8e4      0x308 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_cpu.o)
+ .rodata        0x01e8ebec      0xb38 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libemu2413.a(emu2413.o)
+
+.ARM.exidx      0x01e8f724        0x8
+ .ARM.exidx     0x01e8f724        0x8 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+
+.data           0x01e8f72c      0x39c
+ *(.data*)
+ .data          0x01e8f72c        0x4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/codec_crt0.o
+                0x01e8f72c                ci
+ .data          0x01e8f730      0x398 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libemu2413.a(emu2413.o)
+
+.igot.plt       0x01e8fac8        0x0
+ .igot.plt      0x01e8fac8        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/nsf.o
+
+.ncdata         0x29e8fac8        0x8 load address 0x01e8fac8
+                0x29e8fad0                        . = ALIGN (0x10)
+ *fill*         0x29e8fac8        0x8 
+ *(.ncdata*)
+                0x29e8fad0                        . = ALIGN (0x10)
+                0x01e8fad0                        bssaddr = (. - 0x28000000)
+                0x01e8fad0                        iramcopy = (. - 0x28000000)
+
+/DISCARD/
+ *(.eh_frame)
+
+.bss            0x01e8fad0    0x26b98
+                0x01e8fad0                        plugin_bss_start = .
+                0x01e8fad0                        _plugin_bss_start = .
+ *(.bss*)
+ .bss           0x01e8fad0    0x1bba8 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/nsf.o
+ .bss           0x01eab678     0xafe4 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libemu2413.a(emu2413.o)
+                0x01eacf34                tllTable
+ .bss           0x01eb665c        0xc /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ *(COMMON)
+                0x01eb6668                        . = ALIGN (0x4)
+
+.ncbss          0x29eb6668        0x8 load address 0x01eb6668
+                0x29eb6670                        . = ALIGN (0x10)
+ *fill*         0x29eb6668        0x8 
+ *(.ncbss*)
+                0x29eb6670                        . = ALIGN (0x10)
+                0x01eb6670                        pluginendaddr = (. - 0x28000000)
+
+.pluginend      0x01eb6670        0x0
+                0x01eb6670                        _plugin_end_addr = .
+                0x01eb6670                        plugin_end_addr = .
+
+.iram           0x4000c000      0x368 load address 0x01e8fad0
+                0x4000c000                        iramstart = .
+ *(.icode)
+ .icode         0x4000c000      0x21c /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(blip_buffer.o)
+                0x4000c000                Blip_end_frame
+                0x4000c014                Blip_remove_samples
+                0x4000c068                Blip_read_samples
+                0x4000c168                Blip_count_clocks
+                0x4000c19c                Blip_count_samples
+                0x4000c1b4                Blip_mix_samples
+ .icode         0x4000c21c      0x110 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(multi_buffer.o)
+                0x4000c21c                Buffer_end_frame
+                0x4000c258                Buffer_read_samples
+ *fill*         0x4000c32c        0x4 
+ .icode.__stub  0x4000c330       0x38 linker stubs
+ *(.irodata)
+ *(.idata)
+                0x4000c368                        iramend = .
+
+.rel.dyn        0x4000c368        0x0 load address 0x01e8fe38
+ .rel.iplt      0x4000c368        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/nsf.o
+
+.ibss           0x4000c368     0x1000 load address 0x01e8fe38
+                0x4000c368                        iedata = .
+ *(.ibss)
+ .ibss          0x4000c368     0x1000 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/nsf.o
+                0x4000d368                        . = ALIGN (0x4)
+                0x4000d368                        iend = .
+                0x01eb6670                        loadendaddr = MAX (plugin_end_addr, (LOADADDR (.iram) + SIZEOF (.iram)))
+
+.pluginloadend  0x01eb6670        0x0
+                0x01eb6670                        _plugin_load_end_addr = .
+                0x01eb6670                        plugin_load_end_addr = .
+
+.comment        0x00000000       0x12
+ *(.comment)
+ .comment       0x00000000       0x12 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/nsf.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/codec_crt0.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsfe_info.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(blip_buffer.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(multi_buffer.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(rom_data.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(track_filter.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_apu.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_cpu.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_fds_apu.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_fme7_apu.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_namco_apu.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_oscs.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_vrc6_apu.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_vrc7_apu.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_cpu.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libemu2413.a(emu2413.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+                                 0x13 (size before relaxing)
+OUTPUT(/Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/nsf.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2a
+ .ARM.attributes
+                0x00000000       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/nsf.o
+ .ARM.attributes
+                0x0000002a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/codec_crt0.o
+ .ARM.attributes
+                0x00000054       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_emu.o)
+ .ARM.attributes
+                0x0000007e       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsfe_info.o)
+ .ARM.attributes
+                0x000000a8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(blip_buffer.o)
+ .ARM.attributes
+                0x000000d2       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(multi_buffer.o)
+ .ARM.attributes
+                0x000000fc       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(rom_data.o)
+ .ARM.attributes
+                0x00000126       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(track_filter.o)
+ .ARM.attributes
+                0x00000150       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_apu.o)
+ .ARM.attributes
+                0x0000017a       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_cpu.o)
+ .ARM.attributes
+                0x000001a4       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_fds_apu.o)
+ .ARM.attributes
+                0x000001ce       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_fme7_apu.o)
+ .ARM.attributes
+                0x000001f8       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_namco_apu.o)
+ .ARM.attributes
+                0x00000222       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_oscs.o)
+ .ARM.attributes
+                0x0000024c       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_vrc6_apu.o)
+ .ARM.attributes
+                0x00000276       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nes_vrc7_apu.o)
+ .ARM.attributes
+                0x000002a0       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libnsf.a(nsf_cpu.o)
+ .ARM.attributes
+                0x000002ca       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libemu2413.a(emu2413.o)
+ .ARM.attributes
+                0x000002f4       0x2a /Users/sking/SPOON_GIT/ipod3g/rockbox-build/lib/rbcodec/codecs/libcodec.a(codeclib.o)
+ .ARM.attributes
+                0x0000031e       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x0000033a       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x00000356       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x00000372       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .ARM.attributes
+                0x0000038e       0x2a /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x000003b8       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .ARM.attributes
+                0x000003d4       0x1c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+
+.debug_frame    0x00000000       0xc4
+ .debug_frame   0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_frame   0x00000020       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_frame   0x00000040       0x44 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_frame   0x00000084       0x40 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+
+.debug_line     0x00000000      0x3a9
+ .debug_line    0x00000000       0x67 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_line    0x00000067       0x73 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_line    0x000000da       0x4a /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_line    0x00000124       0x6c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_line    0x00000190      0x16e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_line    0x000002fe       0x54 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .debug_line    0x00000352       0x57 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+
+.debug_line_str
+                0x00000000       0x9b
+ .debug_line_str
+                0x00000000       0x9b /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x0000009b        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x0000009b        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x0000009b        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+                                 0x8f (size before relaxing)
+ .debug_line_str
+                0x0000009b        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x0000009b        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+                                 0x93 (size before relaxing)
+
+.debug_info     0x00000000      0x4db
+ .debug_info    0x00000000       0x3e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_info    0x0000003e       0x3e /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_info    0x0000007c       0x3c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_info    0x000000b8       0x25 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_info    0x000000dd      0x39c /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_info    0x00000479       0x31 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .debug_info    0x000004aa       0x31 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+
+.debug_abbrev   0x00000000      0x200
+ .debug_abbrev  0x00000000       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_abbrev  0x00000028       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_abbrev  0x00000050       0x26 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_abbrev  0x00000076       0x14 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_abbrev  0x0000008a      0x126 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_abbrev  0x000001b0       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .debug_abbrev  0x000001d8       0x28 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+
+.debug_aranges  0x00000000       0xe0
+ .debug_aranges
+                0x00000000       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+ .debug_aranges
+                0x00000020       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+ .debug_aranges
+                0x00000040       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+ .debug_aranges
+                0x00000060       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+ .debug_aranges
+                0x00000080       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+ .debug_aranges
+                0x000000a0       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+ .debug_aranges
+                0x000000c0       0x20 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+
+.debug_str      0x00000000      0x6a5
+ .debug_str     0x00000000      0x6a5 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivsi3.o)
+                                 0xbc (size before relaxing)
+ .debug_str     0x000006a5        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_divsi3.o)
+                                 0xba (size before relaxing)
+ .debug_str     0x000006a5        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_dvmd_tls.o)
+                                 0xbd (size before relaxing)
+ .debug_str     0x000006a5        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_aeabi_ldivmod.o)
+                                 0x9d (size before relaxing)
+ .debug_str     0x000006a5        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
+                                0x61f (size before relaxing)
+ .debug_str     0x000006a5        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzdi2.o)
+                                 0xaa (size before relaxing)
+ .debug_str     0x000006a5        0x0 /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_clzsi2.o)
+                                 0xaa (size before relaxing)
+
+.debug_loclists
+                0x00000000      0x16d
+ .debug_loclists
+                0x00000000      0x16d /opt/homebrew/Cellar/arm-none-eabi-gcc/16.1.0/lib/gcc/arm-none-eabi/16.1.0/libgcc.a(_udivmoddi4.o)
