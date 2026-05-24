@@ -6,10 +6,10 @@ CPU: arm
 Manufacturer: ipod
 Version: 0b3a8e2M-260524
 Binary: rockbox.ipod
-Binary size: 591500
+Binary size: 591532
 Voice format: 400
-Actual size: 591492
-RAM usage: 907552
+Actual size: 591524
+RAM usage: 907584
 Features: accessory_supply:alarm:crossfade:dircache:headphone_detection:hold_button:hotkey:lcd_bitmap:lcd_non-mono:lcd_invert:morse_input:pitchscreen:quickscreen:rtc:swcodec:tagcache:tc_ramcache:charging:wheel_acceleration:large_plugin_buffer:albumart:disk_storage:lcd_flip:lcd_contrast:scrollwheel:hardware_click:play_frequency
 gcc: arm-none-eabi-gcc (GCC) 16.1.0
 ld: GNU ld (GNU Binutils) 2.46.0.20260210
