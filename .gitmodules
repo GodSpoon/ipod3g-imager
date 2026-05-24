@@ -1,0 +1,3 @@
+[submodule "rockbox-src"]
+	path = rockbox-src
+	url = ./rockbox-src
