@@ -74,9 +74,9 @@ flash_firmware() {
     
     log_info "Attempting to flash firmware..."
     
-    # Unmount first to allow raw access
-    diskutil unmountDisk "$disk" >/dev/null 2>&1 || true
     
+    # Note: Do NOT unmount here. ipodpatcher handles unmounting internally
+    # via ipod_reopen_rw() when it needs write access.
     # Try ipodpatcher first
     if [ -x "$PATCHER" ]; then
         log_info "Trying ipodpatcher..."
